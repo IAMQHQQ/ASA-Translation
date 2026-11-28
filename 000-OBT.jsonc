@@ -9069,7 +9069,7 @@
     {
       "NamespaceHash": "Content::3178464939",
       "Source": "Creature Summon",
-      "Trans": {"SC":"Creature Summon","JA":""},
+      "Trans": {"SC":"召唤生物","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -9255,38 +9255,38 @@
     {
       "NamespaceHash": "Content::1152403907",
       "Source": "Crystal Wyvern Queen",
-      "Trans": {"SC":"水晶飞龙女皇","JA":""},
+      "Trans": {"SC":"水晶飞龙女王","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "Content::3527007863",
       "Source": "Crystal Wyvern Queen (Alpha)",
-      "Trans": {"SC":"水晶飞龙女皇 (困难)","JA":""},
+      "Trans": {"SC":"水晶飞龙女王 (困难)","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "Content::1278029929",
       "Source": "Crystal Wyvern Queen (Beta)",
-      "Trans": {"SC":"水晶飞龙女皇 (中等)","JA":""},
+      "Trans": {"SC":"水晶飞龙女王 (中等)","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "Content::2744877405",
       "Source": "Crystal Wyvern Queen (Gamma)",
-      "Trans": {"SC":"水晶飞龙女皇 (简单)","JA":""},
+      "Trans": {"SC":"水晶飞龙女王 (简单)","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "Content::1845855769",
       "Source": "Crystal Wyvern Queen Flag",
-      "Trans": {"SC":"水晶飞龙女皇旗帜","JA":""},
+      "Trans": {"SC":"水晶飞龙女王旗帜","JA":""},
       "Config": {"Item":true,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "Content::2307557262",
       "Source": "Crystal Wyvern Queen Trophy",
-      "Trans": {"SC":"水晶飞龙女皇战利品","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+      "Trans": {"SC":"水晶飞龙女王战利品","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "Content::3450443439",
@@ -10006,7 +10006,7 @@
       "NamespaceHash": "Content::4294883694",
       "Source": "Decorative Ravager Saddle",
       "Trans": {"SC":"劫掠者豪华鞍","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "Content::2238781895",
@@ -15879,25 +15879,25 @@
     {
       "NamespaceHash": "Content::2802672286",
       "Source": "Generate\nCrystal Wyvern\nQueen\nPortal",
-      "Trans": {"SC":"召唤\n水晶飞龙女皇\n传送门","JA":""},
+      "Trans": {"SC":"召唤\n水晶飞龙女王\n传送门","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "Content::1554778769",
       "Source": "Generate\nCrystal Wyvern\nQueen (Alpha)\nPortal",
-      "Trans": {"SC":"召唤\n水晶飞龙女皇 (困难) \n传送门","JA":""},
+      "Trans": {"SC":"召唤\n水晶飞龙女王 (困难) \n传送门","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "Content::3776465164",
       "Source": "Generate\nCrystal Wyvern\nQueen (Beta)\nPortal",
-      "Trans": {"SC":"召唤\n水晶飞龙女皇 (中等) \n传送门","JA":""},
+      "Trans": {"SC":"召唤\n水晶飞龙女王 (中等) \n传送门","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "Content::3063052851",
       "Source": "Generate\nCrystal Wyvern\nQueen (Gamma)\nPortal",
-      "Trans": {"SC":"召唤\n水晶飞龙女皇 (简单) \n传送门","JA":""},
+      "Trans": {"SC":"召唤\n水晶飞龙女王 (简单) \n传送门","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -39459,7 +39459,7 @@
     {
       "NamespaceHash": "Content::605343033",
       "Source": "This flag is proof that you have defeated the Crystal Wyvern Queen.",
-      "Trans": {"SC":"这面旗帜证明你已经击败了水晶飞龙女皇。","JA":""},
+      "Trans": {"SC":"这面旗帜证明你已经击败了水晶飞龙女王。","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -42831,25 +42831,25 @@
     {
       "NamespaceHash": "Content::308373036",
       "Source": "Use this to generate a portal to the Crystal Wyvern Queen (Easy).",
-      "Trans": {"SC":"使用并召唤水晶飞龙女皇传送门 (简单)。","JA":""},
+      "Trans": {"SC":"使用并召唤水晶飞龙女王传送门 (简单)。","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "Content::345037929",
       "Source": "Use this to generate a portal to the Crystal Wyvern Queen (Hard).",
-      "Trans": {"SC":"使用并召唤水晶飞龙女皇传送门 (困难)。","JA":""},
+      "Trans": {"SC":"使用并召唤水晶飞龙女王传送门 (困难)。","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "Content::1060189473",
       "Source": "Use this to generate a portal to the Crystal Wyvern Queen (Medium).",
-      "Trans": {"SC":"使用并召唤水晶飞龙女皇传送门 (中等)。","JA":""},
+      "Trans": {"SC":"使用并召唤水晶飞龙女王传送门 (中等)。","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "Content::722577671",
       "Source": "Use this to generate a portal to the Crystal Wyvern Queen.",
-      "Trans": {"SC":"使用并召唤水晶飞龙女皇传送门。","JA":""},
+      "Trans": {"SC":"使用并召唤水晶飞龙女王传送门。","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -48207,7 +48207,7 @@
     {
       "NamespaceHash": "Content::3824582671",
       "Source": "{0} Damage / {1} Seconds = {2} DPS",
-      "Trans": {"SC":"{0} 伤害 / {1} 秒 = {2} DPS","JA":""},
+      "Trans": {"SC":"{0}伤害 ÷ {1}秒 = {2}秒伤","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -54183,7 +54183,7 @@
     {
       "NamespaceHash": "Globals::2121468395",
       "Source": "VOICE CHAT",
-      "Trans": {"SC":"VOICE CHAT","JA":""},
+      "Trans": {"SC":"语音聊天","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -56913,7 +56913,7 @@
     {
       "NamespaceHash": "GraphLiteral::2560030587",
       "Source": "Change DPS Evaluation Time",
-      "Trans": {"SC":"改变DPS计算时的单位时间","JA":""},
+      "Trans": {"SC":"更改秒伤测算时间","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -59121,7 +59121,7 @@
     {
       "NamespaceHash": "GraphLiteral::4041687307",
       "Source": "HLNA is sad and won't come out. Please purchase the Genesis Season Pass to make her happy.",
-      "Trans": {"SC":"HLNA不太高兴并躲了起来。请购买创世季票让她高兴起来。","JA":""},
+      "Trans": {"SC":"HLNA不太高兴并躲了起来。请购买创世季票让她高兴起来吧!","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -66632,8 +66632,14 @@
     },
     {
       "NamespaceHash": "Content::146752359",
-      "Source": "R-Allosaurus ",
-      "Trans": {"SC":"R-异特龙 ","JA":""},
+      "Source": "R-Allosaurus",
+      "Trans": {"SC":"R-异特龙","JA":""},
+      "Config": {"Item":false,"Dino":true,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2816793509",
+      "Source": "R-Allosaurus",
+      "Trans": {"SC":"R-异特龙","JA":""},
       "Config": {"Item":false,"Dino":true,"Default_Hash":""}
     },
     {
@@ -67077,6 +67083,24 @@
     }
   ],
   "Revert_:P": [
+    //{
+    //  "NamespaceHash": "GraphLiteral::3247569546",
+    //  "Source": "HOLD TO SHOW MORE",
+    //  "Trans": {"SC":"长按显示更多","JA":""},
+    //  "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    //},
+    //{
+    //  "NamespaceHash": "GraphLiteral::843815781",
+    //  "Source": "Repair Requirements",
+    //  "Trans": {"SC":"修复所需","JA":""},
+    //  "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    //},
+    //{
+    //  "NamespaceHash": "GraphLiteral::1218582751",
+    //  "Source": "Weight:",
+    //  "Trans": {"SC":"重量：","JA":""},
+    //  "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    //},
     {
       "NamespaceHash": "GraphLiteral::3227207175",
       "Source": "Implant",
@@ -67918,7 +67942,7 @@
       "NamespaceHash": "Content::2569576504",
       "Source": "Ugly Carno Sweater",
       "Trans": {"SC":"难看的肉食牛龙毛衣","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "Content::3940931927",
@@ -69847,7 +69871,7 @@
     {
       "NamespaceHash": "GraphLiteral::3824582671",
       "Source": "{0} Damage / {1} Seconds = {2} DPS",
-      "Trans": {"SC":"{0} 伤害 / {1} 秒 = {2} DPS","JA":""},
+      "Trans": {"SC":"{0}伤害 ÷ {1}秒 = {2}秒伤","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -70321,7 +70345,7 @@
     {
       "NamespaceHash": "Globals::227976722",
       "Source": " - Lvl ",
-      "Trans": {"SC":"-等级","JA":""},
+      "Trans": {"SC":" - 等级","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {

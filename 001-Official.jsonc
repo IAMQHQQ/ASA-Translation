@@ -1,6 +1,360 @@
 {
   "Official": [
     {
+      "NamespaceHash": "GraphLiteral::327103969",
+      "Source": "No Freq.",
+      "Trans": {"SC":"无频率","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::1517460638",
+      "Source": "Construct",
+      "Trans": {"SC":"建造","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::1379969465",
+      "Source": "Color{4}",
+      "Trans": {"SC":"颜色{4}","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::2758084560",
+      "Source": "Cosmic Power",
+      "Trans": {"SC":"宇宙之力","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::1448331230",
+      "Source": "Times Completed:",
+      "Trans": {"SC":"完成次数：","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::2344185088",
+      "Source": "Not Signed In",
+      "Trans": {"SC":"未登录","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::234190131",
+      "Source": "Mutagen Spawn Delay Decrease",
+      "Trans": {"SC":"诱变剂刷新间隔缩短","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::2852723773",
+      "Source": "Regrow: ",
+      "Trans": {"SC":"再生: ","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::2060393442",
+      "Source": "Reward Entry Type",
+      "Trans": {"SC":"奖励类型","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::3889640044",
+      "Source": "Your tribe has reached the limit of Cloning Chambers.",
+      "Trans": {"SC":"你的部落已达到克隆机数量上限.","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::3567586361",
+      "Source": "Your tribe has reached the limit of Cloning Chambers. (",
+      "Trans": {"SC":"你的部落已达到克隆机数量上限. (","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::3050107342",
+      "Source": "Type:",
+      "Trans": {"SC":"类型:","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::1541168655",
+      "Source": "Transform Prevented: Insufficient Space",
+      "Trans": {"SC":"无法变身: 空间不足","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::1162975282",
+      "Source": "Taming: 0.0%",
+      "Trans": {"SC":"驯服中: 0.0%","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::1577076366",
+      "Source": "Subtype:",
+      "Trans": {"SC":"子类型:","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::511157625",
+      "Source": "Successful team members gain a modern TEK canoe skin.",
+      "Trans": {"SC":"完成任务的所有玩家获得未来风格的泰克独木舟皮肤。","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::1237541176",
+      "Source": "Successful team members gain a retro 20th century canoe skin.",
+      "Trans": {"SC":"完成任务的所有玩家获得20世纪风格的现代独木舟皮肤。","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::484780610",
+      "Source": "Successful team members gain a retro 9th century canoe skin.",
+      "Trans": {"SC":"完成任务的所有玩家获得9世纪风格的维京独木舟皮肤。","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::964228548",
+      "Source": "Spoils In:",
+      "Trans": {"SC":"腐坏时间:","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::2173974046",
+      "Source": "Smash Pumpkin",
+      "Trans": {"SC":"砸碎南瓜","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::4196727857",
+      "Source": "Saving ...\n",
+      "Trans": {"SC":"正在保存...\n","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::1523255759",
+      "Source": "Size: ",
+      "Trans": {"SC":"尺寸: ","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::1255929253",
+      "Source": "Rockwell is expelling mutagen.",
+      "Trans": {"SC":"罗克韦尔正在释放诱变剂。","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::1898053344",
+      "Source": "Quantity:",
+      "Trans": {"SC":"数量:","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::280136534",
+      "Source": "Pumpkin: ",
+      "Trans": {"SC":"南瓜: ","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::259210179",
+      "Source": "Mission Type:",
+      "Trans": {"SC":"任务类型:","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::638185052",
+      "Source": "Max Players:",
+      "Trans": {"SC":"玩家上限:","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::1625454091",
+      "Source": "Location:",
+      "Trans": {"SC":"位置:","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::3876153790",
+      "Source": "Loading...",
+      "Trans": {"SC":"载入中...","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::92162123",
+      "Source": "Hexagon Reward Bonus",
+      "Trans": {"SC":"六角币额外奖励","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::543474752",
+      "Source": "Effectiveness: 0.0% (+0 Lvl)",
+      "Trans": {"SC":"驯养有效性: 0.0% (+0级)","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::961258509",
+      "Source": "Durability:",
+      "Trans": {"SC":"耐久:","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::1623116084",
+      "Source": "Difficulty:",
+      "Trans": {"SC":"难度:","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::1948035110",
+      "Source": "DETECTING MISSION STATUS...",
+      "Trans": {"SC":"正在检测任务状态...","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::2331731850",
+      "Source": "Crafting: x4",
+      "Trans": {"SC":"制作中: x4","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::3897956974",
+      "Source": "Can't Place Anymore Tek Replicators on this Saddle.",
+      "Trans": {"SC":"此鞍上无法再放置更多泰克复制器。","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::679053079",
+      "Source": "Canoe Skin",
+      "Trans": {"SC":"独木舟皮肤","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::2600046506",
+      "Source": "Advance probes will crate more high-value resources for retrieval.",
+      "Trans": {"SC":"前方的探测器会回收更多的贵重资源。","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::4032977911",
+      "Source": "Advance probes will have longer to find systems with high-value asteroids.",
+      "Trans": {"SC":"前方的探测器将有更长的时间来寻找拥有贵重资源的小行星系。","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::3663593428",
+      "Source": "Biobank error in your favor...",
+      "Trans": {"SC":"生物银行发生对你有利的错误...","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::1024272948",
+      "Source": "ALPHA 4x",
+      "Trans": {"SC":"困难 4x","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::2259045194",
+      "Source": "BETA 3x",
+      "Trans": {"SC":"中等 3x","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::3593453033",
+      "Source": "GAMMA 2x",
+      "Trans": {"SC":"简单 2x","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::286527904",
+      "Source": "Asteroid Crate Quality Increase",
+      "Trans": {"SC":"小行星箱质量提高","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::1674548050",
+      "Source": "Asteroid Resource Amount Increase",
+      "Trans": {"SC":"小行星资源量增加","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::1387507470",
+      "Source": "Ambergris Bombs x ",
+      "Trans": {"SC":"龙涎香炸弹 x ","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1972761764",
+      "Source": "Pumpkin Plushies",
+      "Trans": {"SC":"南瓜玩偶","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1532089616",
+      "Source": "Pumpkin Decor",
+      "Trans": {"SC":"南瓜装饰","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3250991415",
+      "Source": "Plush Decor",
+      "Trans": {"SC":"装饰玩偶","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::692244248",
+      "Source": "L-Tidepup Ghost Costume",
+      "Trans": {"SC":"幽灵大潮佑螈套装","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2088358616",
+      "Source": "Frank",
+      "Trans": {"SC":"弗兰克","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2240988752",
+      "Source": "Crackable Pumpkins",
+      "Trans": {"SC":"爆浆南瓜","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3822954044",
+      "Source": "Coffin Light",
+      "Trans": {"SC":"棺木灯具","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::480526086",
+      "Source": "Any Alpha Tribute",
+      "Trans": {"SC":"任意精英生物贡品","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1981886056",
+      "Source": "Ectoplasm (L-Tidepup)",
+      "Trans": {"SC":"灵质 (小潮佑螈)","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2461113346",
+      "Source": "Tidepup  Ghost",
+      "Trans": {"SC":"幽灵潮佑螈","JA":""},
+      "Config": {"Item":false,"Dino":true,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::744004960",
+      "Source": "A paranormal substance dropped from a ghostly Large Tidepup.",
+      "Trans": {"SC":"一种从幽灵小潮佑螈身上掉落的超自然物质。","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3174913096",
+      "Source": "Chibi-Grendel",
+      "Trans": {"SC":"袖珍-大盗龙王·格伦德尔","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1619875029",
+      "Source": "Umbra Apex Drop",
+      "Trans": {"SC":"幽影仔战利品","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
       "NamespaceHash": "Globals::AdminMgmt0",
       "Source": "Max Structures In Range",
       "Trans": {"SC":"范围内最大构筑物数量","JA":""},
@@ -703,6 +1057,12 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
+      "NamespaceHash": "Content::2349456195",
+      "Source": "Use this spectrally spooky costume to get your Large Tidepup into the spirit of the season!",
+      "Trans": {"SC":"使用这件幽灵般诡异的服装, 让你的大潮佑螈拥有节日的气氛!","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
       "NamespaceHash": "Content::2001523112",
       "Source": "Bloodstalker Ghost Costume",
       "Trans": {"SC":"幽灵血蛛套装","JA":""},
@@ -886,6 +1246,18 @@
       "NamespaceHash": "Content::4277680835",
       "Source": "Burrowbuck Ghost",
       "Trans": {"SC":"幽灵穴角兔","JA":""},
+      "Config": {"Item":false,"Dino":true,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2132950868",
+      "Source": "Burrowbuck  Ghost",
+      "Trans": {"SC":"幽灵穴角兔","JA":""},
+      "Config": {"Item":false,"Dino":true,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2560232730",
+      "Source": "Therizinosaur Ghost",
+      "Trans": {"SC":"幽灵镰刀龙","JA":""},
       "Config": {"Item":false,"Dino":true,"Default_Hash":""}
     },
     {
@@ -1160,12 +1532,12 @@
     //  "Trans": {"SC":"不允许在此地图中生成","JA":""},
     //  "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     //},
-    {
-      "NamespaceHash": "GraphLiteral::226223090",
-      "Source": "Everyone",
-      "Trans": {"SC":"全部","JA":""}, //标记-翻译不确定有没有bug, 先试试看.
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
+    //{
+    //  "NamespaceHash": "GraphLiteral::226223090",
+    //  "Source": "Everyone",
+    //  "Trans": {"SC":"全部","JA":""}, //标记-翻译不确定有没有bug, 先试试看.
+    //  "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    //},
     {
       "NamespaceHash": "Globals::1028944218",
       "Source": "+%d Planned Structures",
@@ -2121,18 +2493,6 @@
     //  "Trans": {"SC":"悬赏描述","JA":""},
     //  "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     //},
-    //{
-    //  "NamespaceHash": "GraphLiteral::2269529243",
-    //  "Source": "BountyCompleted",
-    //  "Trans": {"SC":"悬赏已完成","JA":""}, //这是变量, 之前导入官方翻译, 没注意看疏忽了
-    //  "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    //},
-    //{
-    //  "NamespaceHash": "GraphLiteral::513293675",
-    //  "Source": "BountyExpired",
-    //  "Trans": {"SC":"悬赏已过期","JA":""}, //这是变量, 之前导入官方翻译, 没注意看疏忽了
-    //  "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    //},
     {
       "NamespaceHash": "GraphLiteral::1206066995",
       "Source": "Butcher",
@@ -2629,7 +2989,7 @@
       "NamespaceHash": "Content::345352233",
       "Source": "Peg Leg",
       "Trans": {"SC":"木制假腿","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "Content::860731536",
@@ -2646,7 +3006,7 @@
     {
       "NamespaceHash": "Content::3701090851",
       "Source": "Summon Colossus",
-      "Trans": {"SC":"召唤巨像","JA":""},
+      "Trans": {"SC":"召唤 巨像","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -2664,13 +3024,13 @@
     {
       "NamespaceHash": "Content::22690445",
       "Source": "Summon Kroaratos",
-      "Trans": {"SC":"召唤 Kroaratos","JA":""},
+      "Trans": {"SC":"召唤 焰鬃獠王","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "Content::1891031703",
       "Source": "Use this to summon Kroaratos",
-      "Trans": {"SC":"使用并召唤 Kroaratos","JA":""},
+      "Trans": {"SC":"使用并召唤 焰鬃獠王","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -5821,7 +6181,7 @@
     {
       "NamespaceHash": "Content::1832667473",
       "Source": "Pirate Sibling",
-      "Trans": {"SC":"","JA":""},
+      "Trans": {"SC":"海盗同伙","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -8288,7 +8648,7 @@
       "NamespaceHash": "Content::3689484158",
       "Source": "Tidepup Cocoon",
       "Trans": {"SC":"潮佑螈茧","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "Content::3924715766",
@@ -11605,7 +11965,7 @@
     {
       "NamespaceHash": "Content::234190131",
       "Source": "Mutagen Spawn Delay Decrease",
-      "Trans": {"SC":"诱变剂重新刷新的延迟降低","JA":""},
+      "Trans": {"SC":"诱变剂刷新间隔缩短","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -28637,7 +28997,7 @@
       "Config": {"Item":false,"Dino":true,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Content::3418058388",
+      "NamespaceHash": "Content::1220451898",
       "Source": "Grendel",
       "Trans": {"SC":"大盗龙王·格伦德尔","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
@@ -38692,14 +39052,14 @@
     {
       "NamespaceHash": "CC3B3CD0481A22A449E22D9F47B28C3F",
       "Source": "Dear Jane,\r\nYou’re probably not gonna be seeing me around the Fourth of July picnic after all. Sure wish I’d gotten around to writing before now, cause I doubt there’s mail service home from wherever it is I’ve found myself. Some tropical island in god-knows-where.\r\nThat’s not me trying to keep secrets. I figure you must’ve heard by now that I never made it ashore in Normandy anyway. Nope, no Ratzis here. But just about everyone and everything else is trying its damnedest to kill me.\r\nGet this: there are living, breathing DINOSAURS on this island. I can guess what you must be thinking right about now: Bobby’s gone clear off his rocker. But I’m writing you hand-on-heart, swear-on-my-dear-Momma’s-grave -- somehow those things are still walking around here, just as alive as I am.\r\nMakes about as much sense as me finding this hand-made camera and typewriter just lying around on the beach. But maybe these picture postcards will prove I ain’t making any of this up. They do say seeing’s believing, right?\r\nAnyway, I'm still trying to work it all out myself. But I promise you, I'm gonna find a way home. Picnic or not, we'll make some fireworks together when I do.\r\nI'll write you again soon Janie, but just now I think I hear a dinner-saur clucking in the bushes.\r\n\r\nI’m so hungry -- BOB\r\n \nP.S. Tell Bill he still owes me that $20 from the big New Year’s poker game, and we ain’t waiting until 1945 to collect.",
-      "Trans": {"SC":"亲爱的简,\r\n\r\n独立日那天的野餐会上你大概是见不着我了。我后悔之前没抽时间写信给你, 因为我现在身处一个鬼知道在哪儿的热带海岛上, 真怀疑这里能不能寄信回家。\r\n\r\n我没有瞒着你的意思, 我猜你现在肯定已经听说了, 我根本没有在诺曼底登陆。嗯..是的, 这里连纳粹的鬼影都没有。但是这里的每个人和事都他娘的想弄死我。\r\n\r\n听我说: 这岛上竟然还有喘着气的, 活生生的恐龙。我猜你现在肯定在想: 鲍勃这家伙一定是疯了。但是我说的这些都是实话, 我向你拍胸脯保证, 甚至对着我的老娘在天之灵发誓, 那些玩意儿真的就在这里走来走去的。\r\n\r\n这事儿就跟我在海滩上找到的手工相机跟打字机一样荒唐。但也许这信里的照片可以证明我没有说谎。毕竟人们常说眼见为实, 对吧?\r\n\r\n总而言之, 我还在努力搞清楚这一切。但我向你保证, 我会回来的。不管还赶不赶得上独立日的野餐会, 等我回去了, 我们要一起放个烟花庆祝一下。\r\n\r\n小简, 很快我就会再给你写信的, 但现在我得走了, 我听见灌木丛里我可爱的小晚餐在咕咕叫了。\r\n\r\n我好饿啊 -- 鲍勃\r\n\r\nP.S. 告诉比尔, 新年扑克牌大赛那次他还欠我20块钱呢, 我们可不想等到1945年再去要。","JA":""},
+      "Trans": {"SC":"亲爱的简,\r\n\r\n独立日的野餐会上你大概是见不着我了。我后悔之前没抽空给你写信, 因为鬼知道我现在身处哪个热带海岛上, 真怀疑这里能不能把信寄回家。\r\n\r\n我没有瞒着你的意思, 我猜你现在肯定已经听说了, 我根本没有在诺曼底登陆。嗯..是的, 这里连纳粹的鬼影都没有。但是这里的每个人和每件事都他娘的想弄死我。\r\n\r\n听我说: 这岛上竟然还有在喘气的, 活生生的恐龙。我猜你现在肯定在想: 鲍勃这家伙一定是疯了。但是我说的这些都是实话, 我拍胸脯向你保证, 甚至对着我老妈的在天之灵发誓, 那些玩意儿真的就在这里走来走去的。\r\n\r\n这事儿就跟我在海滩上找到的手工相机以及打字机一样荒唐。但也许这信里的照片可以证明我没有说谎。毕竟人们常说眼见为实, 对吧?\r\n\r\n总而言之, 我还在努力搞清楚情况。但我向你保证, 我会回来的。不管还赶不赶得上独立日的野餐会, 等我回去了, 咱们要一起放个烟花庆祝一下。\r\n\r\n小简, 很快我就会再给你写信的, 但现在就到这吧, 我听见灌木丛里我可爱的小晚餐在咕咕叫了。\r\n\r\n我好饿啊 —— 鲍勃\r\n\r\nP.S. 告诉比尔, 新年扑克牌大赛那次他还欠我20块钱呢, 咱可不想等到1945年再去要。","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":"1688778425"}
       //Dear Jane 1笔记翻译
     },
     {
       "NamespaceHash": "GraphLiteral::1688778425",
       "Source": "Dear Jane,\r\nYou’re probably not gonna be seeing me around the Fourth of July picnic after all. Sure wish I’d gotten around to writing before now, cause I doubt there’s mail service home from wherever it is I’ve found myself. Some tropical island in god-knows-where.\r\nThat’s not me trying to keep secrets. I figure you must’ve heard by now that I never made it ashore in Normandy anyway. Nope, no Ratzis here. But just about everyone and everything else is trying its damnedest to kill me.\r\nGet this: there are living, breathing DINOSAURS on this island. I can guess what you must be thinking right about now: Bobby’s gone clear off his rocker. But I’m writing you hand-on-heart, swear-on-my-dear-Momma’s-grave -- somehow those things are still walking around here, just as alive as I am.\r\nMakes about as much sense as me finding this hand-made camera and typewriter just lying around on the beach. But maybe these picture postcards will prove I ain’t making any of this up. They do say seeing’s believing, right?\r\nAnyway, I'm still trying to work it all out myself. But I promise you, I'm gonna find a way home. Picnic or not, we'll make some fireworks together when I do.\r\nI'll write you again soon Janie, but just now I think I hear a dinner-saur clucking in the bushes.\r\n\r\nI’m so hungry -- BOB\r\n\t\nP.S. Tell Bill he still owes me that $20 from the big New Year’s poker game, and we ain’t waiting until 1945 to collect.",
-      "Trans": {"SC":"亲爱的简,\r\n\r\n独立日那天的野餐会上你大概是见不着我了。我后悔之前没抽时间写信给你, 因为我现在身处一个鬼知道在哪儿的热带海岛上, 真怀疑这里能不能寄信回家。\r\n\r\n我没有瞒着你的意思, 我猜你现在肯定已经听说了, 我根本没有在诺曼底登陆。嗯..是的, 这里连纳粹的鬼影都没有。但是这里的每个人和事都他娘的想弄死我。\r\n\r\n听我说: 这岛上竟然还有喘着气的, 活生生的恐龙。我猜你现在肯定在想: 鲍勃这家伙一定是疯了。但是我说的这些都是实话, 我向你拍胸脯保证, 甚至对着我的老娘在天之灵发誓, 那些玩意儿真的就在这里走来走去的。\r\n\r\n这事儿就跟我在海滩上找到的手工相机跟打字机一样荒唐。但也许这信里的照片可以证明我没有说谎。毕竟人们常说眼见为实, 对吧?\r\n\r\n总而言之, 我还在努力搞清楚这一切。但我向你保证, 我会回来的。不管还赶不赶得上独立日的野餐会, 等我回去了, 我们要一起放个烟花庆祝一下。\r\n\r\n小简, 很快我就会再给你写信的, 但现在我得走了, 我听见灌木丛里我可爱的小晚餐在咕咕叫了。\r\n\r\n我好饿啊 -- 鲍勃\r\n\r\nP.S. 告诉比尔, 新年扑克牌大赛那次他还欠我20块钱呢, 我们可不想等到1945年再去要。","JA":""},
+      "Trans": {"SC":"亲爱的简,\r\n\r\n独立日的野餐会上你大概是见不着我了。我后悔之前没抽空给你写信, 因为鬼知道我现在身处哪个热带海岛上, 真怀疑这里能不能把信寄回家。\r\n\r\n我没有瞒着你的意思, 我猜你现在肯定已经听说了, 我根本没有在诺曼底登陆。嗯..是的, 这里连纳粹的鬼影都没有。但是这里的每个人和每件事都他娘的想弄死我。\r\n\r\n听我说: 这岛上竟然还有在喘气的, 活生生的恐龙。我猜你现在肯定在想: 鲍勃这家伙一定是疯了。但是我说的这些都是实话, 我拍胸脯向你保证, 甚至对着我老妈的在天之灵发誓, 那些玩意儿真的就在这里走来走去的。\r\n\r\n这事儿就跟我在海滩上找到的手工相机以及打字机一样荒唐。但也许这信里的照片可以证明我没有说谎。毕竟人们常说眼见为实, 对吧?\r\n\r\n总而言之, 我还在努力搞清楚情况。但我向你保证, 我会回来的。不管还赶不赶得上独立日的野餐会, 等我回去了, 咱们要一起放个烟花庆祝一下。\r\n\r\n小简, 很快我就会再给你写信的, 但现在就到这吧, 我听见灌木丛里我可爱的小晚餐在咕咕叫了。\r\n\r\n我好饿啊 —— 鲍勃\r\n\r\nP.S. 告诉比尔, 新年扑克牌大赛那次他还欠我20块钱呢, 咱可不想等到1945年再去要。","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
       //Dear Jane 1笔记翻译
     },
@@ -47105,7 +47465,7 @@
     {
       "NamespaceHash": "Content::3805043850",
       "Source": "Tek Surveillance Console",
-      "Trans": {"SC":"泰克监控控制台","JA":""},
+      "Trans": {"SC":"泰克监控终端","JA":""},
       "Config": {"Item":true,"Dino":false,"Default_Hash":""}
     },
     {
@@ -54838,14 +55198,6 @@
       //584648A94A96A680C30E338FDE0CD993_Format0
     },
     {
-      "NamespaceHash": "GraphLiteral::1732284524",
-      "Source": "Destroy",
-      //GMgun
-      "Trans": {"SC":"","JA":""},
-      //不要翻译, 翻译可能会有问题.
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "GraphLiteral::3300646146",
       "Source": "Insufficient Resin!",
       //莱尼颚虫
@@ -61837,13 +62189,13 @@
       "Trans": {"SC":"此物品不可用","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
-    {
-      "NamespaceHash": "Content::1862883508",
-      "Source": "Barrel",
-      //奇怪! 突然找不到了, 曾出现在储物桶。
-      "Trans": {"SC":"桶","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
+    //{
+    //  "NamespaceHash": "Content::1862883508",
+    //  "Source": "Barrel",
+    //  //奇怪! 突然找不到了, 曾出现在储物桶。
+    //  "Trans": {"SC":"桶","JA":""},
+    //  "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    //},
     {
       "NamespaceHash": "GraphLiteral::1063735600",
       "Source": "Health",
@@ -76614,6 +76966,24 @@
   //生物图鉴 - 2026-11-18 04:37:10
   "CreatureDossier": [
     {
+      "NamespaceHash": "GraphLiteral::2400109934",
+      "Source": "Species: Axolotl medicaemicus\r\n\r\nTime: Holocene\r\n\r\nDiet: Carnivore\r\n\r\nTemperament: Benevolent\r\n\r\n\r\nWild\r\n\r\nThis little charmer may be the first truly altruistic organism I've ever encountered. These salamandrous samaritans wander round healing the injured and sick… Even the fiercest predators seem keenly aware of the Tidepup's benevolence, granting them safe passage across the ARKs free from predation. So here’s living proof that the ‘fittest’ can survive by choosing kindness.\r\n\r\n\r\nDomesticated\r\n\r\nBefriending a Tidepup is amazingly easy. Demonstrate your compassionate nature by bringing it your injured pets to heal, until it's tuckered out. Allow the creature to rest a bit before repeating the process, and soon it will see you as a kindred spirit. You’ll know you’ve earned its trust when you feel those healing hands on your shoulder. It will even make room for a SECOND shoulder-pet as it travels on you!\r\n\r\nYou're always safer with a Tidepup around. Your gentle new friend will help you recover from any misfortune or malady, and cleanse you of any debilitating toxin or condition. Should it be gravely injured, your patron healer will curl up into a portable lucky charm until it can recuperate.\r\n\r\nOnce you prove yourself worthy through good works, your Tidepup can expand itself into a thorny dragon-sized amphibious mount with an equally-extended curative range. In its larger form, this gentle giant will monitor friends for sickness and injury and minister to them as needed.",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::2814358082",
+      "Source": "Common Name: Giga\r\n\r\nSpecies: Giganotosaurus furiosa\r\n\r\nTime: Late Cretaceous\r\n\r\nDiet: Carnivore\r\n\r\nTemperament: Wrathful\r\n\r\n \r\n\r\nWild\r\n\r\nSomehow, this monster's gotten even scarier since I first saw one sink its teeth into a giant ape. Wounding a Giganotosaurus drives it into a berserker rage, and it only becomes tougher to beat the worse it gets hurt. Now, though, it seems to be able to share a measure of its fighting fury with allies in the heat of battle... provided they can stay out of its warpath.\r\n\r\nYou should be aware that the Giga has new ways of dealing with anyone or anything that manages to dodge its gnashing jaws. It will stomp its feet and slam its tail down hard to smash and scatter attackers at its rear or underfoot.\r\n\r\n\r\nDomesticated\r\n\r\nBreaking one of these behemoths won't be easy. Even if you can get a Giga's attention by killing alpha-level threats, you'll still have an omega-level fight to survive. Let the Giga exhaust itself attacking you, then fight back to provoke its rage. Hang in there long enough to wear the enraged Giga down, and you might just be able to subdue it.\r\n\r\nIt's more than worth the mortal danger to win this war-beast to your cause. Just aim your Giga at the adversary, and jump clear as its terrible rage flares up. Keep a safe distance, and you'll feel its gigantic ferocity embolden you & your allies to tear through enemy forces together!",
+      "Trans": {"SC":"通称：南方巨兽龙\r\n\r\n物种：暴怒南方巨兽龙\r\n\r\n时代：白垩纪晚期\r\n\r\n食性：食肉\r\n\r\n性情：暴怒\r\n\r\n \r\n\r\n野生\r\n\r\n第一次见到这头怪物时，它正一口咬住一头巨猿。谁能想到，如今它竟变得更可怕了。受伤的南方巨兽龙会陷入狂暴，而且伤得越重，就越难对付。现在，它似乎还能在酣战中将几分怒火传给盟友……前提是，盟友别挡在它冲杀的路上。\r\n\r\n别以为躲开它的利齿就能脱险。对付那些躲过啃咬的敌人，南方巨兽龙现在另有办法：重踏地面，猛砸巨尾，把脚下和身后的袭击者打得四散横飞。\r\n\r\n\r\n驯养\r\n\r\n想让这种庞然大物低头，绝非易事。击杀精英级强敌，或许能引来它的注意；可接下来，还得在一场终极恶战中活下来。先让它不断攻击你，耗掉体力，再还击激怒它。咬牙撑住，等它在狂怒中筋疲力尽，你才有机会将它制伏。\r\n\r\n纵然要赌上性命，这头战争巨兽也值得你去争取。让它朝向敌人，在那股骇人的怒火爆发时及时跳开。保持安全距离，你与盟友仍能从它滔天的凶威中汲取勇气，合力撕开敌阵！","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::1349263401",
+      "Source": "Common name:\r\nTherizinosaur\r\nSpecies: Therizinosaurus multiensis\r\nTime: Late Cretaceous\r\nDiet: Herbivore\r\nTemperament: Territorial\r\n\r\nWild\r\nLike several other creatures on the ARKs, Therizinosaurus multiensis seems to be adjusting to our presence. It will even give interlopers a couresy warning before attacking. The beast's newfound tolerance works both ways, as tribes no longer see its encroaching populations as an existential threat. That said, a provoked Therizino is more dangerous than ever.\r\n\r\nFrom a safe distance you'll notice a Therizino adapted to delicate foraging will flash longer, sharper claws, while the rippers of a power-harvester get worn and chipped. Get too close, and whichever style of claws it has will tear into you with the same vicious double-swipe attack.\r\n\r\nDomesticated\r\nWe're lucky that it's still easy to tame a Therizino. Sedate one into submission and feed it enough, and it'll eventually fall into line. A moounted Therizino turns out to be more clever and agile than you'd expect, for such a big creature. It can turn on a dime, and hop, onto or over obstacles that'd stop and Allo or Rex in their tracks.\r\n\r\nYou'd be wise to enlist a Therizino's help in your tribe's fight for survival. It's a reliable and tireless harvester and those same reaping blades, are formidable weapons. Saddle one up for the firece protection it gives a rider from attackers and would-be predators.",
+      "Trans": {"SC":"通称：\r\n镰刀龙\r\n物种：剑阵镰刀龙\r\n时代：白垩纪晚期\r\n食性：草食\r\n性情：领地意识强\r\n\r\n野生\r\n和方舟上的一些其他生物一样，剑阵镰刀龙似乎也在逐渐适应我们的存在。如今，闯入它的领地，它甚至会先警告一番才动手。各部落也宽容了不少，不再把侵入领地的镰刀龙视为存亡大患。不过，千万别以为它好惹。被激怒的镰刀龙，比以往更加危险。\r\n\r\n远远观察就会发现，擅长精细采集的镰刀龙，爪子更长、更锋利；偏重威力采集的，利爪往往磨损崩缺。可别因此凑近细看。无论哪种爪子，两记凶狠的连挥，照样能撕开你的皮肉。\r\n\r\n驯养\r\n所幸，镰刀龙依旧不难驯服。将它麻醉放倒，再喂足食物，它最终就会听从指挥。骑上去才会发现，这样的大块头竟也如此机敏灵活。它能瞬间转身，还能跃上或跳过那些让异特龙、霸王龙止步的障碍。\r\n\r\n部落要在这里站稳脚跟，最好请一头镰刀龙助阵。它是可靠又不知疲倦的采集好手；那对收割资源的利爪，到了战场上同样令人胆寒。给它备好鞍吧。面对袭击者和伺机捕食的猛兽，它会凶悍地护住背上的你。","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
       "NamespaceHash": "GraphLiteral::4253052168",
       "Source": "Common Name: Enigmasaur\r\nSpecies: Proteus mutabilis\r\nTime: Unknown\r\nDiet: Insectivore\r\nTemperament: Highly adaptable\r\n\r\nWild \r\n\r\nIncreasingly, I find myself struggling to describe the impossible. Until I saw one of these oversized chameleons steal the shape of a nearby Direwolf, I'm not sure I would have believed such an animal could exist. The creature I'm calling an 'Enigmasaur' didn't just appear to become vulpine in response to the Direwolf... it fully transformed into a wolf, enough to be accepted by others and even hunt with its new pack until it could split off and resume its true form and behavior.\r\n\r\nDomesticated \r\n\r\nOnce you know what to look for, you might be able to tell which of the local fauna is really an Enigmasaur in disguise. And if you can manage to tame one, you'll add a living Swiss Army knife to your stable. Impress your target by showing it that you've tamed one of the same creatures it's currently mimicking. Repeat this process as it cycles through multiple forms, until you demonstrate your goodwill.\r\n\r\nOnce you teach your Enigmasaur several forms to pull from its morphic memory, it can retain each creature's useful traits regardless of whichever shape it's currently taken. For example, even after it drops the form of a Pulmonoscorpius to become a Rex, its attacks will stun prey as if it still had a stinger. And returning to its own body will give it access to all of those learned abilities at once! Truly a riddle, wrapped in a mystery, inside an enigma…",
       "Trans": {"SC":"通用名称: 谜影龙\r\n拉丁学名: Proteus mutabilis\r\n正式名称: 多态谜影龙\r\n时代: 未知\r\n食性: 食虫\r\n性情: 适应性极强\r\n\r\n\r\n野生\r\n我越来越难以描述这些违背常理的事物。在亲眼目睹这种体型庞大的变色龙窃取附近一只恐狼的形态之前, 我恐怕根本不会相信世上竟有这样的生物。我将其命名为“谜影龙”。面对恐狼时, 它并非只是模仿对方的外形...而是彻彻底底地变成了一头狼, 不仅成功得到了狼群的接纳, 甚至能与新加入的狼群一同狩猎, 直到寻得机会脱离群体, 恢复原本的形态与习性。\r\n\r\n\r\n家养 \r\n只要掌握辨识诀窍, 你就有可能看出, 当地野生动物中究竟哪一只才是伪装起来的谜影龙。倘若你成功驯服它, 你的兽群中就相当于多了一把活生生的万能工具。想要赢得目标的认可, 你需要向它展示一只已经被你驯服、且与它当前拟态对象属于同一物种的生物。随着它不断切换不同的形态, 重复这一过程, 直到它充分感受到你的善意。当你教会谜影龙多种生物形态, 并将它们存入形态记忆后, 无论它当前变成何种模样, 都能保留这些生物各自的实用特性。例如, 即使它解除肺蝎形态, 转而变成霸王龙, 它的攻击依然能够像保留着蝎尾毒刺一样, 使猎物陷入眩晕。而当它恢复本体时, 更能同时使用所有已经学会的能力! 这可真是谜影重重, 令人百思不得其解...","JA":""},
@@ -76845,7 +77215,7 @@
     {
       "NamespaceHash": "Content::1894327572",
       "Source": "Common name:\nPlesiosaur\nSpecies: Elasmosaurus remuspissa\nTime: Late Cretaceous\nDiet: Carnivore\nTemperament: Aggressive\n\nWild\nElasmosaurus remuspissa is typically found in the deep oceans, and has a strange role in the oceanic food chain. It almost exclusively hunts the smaller creatures in the waters, leaving most even moderately large creatures alone. The sheer size of the Elasmosaurus means that the quantity of food it must eat to sustain itself is nothing short of enormous.\n\nElasmosaurus is a formidable fighter. Aside from the Megalodon, I have only ever seen two creatures bring down an Elasmosaurus: a Mosasaurus, and human beings. Though I will admit, I have yet to thoroughly explore the staggeringly deep underwater caverns surrounding the Island.\n\nDomesticated\nMuch like the Brontosaurus on land, Elasmosaurus is an excellent way to transport large quantities of goods over water. These powerful creatures are in fact so large that they can be used as mobile water bases. Ambitious tribes sometimes build bunkers right onto the backs of Elasmosaurus instead of building cargo ships.",
-      "Trans": {"SC":"通用名称: 薄板龙\r\n拉丁学名: Elasmosaurus remuspissa\r\n正式名称: 巨浆薄板龙\r\n时代: 晚白垩纪\r\n食性: 肉食\r\n性情: 好战\r\n\r\n\r\n野生\r\n薄板龙经常出现在深海中, 而且在海洋食物链中扮演着奇怪的角色。它几乎会只会捕食水中小一些的生物, 而对大一些的生物完全不理会。薄板龙巨大的体型意味着它需要吃很多生物来养活自己。\r\n薄板龙是一种非常强大的战士。除了巨齿鲨之外, 我只见过两种生物击败薄板龙: 沧龙和人类。但我也得承认, 我需要更加完整的探索岛周围纵横交错的深海水下洞穴。\r\n\r\n\r\n家养\r\n薄板龙就像陆地上的雷龙, 它很适合在水路中大量运输货物。事实上, 这些强大的生物大到可以作为水中的移动基地了。有野心的部落有时会选择在薄板龙的身上建造堡垒而不是建造货船。","JA":""},
+      "Trans": {"SC":"通用名称: 蛇颈龙\r\n拉丁学名: Elasmosaurus remuspissa\r\n正式名称: 巨浆薄板龙\r\n时代: 晚白垩纪\r\n食性: 肉食\r\n性情: 好战\r\n\r\n\r\n野生\r\n薄板龙经常出现在深海中, 而且在海洋食物链中扮演着奇怪的角色。它几乎会只会捕食水中小一些的生物, 而对大一些的生物完全不理会。薄板龙巨大的体型意味着它需要吃很多生物来养活自己。\r\n薄板龙是一种非常强大的战士。除了巨齿鲨之外, 我只见过两种生物击败薄板龙: 沧龙和人类。但我也得承认, 我需要更加完整的探索岛周围纵横交错的深海水下洞穴。\r\n\r\n\r\n家养\r\n薄板龙就像陆地上的雷龙, 它很适合在水路中大量运输货物。事实上, 这些强大的生物大到可以作为水中的移动基地了。有野心的部落有时会选择在薄板龙的身上建造堡垒而不是建造货船。","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -76953,7 +77323,7 @@
     {
       "NamespaceHash": "Content::2782295967",
       "Source": "Common name: Phoenix\nSpecies: Unknown\nTime: Unknown\nDiet: Flame eater\nTemperament: Elusive\nWild\nAmong the most mysterious of all flying creatures, much of what is known about the Phoenix exists in legends which have been told through generations. These myths hav eoften chagned through the passing of time, but once constant is the belief that fire represents cleaning and renewal. The Phoenix embodies this process through its everlasting cycle of death and renewal. Extreme heat-waves in the desert seem to initiate the rise of the Phoenix, while the end of this so-called \"Super Heat\" precipitates the creature's reversion into ashes. While the Phoenix seems ambivalent to most wildlife, if provoked, its ferocity is evident in its ability to set targets aflame in a single bite.\n\nDomesticated\nAttempting to pacify a Phoenix is, quite literally, playing with fire. The Phoenix must be continually set ablaze in order to be tamed. I've seen many turned into dust and ash in the attempt. After it has been pacified, the Phoenix will regain its vitality when it is aflame. Although its compact size prevents the Phoenix from being ridden, its aggressive enflaming has proved to be invaluable in battle. Plus, it can quickly roast up tasty cooked meat and refine raw ores at any time, as a living furance.",
-      "Trans": {"SC":"通用名称: 凤凰\r\n拉丁学名: 未知\r\n时代: 未知\r\n食性: 吞噬火焰\r\n性情: 难以捉摸\r\n\r\n\r\n野生\r\n在最神秘莫测的飞行生物之中, 最著名的凤凰流传在世世代代不同种类的传说之中。这些神话随着时间的流逝经常被改变, 而不变的一点是, 火焰代表着净化与重生, 而凤凰用自身体现了这个永恒的生死循环的过程。\r\n也许是荒漠中极端的热浪重塑了凤凰, 这种“超级炙热”的终结亦使万物回归尘土。虽然凤凰的性情对大多数野生动物来讲是难以捉摸的, 但如果将其激怒, 它一口就能点燃目标的凶狠能力就会表现出来。\r\n\r\n\r\n家养\r\n想要试图去驯服凤凰, 毫不夸张地说这就是在玩火。凤凰必须不断地释放烈火才能被驯服。许许多多尝试驯服的人, 最终都回归尘土与灰烬了。\r\n当凤凰被平息下来, 它将在燃烧的时候重新恢复活力! 虽然紧凑的体型使凤凰无法被骑乘, 但它的侵略性的燃烧已被证明在战斗中是无价的。此外, 它可以随时随快速地烤出美味的熟肉, 甚至还能作为一个移动的精炼炉精炼生铁!","JA":""},
+      "Trans": {"SC":"通用名称: 凤凰\r\n物种: 未知\r\n时代: 未知\r\n食性: 吞噬火焰\r\n性情: 难以捉摸\r\n\r\n\r\n野生\r\n在最神秘莫测的飞行生物之中, 最著名的凤凰流传在世世代代不同种类的传说之中。这些神话随着时间的流逝经常被改变, 而不变的一点是, 火焰代表着净化与重生, 而凤凰用自身体现了这个永恒的生死循环的过程。\r\n也许是荒漠中极端的热浪重塑了凤凰, 这种“超级炙热”的终结亦使万物回归尘土。虽然凤凰的性情对大多数野生动物来讲是难以捉摸的, 但如果将其激怒, 它一口就能点燃目标的凶狠能力就会表现出来。\r\n\r\n\r\n家养\r\n想要试图去驯服凤凰, 毫不夸张地说这就是在玩火。凤凰必须不断地释放烈火才能被驯服。许许多多尝试驯服的人, 最终都回归尘土与灰烬了。\r\n当凤凰被平息下来, 它将在燃烧的时候重新恢复活力! 虽然紧凑的体型使凤凰无法被骑乘, 但它的侵略性的燃烧已被证明在战斗中是无价的。此外, 它可以随时随快速地烤出美味的熟肉, 甚至还能作为一个移动的精炼炉精炼生铁!","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -77152,7 +77522,7 @@
     {
       "NamespaceHash": "Content::1826887941",
       "Source": "Common name:\nDeinonychus\nSpecies: Deinonychus magna pede\nTime: Cretaceous\nDiet: Carnivore\nTemperament: Aggressive\n\nWild\nBy the time you hear the scurrying claws of the Deinonychus, it's often too late. Superior hunters, they leap from a hiding place and pounce on their prey. The Deinonychus is an agile climber as well, jumping from wall ledge to wall ledge as it seeks high vantage points to lie in wait. A hungry Deinonychus tends to be fearless and will hunt prey much larger than itself, latching onto a dinosaur's back with its sickle-shaped claws, then starting to feed before its victim is even dead. While it likes its meat fresh, a Deinonychus isn't above scavenging a carcass if no other food is available.\n\nDomesticated\nRaising a Deinonychus in captivity requires an ample food supply, as they have a fast metabolism to match their high activity level. The Deinonychus is also fiercely territorial near nests with eggs, even if the eggs aren't its own. This makes breeding successive generations a hazardous process. Unless raised from eggs, they cannot be tamed; the hunter instinct of a wild Deinonychus is so strong that it reflexively pounces on a would-be master.",
-      "Trans": {"SC":"通用名称: 恐爪龙\r\n拉丁学名: Deinonychus magna pede\r\n正式名称: 大恐爪龙\r\n时代: 白垩纪\r\n食性: 肉食\r\n性情: 好战\r\n\r\n\r\n野生\r\n当您听到恐爪龙急速奔跑的声音时, 就已经太晚了。它们是高超的猎手, 从藏身之处一跃而起, 扑向猎物。恐爪龙也是一个敏捷的攀爬者, 它会寻找高处的有利位置以等待。\r\n饥饿的恐爪龙往往无所畏惧, 会捕食比自己大得多的猎物, 用镰刀状的爪子抓住恐龙的背, 然后在猎物还没死之前就开始进食。虽然它喜欢新鲜的肉, 但如果没有其他食物可用, 恐爪龙也会选择食用尸体。\r\n\r\n\r\n家养\r\n在圈养条件下饲养恐爪龙需要充足的食物供应, 因为它们的新陈代谢速度很快, 以适应它们的高活动水平。恐爪龙在产蛋的巢穴附近也有很强的领地意识, 即使这些蛋不是它自己的。这使得连续繁殖成为一个危险的过程。\r\n除非从蛋中长大, 否则它将无法被驯服；野生恐爪龙的猎人本能非常强烈, 它会反射性地扑向主人。","JA":""},
+      "Trans": {"SC":"通用名称: 恐爪龙\r\n拉丁学名: Deinonychus magna pede\r\n正式名称: 巨趾恐爪龙\r\n时代: 白垩纪\r\n食性: 肉食\r\n性情: 好战\r\n\r\n\r\n野生\r\n当您听到恐爪龙急速奔跑的声音时, 就已经太晚了。它们是高超的猎手, 从藏身之处一跃而起, 扑向猎物。恐爪龙也是一个敏捷的攀爬者, 它会寻找高处的有利位置以等待。\r\n饥饿的恐爪龙往往无所畏惧, 会捕食比自己大得多的猎物, 用镰刀状的爪子抓住恐龙的背, 然后在猎物还没死之前就开始进食。虽然它喜欢新鲜的肉, 但如果没有其他食物可用, 恐爪龙也会选择食用尸体。\r\n\r\n\r\n家养\r\n在圈养条件下饲养恐爪龙需要充足的食物供应, 因为它们的新陈代谢速度很快, 以适应它们的高活动水平。恐爪龙在产蛋的巢穴附近也有很强的领地意识, 即使这些蛋不是它自己的。这使得连续繁殖成为一个危险的过程。\r\n除非从蛋中长大, 否则它将无法被驯服；野生恐爪龙的猎人本能非常强烈, 它会反射性地扑向主人。","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -77416,7 +77786,7 @@
     {
       "NamespaceHash": "Content::1638334330",
       "Source": "Common name:\nReaper\nSpecies: Unknown\nTime: Unknown\nDiet: Carnivore\nTemperament: Aggressive\n\nWild\nAt home in the cavern's deepest chambers, Reapers are towering, terrifying apex predators. Beyond overwhelming their prey with fangs and claws, Reapers can burrow underground to set an ambush and fire acidic projectiles from their tails.\n\nYet it is their macabre method of reproduction that is their most frightening feature. Bizarrely, a female Reaper's tail doubles as a reproductive organ, but only when piercing human survivors. Once impregnated, the survivor carries the young reaper until it bursts from their chest in a grotesque, disturbing spectacle.\n\nDomesticated\nIf impregnated by a female Reaper, I strongly urge that the survivor kill the embryo via exposure to radiation. However, there are rumors that newborn Reapers might imprint themselves on a survivor who possesses a Reaper Pheromone Gland.\n\nThis has led some mad survivors with dreams of riding on the back of a Reaper to try seeing the gestation period through to the end, but that is extremely dangerous, not to mention disgusting.",
-      "Trans": {"SC":"通用名称: 死神\r\n拉丁学名: 未知\r\n时代: 未知\r\n食性: 肉食\r\n性情: 好战\r\n\r\n\r\n野生\r\n生活在洞穴深处的死神是庞大而恐怖的超级掠食者。除了令人不寒而栗的尖牙利爪, 死神还能够钻到地底下伺机而动, 并用能够使用尾巴弹射出炙热的酸性液体。\r\n而最让人毛骨悚然的是她们恐怖的繁殖方式。死神王后以尾巴作为生殖器官进行打击, 但是只会对人类生存者才有用。一旦生存者怀上了死神王后的种, 寄主就会一直携带着幼年死神, 直到一日它破腹而出, 想想就令人胆寒...\r\n\r\n\r\n家养\r\n如果你怀上了一个死神王后的种, 强烈建议这名生存者通过接受辐射的形式把胚胎杀死。而有传言称, 幼年死神会对拥有死神信息素腺体的生存者们产生“铭印”现象。\r\n所以就有些梦想着驾驭死神的疯子会尝试经历这段痛苦的妊娠期, 直到分娩为止。但是这个事情真的十分危险, 更不用说多令人作呕了。","JA":""},
+      "Trans": {"SC":"通用名称: 死神\r\n物种: 未知\r\n时代: 未知\r\n食性: 肉食\r\n性情: 好战\r\n\r\n\r\n野生\r\n生活在洞穴深处的死神是庞大而恐怖的超级掠食者。除了令人不寒而栗的尖牙利爪, 死神还能够钻到地底下伺机而动, 并用能够使用尾巴弹射出炙热的酸性液体。\r\n而最让人毛骨悚然的是她们恐怖的繁殖方式。死神王后以尾巴作为生殖器官进行打击, 但是只会对人类生存者才有用。一旦生存者怀上了死神王后的种, 寄主就会一直携带着幼年死神, 直到一日它破腹而出, 想想就令人胆寒...\r\n\r\n\r\n家养\r\n如果你怀上了一个死神王后的种, 强烈建议这名生存者通过接受辐射的形式把胚胎杀死。而有传言称, 幼年死神会对拥有死神信息素腺体的生存者们产生“铭印”现象。\r\n所以就有些梦想着驾驭死神的疯子会尝试经历这段痛苦的妊娠期, 直到分娩为止。但是这个事情真的十分危险, 更不用说多令人作呕了。","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -77489,7 +77859,7 @@
     {
       "NamespaceHash": "Content::4239014294",
       "Source": "Common name:\nNameless\nSpecies: Unknown\nTime: Unknown\nDiet: Carnivore\nTemperament: Aggressive\n\nWild\nThe origins of the Nameless remain a mystery, but wherever they came from, these vicious creatures are nothing to scoff at, as they are rarely found alone. Common Nameless act in a subservient role to their pack's alpha, and will quickly heed its call to battle.\n\nThough savage in nature the Nameless are deceptively intelligent. When hurt, they burrow underground to recover and protect themselves from further damage. Fortunately, they are highly susceptible to damage and burns from Charge based light sources, and exploiting this weakness can save a survivor's life.\n\nDomesticated\nAll attempts to pacify a Nameless have failed. Each one has an extremely powerful bond with its pack leader, and for survivors, it might as well be unbreakable.",
-      "Trans": {"SC":"通用名称: 无名怪\r\n拉丁学名: 未知\r\n时代: 未知\r\n食性: 肉食\r\n性情: 好战\r\n\r\n\r\n野生\r\n无名怪的起源至今仍然是个未解之谜, 但是无论它起源何处, 这个恶魔都没有值得嘲笑之处, 它们从不单独出现。普通的无名怪会追随它们族群首领的一切行为, 并且会快速的注意到战斗呼唤。\r\n看似举止野蛮的无名怪实际上非常聪明。当他们受到伤害时, 它们会挖洞遁地保护自己免受进一步的伤害。幸运的是, 它们很容易受到电荷光的伤害和炙烤, 只要利用这个弱点就可以救人于水火之中。\r\n\r\n\r\n家养\r\n所有试图驯服无名怪的尝试都以失败告终。无名怪们之间拥有牢不可破的纽带, 区区人类是无法征服的。","JA":""},
+      "Trans": {"SC":"通用名称: 无名怪\r\n物种: 未知\r\n时代: 未知\r\n食性: 肉食\r\n性情: 好战\r\n\r\n\r\n野生\r\n无名怪的起源至今仍然是个未解之谜, 但是无论它起源何处, 这个恶魔都没有值得嘲笑之处, 它们从不单独出现。普通的无名怪会追随它们族群首领的一切行为, 并且会快速的注意到战斗呼唤。\r\n看似举止野蛮的无名怪实际上非常聪明。当他们受到伤害时, 它们会挖洞遁地保护自己免受进一步的伤害。幸运的是, 它们很容易受到电荷光的伤害和炙烤, 只要利用这个弱点就可以救人于水火之中。\r\n\r\n\r\n家养\r\n所有试图驯服无名怪的尝试都以失败告终。无名怪们之间拥有牢不可破的纽带, 区区人类是无法征服的。","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -77579,7 +77949,7 @@
     {
       "NamespaceHash": "Content::118345858",
       "Source": "Common name:\nDodo\nSpecies: Raphus replicare\nTime: Late Holocene\nDiet: Herbivore\nTemperament: Oblivious\n\nWild\nRaphus replicare (more commonly known as the Dodo Bird) is quite possibly the dumbest creature I've ever seen in my life. It wanders around the beaches of the Island, pecking berries off bushes, and being eaten by all manner of carnivore. Without the Dodo, the whole Island's food chain would disintegrate.\n\nThis subspecies of the Dodo has developed an unbelievably clever way to sustain itself: they mate constantly. I'm fairly convinced that they reach full maturity within a week of being born.  This is the only trait keeping them populous on the island. \n\nDomesticated\nWhile it can be done, there is almost no reason to domesticate a Raphus replicare. It cannot carry enough to be a beast of burden, it does not provide much food, and it's too stupid to show companionship. It could work as a last-ditch food source, though, so I suppose keeping some around for \"lean times\" has a certain logic.",
-      "Trans": {"SC":"通用名称: 愚鸠\r\n拉丁学名: Raphus replicare\r\n正式名称: 速生愚鸠\r\n时代: 晚全新世\r\n食性: 植食\r\n性情: 愚钝\r\n\r\n\r\n野生\r\n速生愚鸠 (俗称\"渡渡鸟\") 可能是我见过最愚蠢的动物了。它在孤岛的海滩四处游走, 啄食灌木丛中的浆果养肥自己, 然后又用自己的肉身养活众多的肉食动物。毫不夸张地说, 如果没有愚鸠的存在, 整个岛上的食物链很有可能土崩瓦解。\r\n这种愚鸠可能已经演化出一套难以置信的聪明机制来维持自己的种群数量: 不断交配 -- 这也正是其得名的原因。我相信, 它们在出生后的一周内就能长到性成熟。这也是这种数量十分庞大的愚鸠显著的特征。\r\n\r\n\r\n家养\r\n尽管可以驯化, 但几乎没人能给出驯服速生愚鸠令人信服的理由 -- 体型太小, 不适合作为驮兽, 也提供不了多少食物; 智力低下, 不通人情冷暖。\r\n但也许, 它可能算是最后的粮食储备...至少, 我觉得在困难时期到来之前, 未雨绸缪总归是件好事。","JA":""},
+      "Trans": {"SC":"通用名称: 渡渡鸟\r\n拉丁学名: Raphus replicare\r\n正式名称: 速生愚鸠\r\n时代: 晚全新世\r\n食性: 植食\r\n性情: 愚钝\r\n\r\n\r\n野生\r\n速生愚鸠 (俗称\"渡渡鸟\") 可能是我见过最愚蠢的动物了。它在孤岛的海滩四处游走, 啄食灌木丛中的浆果养肥自己, 然后又用自己的肉身养活众多的肉食动物。毫不夸张地说, 如果没有愚鸠的存在, 整个岛上的食物链很有可能土崩瓦解。\r\n这种愚鸠可能已经演化出一套难以置信的聪明机制来维持自己的种群数量: 不断交配 -- 这也正是其得名的原因。我相信, 它们在出生后的一周内就能长到性成熟。这也是这种数量十分庞大的愚鸠显著的特征。\r\n\r\n\r\n家养\r\n尽管可以驯化, 但几乎没人能给出驯服速生愚鸠令人信服的理由 -- 体型太小, 不适合作为驮兽, 也提供不了多少食物; 智力低下, 不通人情冷暖。\r\n但也许, 它可能算是最后的粮食储备...至少, 我觉得在困难时期到来之前, 未雨绸缪总归是件好事。","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -77691,8 +78061,68 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     }
   ],
-  //2026-11-11 18:10:53
+  //2026-11-18 23:46:32
   "Var": [
+    {
+      "NamespaceHash": "Content::2141312471",
+      "Source": "Stack",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::2269529243",
+      "Source": "BountyCompleted",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::513293675",
+      "Source": "BountyExpired",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::2875053761",
+      "Source": "mods",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::3841210108",
+      "Source": "prefix",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::1256778803",
+      "Source": "num1",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::1482507229",
+      "Source": "num2",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::3892900034",
+      "Source": "m",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1732284524",
+      "Source": "Destroy",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::1732284524", //GMgun
+      "Source": "Destroy",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
     {
       "NamespaceHash": "GraphLiteral::1003214290",
       "Source": "Empty",
@@ -81115,19 +81545,19 @@
     {
       "NamespaceHash": "DT_Milestones_Dragontopia_Gargantar::3058968618",
       "Source": "Grab 15 enemy creatures with a Gargantar",
-      "Trans": {"SC":"用吞岳龙吞纳 15 只敌对生物","JA":""},
+      "Trans": {"SC":"用吞岳龙吞食 15 只敌对生物","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "DT_Milestones_Dragontopia_Gargantar::2959996789",
       "Source": "Grab 3 enemy creatures with a Gargantar",
-      "Trans": {"SC":"用吞岳龙吞纳 3 只敌对生物","JA":""},
+      "Trans": {"SC":"用吞岳龙吞食 3 只敌对生物","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "DT_Milestones_Dragontopia_Gargantar::1977135172",
       "Source": "Grab 40 enemy creatures with a Gargantar",
-      "Trans": {"SC":"用吞岳龙吞纳 40 只敌对生物","JA":""},
+      "Trans": {"SC":"用吞岳龙吞食 40 只敌对生物","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
