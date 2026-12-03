@@ -1854,7 +1854,7 @@
     {
       "NamespaceHash": "4D715D26443FC76B44E021B66D16648F", //TLC镰刀龙
       "Source": "Cross Swipe",
-      "Trans": {"SC":"双爪攻击","JA":""},
+      "Trans": {"SC":"双重挥斩","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":"1031530222"}
     },
     {
@@ -2709,12 +2709,6 @@
       "Trans": {"SC":"已成型","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
-    //{
-    //  "NamespaceHash": "GraphLiteral::4046092849", //不能翻译
-    //  "Source": "Use",
-    //  "Trans": {"SC":"Use","JA":""},
-    //  "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    //},
     {
       "NamespaceHash": "GraphLiteral::1926392779",
       "Source": "SUPPRESSED",
@@ -29302,13 +29296,6 @@
       "NamespaceHash": "GraphLiteral::2341959008",
       "Source": "Chance to produce double",
       "Trans": {"SC":"双倍产出几率","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "GraphLiteral::46084092",
-      "Source": "Duration",
-      "Trans": {"SC":"","JA":""},
-      //暂时不翻译
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -62197,55 +62184,6 @@
     //  "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     //},
     {
-      "NamespaceHash": "GraphLiteral::1063735600",
-      "Source": "Health",
-      "Trans": {"SC":"","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-      //重点标记-巨盗龙羽毛继承-翻译可能会出问题
-    },
-    {
-      "NamespaceHash": "GraphLiteral::3011605248",
-      "Source": "Stamina",
-      "Trans": {"SC":"","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-      //重点标记-巨盗龙羽毛继承-翻译可能会出问题
-    },
-    {
-      "NamespaceHash": "GraphLiteral::3248292783",
-      "Source": "Torpidity",
-      "Trans": {"SC":"","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-      //重点标记-巨盗龙羽毛继承-翻译可能会出问题
-    },
-    {
-      "NamespaceHash": "GraphLiteral::691314809",
-      "Source": "Oxygen",
-      "Trans": {"SC":"","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-      //重点标记-巨盗龙羽毛继承-翻译可能会出问题
-    },
-    {
-      "NamespaceHash": "GraphLiteral::1981674865",
-      "Source": "Food",
-      "Trans": {"SC":"","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-      //重点标记-巨盗龙羽毛继承-翻译可能会出问题
-    },
-    {
-      "NamespaceHash": "GraphLiteral::2420363974",
-      "Source": "Weight",
-      "Trans": {"SC":"","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-      //重点标记-巨盗龙羽毛继承-翻译可能会出问题
-    },
-    {
-      "NamespaceHash": "GraphLiteral::1993336256",
-      "Source": "Melee",
-      "Trans": {"SC":"","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-      //重点标记-巨盗龙羽毛继承-翻译可能会出问题
-    },
-    {
       "NamespaceHash": "GraphLiteral::1584929798",
       "Source": "Unbond (",
       "Trans": {"SC":"断联 (","JA":""},
@@ -76963,49 +76901,87 @@
       "Config": {"Item":false,"Dino":true,"Default_Hash":""}
     }
   ],
-  //生物图鉴 - 2026-11-18 04:37:10
+  //生物图鉴 - 2026-12-03 22:07:36
   "CreatureDossier": [
+    {
+      "NamespaceHash": "GraphLiteral::3089279206",
+      "Source": "Common Name: Gloon\r\nSpecies: Microluminis pupulis \r\nTime: Necrocene\r\nDiet: Carnivore\r\nTemperament: Repellant\r\n\r\nOverview\r\nOur kingdom's perimeter is plagued by the fever dreams of a mad wizard! Consider this floating little freak, the ‘Gloon,’ as my Thralls have named it. I refuse to speak the word again. They are, to me, Oddities. Edmund Rockwell must have fashioned these repulsive balloon animals to function like the charge-absorbing pets Helena Walker was able to tame, aboard the ARK that eventually delivered her old friend to our doorstep. I very much doubt the potential utility of such an Oddity can outshine its absurdity.\r\n\r\nApplications\r\nIn her archived field notes from that malfunctioning orbital arcology, Walker described the ability of bioluminous creatures to attract or repel various cavern-dwelling mutants. These Oddities seem similarly capable of manipulating the invasive creatures at our borders, but I am loath to tolerate their use as living so-called ‘charge lanterns’. Like their clever but cowardly master, Rockwell’s gifts tend to come with a curse.\r\n\r\nThe pupils of the Oddities can widen or contract to flood an area with charged light or focus it into destructive lasers. It can also wriggle those same glowing spots across its bulbous eye-sacs to mesmerize the weak-minded. Most annoyingly, the Oddities can warp light around themselves to effectively become invisible.\r\n\r\nAs if their ocular abilities weren’t confounding enough, the bilious spit of these floating gaslights seems to enrage any nearby aberrations. Although my Thralls have learned to isolate and tame the little Oddities by destroying their attendant revenants, I have expressly forbidden their use within our city limits. I think I may decree summary execution for any of my subjects who dares call them a ‘Gloon’ henceforth. Damn.",
+      "Trans": { "SC": "", "JA": "" },
+      "Config": { "Item": false, "Dino": false, "Default_Hash": "" }
+    },
+    
+    {
+      "NamespaceHash": "GraphLiteral::136233018",
+      "Source": "Common Name: Aureliax\r\nSpecies: Draconis superbus\r\nTime: Necrocene\r\nDiet: Carnivore\r\nTemperament: Proudly Aloof\r\n\r\nOverview\r\nProject Aureliax was an early attempt to engineer an auspicious guardian for Arat Prime, obviously inspired by the legendary dragons of East Asia. These serpentine creatures were given a suite of telekinetic enhancements, including an eerie ability to levitate.\r\n\r\nOn our first sighting of a Titan rampaging through the post-Cataclysmic world at large, we realized these would-be protectors were overmatched and sealed them away with us under the Great Dome. But lately I find myself reevaluating the usefulness of Aureliax as airpower for our military forces.\r\n\r\nApplications\r\nEarning the trust of one of these supercilious serpents is a challenge... A Thrall must bring gifts to an Aureliax in order to prove their worth. Once satisfied with its tribute, the dragon will coil itself into an ovoid chrysalis to begin the imprinting process. This temporarily helpless egg-shaped bundle must be defended until it ‘hatches’ a newly-bonded Aureliax.\r\n\r\nAn Aureliax can carry multiple beasts of burden in its airborne coils and protect them with an array of celestial powers. Depending on their mood, they might breathe life or death, locally warp reality to help or hinder flying creatures, or raise icy pillars and spikes to throw allies or stab enemies.\r\n\r\nWhile not the most intimidating creature in our menagerie, an Aureliax is the envy of the earthbound.\r\n",
+      "Trans": { "SC": "", "JA": "" },
+      "Config": { "Item": false, "Dino": false, "Default_Hash": "" }
+    },
+    {
+      "NamespaceHash": "GraphLiteral::1309002674",
+      "Source": "Common Name: Gigadesmodus\r\nSpecies: Gigadesmodus regius\r\nTime: Necrocene\r\nDiet: Carnivore\r\nTemperament: Ruthlessly Aggressive\r\n\r\nOverview\r\nOur gene-forges have at long last delivered a singular regal mount worthy of my esteem! Gigadesmodus is a truly intimidating chiropteran steed unparalleled in history or legend. This mighty colossus will earn the respect and awe of all who see it winging across the skies above our kingdom.\r\n\r\nApplications\r\nIn war-readiness, Gigadesmodus surpasses every measure. That fearsome strength means it can easily carry my mobile command center on its back while hauling any behemoth high above a battlefield. Echolocation allows Gigadesmodus to navigate in complete darkness, and its nocturnal aggression fuels a relentless pursuit of my enemies. \r\n\r\nIf any challenge to my authority were to arise, they would have little hope of overcoming the ferocious creature’s combat prowess. I’ve altered the metabolism of Gigadesmodus to promote rapid healing with every bite it delivers, and to share its regenerative power with me.\r\n\r\nGigadesmodus carries a reservoir of consumed blood mixed with Red Element that can deal with my enemies at a significant distance. And in the event an example must be made, the beast’s sharp tail can be employed to deliver a devastating finishing blow.\r\n\r\nI am truly delighted with this living emblem of my enduring majesty! Long shall we reign.\r\n",
+      "Trans": { "SC": "", "JA": "" },
+      "Config": { "Item": false, "Dino": false, "Default_Hash": "" }
+    },
+    {
+      "NamespaceHash": "GraphLiteral::4125880044",
+      "Source": "Common Name: Malwyn\r\nSpecies: Vulpes daemonicus \r\nTime: Necrocene\r\nDiet: Omnivore\r\nTemperament: Cold-heartedly Tenacious\r\n\r\nOverview\r\nIt took several decades longer than expected, but at last we have achieved a breakthrough in the artificial hyper-evolution of our Veilwyn familiars into more imposing creatures. Red Element will fuse with Vulpite to create a new amalgam we call Sanguine Vulpite. And introducing Sanguine Vulpite into the system of a young Veilwyn will result in a most fearsome and regal mount. Let’s call it a Malwyn.\r\n\r\nApplications\r\nHere is a creature with a single-minded focus on threat elimination. Unlike its more benevolent cousin, the Solwyn, a Malwyn has no interest in safe exploration or play. It will instead identify prey, focus all its terrible malice onto that unlucky target, and attack. With its enhanced teleabsorptive abilities, a Malwyn can slow regenerative processes, induce sluggishness, and create frailty where none existed before.\r\n\r\nWhile its climbing prowess is a disappointment compared to the Solwyn breed, a Malwyn will more readily use its teleportational ability to pounce on its prey across great distances. Some of my Thralls have complained about the prolonged deactivation period of the Malwyn’s portals. Those who do are unworthy of one of these austere mounts. The ruthless efficiency of this majestic creature makes it the ideal beast to lead a hunting party.\r\n",
+      "Trans": { "SC": "", "JA": "" },
+      "Config": { "Item": false, "Dino": false, "Default_Hash": "" }
+    },
+    {
+      "NamespaceHash": "GraphLiteral::1298530203",
+      "Source": "Common Name: Solwyn\r\nSpecies: Vulpes angelicus \r\nTime: Necrocene\r\nDiet: Omnivore\r\nTemperament: Resolutely protective\r\n\r\nOverview\r\nOne of our geologists discovered a potentially-exploitable new mineral resource while surveying the perimeter for veins of Element. Some of this novel substance -- which she named ‘Vulpite’ -- was ingested by her mutant companion before she could stop it. Her juvenile Veilwyn underwent an unexpected metamorphosis during its next teleportation, increasing in mass, muscle density, and cognitive response.\r\nWith its strength, speed, and extraordinary abilities enhanced by Vulpite, this once-diminutive pet can now carry a rider across the Antarctic wastes at great speed. We decided to call her majestic new mount a Solwyn.\r\n\r\nApplications\r\nAny young Veilwyn fed enough Vulpite will become a Solwyn. This miraculous fox-mount protects its rider from the ravages of our environment, as they speed together across glacial terrain, up sheer ice cliffs, and through frigid polar waters. \r\n\r\nA Solwyn can use its cryokinesis to create fragile ice-bridges or project sharp ice shards. Its ability to generate localized wormholes allows the creature to tuck itself into a quantum hideaway for later retrieval. The Solwyn’s Vulpite-enhanced system gives it greatly increased strength, healing factor, and velocity.\r\n\r\nSuch uncanny traversal abilities and portability would seem to make the Solywn an ideal mount for scouting applications. Best of all, a Solwyn's drive to protect its bonded Thrall has also expanded, making it more than a match for any modestly-sized threat to its rider.\r\n",
+      "Trans": { "SC": "", "JA": "" },
+      "Config": { "Item": false, "Dino": false, "Default_Hash": "" }
+    },
+    {
+      "NamespaceHash": "GraphLiteral::3068648163",
+      "Source": "Common Name: Thrall\r\nSpecies: Homo servilis\r\nTime: Necrocene\r\nDiet: Sanguinovore\r\nTemperament: Eternally Obedient\r\n\r\nOverview\r\nRegrettably I must impose a rigid and clear social hierarchy to ensure our ongoing survival. There must be a clear division of status in our kingdom between the citizenry and our vast underclass of worker drones. Still, we must recognize and reward the best of our clones, for the greater good.\r\n\r\nWe have already had to accept the harsh reality that our labor force must also serve as our food source… But we will need a class of loyal taskmasters to oversee their efforts, while also ensuring they continue to share their precious lifeblood on demand. Perhaps we could make a ceremony of that process, thereby celebrating their contribution to the ongoing survival of our people.\r\n\r\nApplications\r\nCertain of our worker stock have proven themselves loyal and worthy of promotion. These select few thralls can be trusted with a modicum of our bioengineered power to help them maintain order. Supervision of the enthralled can be assured via remote connection with their neural centers, making it possible to assert control of their higher functions if necessary.  While our thralls keep the peace, we can turn our attention to larger threats inside and outside the kingdom.\r\n",
+      "Trans": { "SC": "", "JA": "" },
+      "Config": { "Item": false, "Dino": false, "Default_Hash": "" }
+    },
     {
       "NamespaceHash": "GraphLiteral::2400109934",
       "Source": "Species: Axolotl medicaemicus\r\n\r\nTime: Holocene\r\n\r\nDiet: Carnivore\r\n\r\nTemperament: Benevolent\r\n\r\n\r\nWild\r\n\r\nThis little charmer may be the first truly altruistic organism I've ever encountered. These salamandrous samaritans wander round healing the injured and sick… Even the fiercest predators seem keenly aware of the Tidepup's benevolence, granting them safe passage across the ARKs free from predation. So here’s living proof that the ‘fittest’ can survive by choosing kindness.\r\n\r\n\r\nDomesticated\r\n\r\nBefriending a Tidepup is amazingly easy. Demonstrate your compassionate nature by bringing it your injured pets to heal, until it's tuckered out. Allow the creature to rest a bit before repeating the process, and soon it will see you as a kindred spirit. You’ll know you’ve earned its trust when you feel those healing hands on your shoulder. It will even make room for a SECOND shoulder-pet as it travels on you!\r\n\r\nYou're always safer with a Tidepup around. Your gentle new friend will help you recover from any misfortune or malady, and cleanse you of any debilitating toxin or condition. Should it be gravely injured, your patron healer will curl up into a portable lucky charm until it can recuperate.\r\n\r\nOnce you prove yourself worthy through good works, your Tidepup can expand itself into a thorny dragon-sized amphibious mount with an equally-extended curative range. In its larger form, this gentle giant will monitor friends for sickness and injury and minister to them as needed.",
-      "Trans": {"SC":"","JA":""},
+      "Trans": {"SC":"通用名称: 潮佑螈\r\n拉丁学名: Axolotl medicaemicus\r\n正式名称: 善疗潮佑螈\r\n时代: 全新世\r\n食性: 肉食\r\n性情: 仁善\r\n\r\n\r\n野生\r\n这个惹人喜爱的小家伙，或许是我迄今为止发现的第一种真正具有利他性的生物。这些乐善好施的蝾螈四处游走，主动救治受伤或患病的生物……就连最凶猛的掠食者似乎也深知潮佑螈的善意，从不将它们视作猎物，任由它们在各个方舟上自由活动。它们的存在便是最好的证明：在适者生存的自然法则下，善良同样可以成为一种生存优势。\r\n\r\n\r\n家养\r\n与潮佑螈建立友谊出乎意料地容易。将受伤的宠物带到它面前，让它为这些宠物疗伤，便能向它展现你的善意。待它疲惫不堪时，让它稍作休息，再重复这一过程。用不了多久，它便会将你视为与它志趣相投的伙伴。当那双具有治愈能力的小手搭上你的肩膀时，你便知道自己已经赢得了它的信任。它甚至会在栖于你肩头随你出行时，为第二只肩宠留出位置!\r\n有潮佑螈相伴，生存便多了一份保障。无论你遭遇意外还是染上疾病，这位温柔的新朋友都会帮助你康复，并清除那些令你虚弱的毒素或异常状态。倘若它自身遭受重创，这位守护着你的医者便会蜷缩起来，化作一枚可随身携带的幸运护符，直至身体恢复。\r\n当你以善行赢得它的认可后，潮佑螈便能增大自身的体型，成为一头与棘蜥大小相仿的两栖坐骑，其治疗范围也会随之扩大。在这一形态下，这头温柔的巨兽会时刻关注同伴的健康状况，并在它们受伤或患病时及时施以援手。","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+      //善疗; 既指善于治疗, 也指以善心施疗, 体现其仁善与利他性。结合图鉴, 学名可能意在表达“友善的医者”。
     },
     {
       "NamespaceHash": "GraphLiteral::2814358082",
       "Source": "Common Name: Giga\r\n\r\nSpecies: Giganotosaurus furiosa\r\n\r\nTime: Late Cretaceous\r\n\r\nDiet: Carnivore\r\n\r\nTemperament: Wrathful\r\n\r\n \r\n\r\nWild\r\n\r\nSomehow, this monster's gotten even scarier since I first saw one sink its teeth into a giant ape. Wounding a Giganotosaurus drives it into a berserker rage, and it only becomes tougher to beat the worse it gets hurt. Now, though, it seems to be able to share a measure of its fighting fury with allies in the heat of battle... provided they can stay out of its warpath.\r\n\r\nYou should be aware that the Giga has new ways of dealing with anyone or anything that manages to dodge its gnashing jaws. It will stomp its feet and slam its tail down hard to smash and scatter attackers at its rear or underfoot.\r\n\r\n\r\nDomesticated\r\n\r\nBreaking one of these behemoths won't be easy. Even if you can get a Giga's attention by killing alpha-level threats, you'll still have an omega-level fight to survive. Let the Giga exhaust itself attacking you, then fight back to provoke its rage. Hang in there long enough to wear the enraged Giga down, and you might just be able to subdue it.\r\n\r\nIt's more than worth the mortal danger to win this war-beast to your cause. Just aim your Giga at the adversary, and jump clear as its terrible rage flares up. Keep a safe distance, and you'll feel its gigantic ferocity embolden you & your allies to tear through enemy forces together!",
-      "Trans": {"SC":"通称：南方巨兽龙\r\n\r\n物种：暴怒南方巨兽龙\r\n\r\n时代：白垩纪晚期\r\n\r\n食性：食肉\r\n\r\n性情：暴怒\r\n\r\n \r\n\r\n野生\r\n\r\n第一次见到这头怪物时，它正一口咬住一头巨猿。谁能想到，如今它竟变得更可怕了。受伤的南方巨兽龙会陷入狂暴，而且伤得越重，就越难对付。现在，它似乎还能在酣战中将几分怒火传给盟友……前提是，盟友别挡在它冲杀的路上。\r\n\r\n别以为躲开它的利齿就能脱险。对付那些躲过啃咬的敌人，南方巨兽龙现在另有办法：重踏地面，猛砸巨尾，把脚下和身后的袭击者打得四散横飞。\r\n\r\n\r\n驯养\r\n\r\n想让这种庞然大物低头，绝非易事。击杀精英级强敌，或许能引来它的注意；可接下来，还得在一场终极恶战中活下来。先让它不断攻击你，耗掉体力，再还击激怒它。咬牙撑住，等它在狂怒中筋疲力尽，你才有机会将它制伏。\r\n\r\n纵然要赌上性命，这头战争巨兽也值得你去争取。让它朝向敌人，在那股骇人的怒火爆发时及时跳开。保持安全距离，你与盟友仍能从它滔天的凶威中汲取勇气，合力撕开敌阵！","JA":""},
+      "Trans": {"SC":"通用名称: 南方巨兽龙\r\n拉丁学名: Giganotosaurus furiosa\r\n正式名称: 暴怒南方巨兽龙\r\n时代: 晚白垩世\r\n食性: 肉食\r\n性情: 盛怒\r\n\r\n\r\n野生\r\n不知为何，自从我初次目睹这只怪物将利齿深深嵌入一只巨型猿类的身体以来，它似乎变得更加可怕了。当南方巨兽龙受伤，它会陷入狂战士般的暴怒，随着伤势加重，它也更加难以击败。而现如今，它似乎能够在激烈的战斗中将自身的一部分怒火传递给盟友...前提是它们能够避开它肆虐的路径。\r\n但真正值得注意的是，南方巨兽龙如今有了全新的攻击手段：当它的对手或猎物侥幸躲过它的噬咬后，它会重踏地面并用力砸下厚重的尾部，将身后或脚下的攻击者击退、砸碎。\r\n\r\n\r\n家养\r\n想要驯服这样一头庞然大物绝非易事。即便你能通过猎杀精英生物来吸引南方巨兽龙的注意，也仍需在接下来这场堪称终极考验的恶战中活下来。先让南方巨兽龙在持续不断地攻击你的过程中精疲力尽，然后展开反击，以激起它的暴怒。只要你能坚持足够久，并在战斗中存活下来，逐渐耗尽这头狂暴巨兽的力量，或许就能将其制服。\r\n为了将这头战争巨兽收入麾下，即使冒着生命危险也是值得的。现在只需将你的南方巨兽龙对准敌人，在它那令人胆寒的怒火爆发时及时跳离...保持安全距离，你便能感受到它那滔天的凶威正鼓舞着你和你的盟友，让你们并肩作战，共同撕碎敌军!","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "GraphLiteral::1349263401",
       "Source": "Common name:\r\nTherizinosaur\r\nSpecies: Therizinosaurus multiensis\r\nTime: Late Cretaceous\r\nDiet: Herbivore\r\nTemperament: Territorial\r\n\r\nWild\r\nLike several other creatures on the ARKs, Therizinosaurus multiensis seems to be adjusting to our presence. It will even give interlopers a couresy warning before attacking. The beast's newfound tolerance works both ways, as tribes no longer see its encroaching populations as an existential threat. That said, a provoked Therizino is more dangerous than ever.\r\n\r\nFrom a safe distance you'll notice a Therizino adapted to delicate foraging will flash longer, sharper claws, while the rippers of a power-harvester get worn and chipped. Get too close, and whichever style of claws it has will tear into you with the same vicious double-swipe attack.\r\n\r\nDomesticated\r\nWe're lucky that it's still easy to tame a Therizino. Sedate one into submission and feed it enough, and it'll eventually fall into line. A moounted Therizino turns out to be more clever and agile than you'd expect, for such a big creature. It can turn on a dime, and hop, onto or over obstacles that'd stop and Allo or Rex in their tracks.\r\n\r\nYou'd be wise to enlist a Therizino's help in your tribe's fight for survival. It's a reliable and tireless harvester and those same reaping blades, are formidable weapons. Saddle one up for the firece protection it gives a rider from attackers and would-be predators.",
-      "Trans": {"SC":"通称：\r\n镰刀龙\r\n物种：剑阵镰刀龙\r\n时代：白垩纪晚期\r\n食性：草食\r\n性情：领地意识强\r\n\r\n野生\r\n和方舟上的一些其他生物一样，剑阵镰刀龙似乎也在逐渐适应我们的存在。如今，闯入它的领地，它甚至会先警告一番才动手。各部落也宽容了不少，不再把侵入领地的镰刀龙视为存亡大患。不过，千万别以为它好惹。被激怒的镰刀龙，比以往更加危险。\r\n\r\n远远观察就会发现，擅长精细采集的镰刀龙，爪子更长、更锋利；偏重威力采集的，利爪往往磨损崩缺。可别因此凑近细看。无论哪种爪子，两记凶狠的连挥，照样能撕开你的皮肉。\r\n\r\n驯养\r\n所幸，镰刀龙依旧不难驯服。将它麻醉放倒，再喂足食物，它最终就会听从指挥。骑上去才会发现，这样的大块头竟也如此机敏灵活。它能瞬间转身，还能跃上或跳过那些让异特龙、霸王龙止步的障碍。\r\n\r\n部落要在这里站稳脚跟，最好请一头镰刀龙助阵。它是可靠又不知疲倦的采集好手；那对收割资源的利爪，到了战场上同样令人胆寒。给它备好鞍吧。面对袭击者和伺机捕食的猛兽，它会凶悍地护住背上的你。","JA":""},
+      "Trans": {"SC":"通用名称: 镰刀龙\r\n拉丁学名: Therizinosaurus multiensis\r\n正式名称: 剑阵镰刀龙\r\n时代: 晚白垩世\r\n食性: 植食\r\n性情: 强领地意识\r\n\r\n\r\n野生\r\n和方舟上的其他一些生物一样，剑阵镰刀龙似乎也正在逐渐适应我们的存在。它甚至会在发动攻击前，先给闯入者一个带着“礼貌”的警告。它这种新出现的容忍似乎是双向的，因为各个部落如今也不再把它日益扩张的族群，视作一种生存层面的严重威胁。尽管如此，一旦被激怒，镰刀龙依然比以往任何时候都更加危险。\r\n只要保持安全距离，你就会注意到其中的差别: 那些更适合精细觅食的镰刀龙，会显露出更长、更锋利的利爪; 而那些惯于高强度采收的个体，爪刃则往往磨损得更加明显，边缘也会崩缺不少。但如果你靠得太近，不管它拥有的是哪一种形态的爪子，都会用同样凶狠的双重挥斩把你撕成碎片。\r\n\r\n\r\n家养\r\n值得庆幸的是，镰刀龙依旧不算难以驯服。只需使用麻醉手段使其放倒后，再持续喂给它足够的食物，它最终便会变得顺从。事实证明，骑乘中的镰刀龙比你想象得还要聪明、灵活，尤其考虑到它那样庞大的体型。它能够迅速转向，也能轻巧地跃上、甚至越过那些足以拦住异特龙或霸王龙的障碍。\r\n在部落的生存之战中，若能让镰刀龙助你一臂之力，无疑是明智之举。它是一名可靠而不知疲倦的采集能手，而那对用于收割植物的利爪，同样是极具威慑力的武器。为其装配鞍具后，无论面对袭击者还是伺机捕食的掠食者，骑手都能得到它强有力的保护。","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "GraphLiteral::4253052168",
       "Source": "Common Name: Enigmasaur\r\nSpecies: Proteus mutabilis\r\nTime: Unknown\r\nDiet: Insectivore\r\nTemperament: Highly adaptable\r\n\r\nWild \r\n\r\nIncreasingly, I find myself struggling to describe the impossible. Until I saw one of these oversized chameleons steal the shape of a nearby Direwolf, I'm not sure I would have believed such an animal could exist. The creature I'm calling an 'Enigmasaur' didn't just appear to become vulpine in response to the Direwolf... it fully transformed into a wolf, enough to be accepted by others and even hunt with its new pack until it could split off and resume its true form and behavior.\r\n\r\nDomesticated \r\n\r\nOnce you know what to look for, you might be able to tell which of the local fauna is really an Enigmasaur in disguise. And if you can manage to tame one, you'll add a living Swiss Army knife to your stable. Impress your target by showing it that you've tamed one of the same creatures it's currently mimicking. Repeat this process as it cycles through multiple forms, until you demonstrate your goodwill.\r\n\r\nOnce you teach your Enigmasaur several forms to pull from its morphic memory, it can retain each creature's useful traits regardless of whichever shape it's currently taken. For example, even after it drops the form of a Pulmonoscorpius to become a Rex, its attacks will stun prey as if it still had a stinger. And returning to its own body will give it access to all of those learned abilities at once! Truly a riddle, wrapped in a mystery, inside an enigma…",
-      "Trans": {"SC":"通用名称: 谜影龙\r\n拉丁学名: Proteus mutabilis\r\n正式名称: 多态谜影龙\r\n时代: 未知\r\n食性: 食虫\r\n性情: 适应性极强\r\n\r\n\r\n野生\r\n我越来越难以描述这些违背常理的事物。在亲眼目睹这种体型庞大的变色龙窃取附近一只恐狼的形态之前, 我恐怕根本不会相信世上竟有这样的生物。我将其命名为“谜影龙”。面对恐狼时, 它并非只是模仿对方的外形...而是彻彻底底地变成了一头狼, 不仅成功得到了狼群的接纳, 甚至能与新加入的狼群一同狩猎, 直到寻得机会脱离群体, 恢复原本的形态与习性。\r\n\r\n\r\n家养 \r\n只要掌握辨识诀窍, 你就有可能看出, 当地野生动物中究竟哪一只才是伪装起来的谜影龙。倘若你成功驯服它, 你的兽群中就相当于多了一把活生生的万能工具。想要赢得目标的认可, 你需要向它展示一只已经被你驯服、且与它当前拟态对象属于同一物种的生物。随着它不断切换不同的形态, 重复这一过程, 直到它充分感受到你的善意。当你教会谜影龙多种生物形态, 并将它们存入形态记忆后, 无论它当前变成何种模样, 都能保留这些生物各自的实用特性。例如, 即使它解除肺蝎形态, 转而变成霸王龙, 它的攻击依然能够像保留着蝎尾毒刺一样, 使猎物陷入眩晕。而当它恢复本体时, 更能同时使用所有已经学会的能力! 这可真是谜影重重, 令人百思不得其解...","JA":""},
+      "Trans": {"SC":"通用名称: 谜影龙\r\n拉丁学名: Proteus mutabilis\r\n正式名称: 多态谜影龙\r\n时代: 未知\r\n食性: 食虫\r\n性情: 适应性极强\r\n\r\n\r\n野生\r\n我越来越难以描述这些违背常理的事物。在亲眼目睹这种体型庞大的变色龙窃取附近一只恐狼的形态之前, 我恐怕根本不会相信世上竟有这样的生物。我将其命名为“谜影龙”。面对恐狼时, 它并非只是模仿对方的外形...而是彻彻底底地变成了一头狼, 不仅成功得到了狼群的接纳, 甚至能与新加入的狼群一同狩猎, 直到寻得机会脱离群体, 恢复原本的形态与习性。\r\n\r\n\r\n家养\r\n只要掌握辨识诀窍, 你就有可能看出, 当地野生动物中究竟哪一只才是伪装起来的谜影龙。倘若你成功驯服它, 你的兽群中就相当于多了一把活生生的万能工具。想要赢得目标的认可, 你需要向它展示一只已经被你驯服、且与它当前拟态对象属于同一物种的生物。随着它不断切换不同的形态, 重复这一过程, 直到它充分感受到你的善意。当你教会谜影龙多种生物形态, 并将它们存入形态记忆后, 无论它当前变成何种模样, 都能保留这些生物各自的实用特性。例如, 即使它解除肺蝎形态, 转而变成霸王龙, 它的攻击依然能够像保留着蝎尾毒刺一样, 使猎物陷入眩晕。而当它恢复本体时, 更能同时使用所有已经学会的能力! 这可真是谜影重重, 令人百思不得其解...","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "GraphLiteral::1613885087",
       "Source": "Common Name: Veilwyn\r\nSpecies: Vulpes frigus\r\nTime: Necrocene\r\nDiet: Omnivore\r\nTemperament: Affectionately Playful\r\n\r\nOverview\r\nThe Turning of our people has gifted us with longevity, great strength, and freedom from starvation. Maintaining the loyalty of our thralls and the obedience of the clones they police for us may require something more than brute intimidation. To this end, I find myself weighing the potential of mutated local wildlife like the Veilwyn. In these early days of our kingdom, an animal companion capable of comforting and protecting our people through the long Antarctic night might also have an inspirational value.\r\n\r\nApplications\r\nThis playful vulpine beast has many unlikely but uncannily useful talents. One can't help but admire a Veilwyn's ability to generate localized wormholes through which to summon a pack of friends that will help protect its master. And even in more peaceful times, these seemingly friendly foxes could subdue would-be predators with their cryogenic bite.\r\n\r\nI may consider pairing my most trusted servants with Veilwyn companions. Perhaps even a thrall deserves the unwavering fidelity of a valiant familiar. This creature could yet become the symbol of my benevolence that elicits the veneration of my vassals. And in this dark tomorrow, their unwavering devotion could serve to remind us all of the humanity we had to set aside in order to survive.\r\n",
-      "Trans": {"SC":"","JA":""},
+      "Trans": {"SC":"通用名称: 霜灵狐\r\n拉丁学名: Vulpes frigus\r\n时代: 死寂世 \r\n食性: 杂食\r\n性情: 亲昵、活泼\r\n\r\n\r\n概述\r\n转化赋予了我们的族人长寿与强大的力量，也使我们免受饥饿之苦。然而，要维系奴仆的忠诚，并让由他们代为监管的克隆人服从管束，恐怕仅凭武力威慑还远远不够。为此，我开始审视霜灵狐这类本土变异生物的潜在价值。在王国初建之际，若能有一种动物在南极漫长的极夜中陪伴我们的族人，为他们带来慰藉与保护，或许也能起到鼓舞人心的作用。转化赋予了我们的族人漫长的寿命与强大的力量，也使我们免受饥饿之苦。然而，要维系奴仆的忠诚，并让那些由他们代为监管的克隆人服从管束，恐怕不能仅凭武力威慑。为此，我开始考虑霜灵狐这类本土变异生物的潜在价值。在王国初建之际，若能有一种动物陪伴我们的族人，在南极漫长的极夜中给予他们慰藉与保护，或许也能起到鼓舞人心的作用。奥西顿计划已经为我们的族人培育出了最理想的守护之兽! 通过向经过耐受性改造的生物注入腥红能量元素，我们成功创造出了一种令人生畏的类人猿，足以称霸南极荒原。\r\n\r\n\r\n用途\r\n这种生性活泼的狐类生物拥有许多出人意料却又极为实用的能力。霜灵狐能够在局部空间开启虫洞，召来一群同伴共同保护自己的主人，这般能力着实令人赞叹。即便在相对和平的时期，这些看似友善的狐狸也能凭借具有冷冻效果的撕咬，制服企图捕食它们的掠食者。\r\n我或许可以考虑为那些最值得信赖的仆从配备霜灵狐作为伙伴。即便是奴仆，或许也值得拥有一只勇敢而忠贞不渝的灵兽。这种生物或许终将成为我仁慈的象征，令臣民对我心生敬仰。而在这黑暗的未来，它们矢志不渝的忠诚，也许能让我们重新忆起那份为了生存而不得不舍弃的人性。","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+      //You awaken in the Necrocene - a brutal, post-Cataclysmic era where the Earth's southern pole has been plunged into eternal night.
     },
     {
       "NamespaceHash": "GraphLiteral::4156877957",
       "Source": "Species:\tPalaeoctopus aquacaptor\r\nTime:\tLate Cretaceous\r\nDiet:\tCarnivore\r\nTemperament:\tMercurial and acquisitive\r\n \r\nWild\r\n\r\nIt seems we Survivors have delved too far, and roused a phantasmic new sea-monster from the depths. Palaeoctopus aquacaptor uses its chromatic camouflage to strike from out of nowhere, seizing the unwary in its crushing tentacles, two at a time. Its fearsome beak can crack the toughest shell or armor to devour the soft innards of its captives.\r\n\r\nIn the rare event it needs to retreat underwater, Palaeoctopus can use its siphon to blast a threat backwards and jet away with surprising speed. Those tentacles let Palaeoctopus scale sheer cliffs to drag itself out of the sea, though it’s understandably much less agile on land.\r\n\r\n\r\nDomesticated\r\n\r\nIts natural toxicity makes Palaeoctopus especially difficult to tranquilize and tame, so sedating one isn’t for the faint of heart… You have to let it drag you in close for a crushing bite, and feed narcotics into its maw while keeping clear of that deadly beak.\r\n\r\nManage to tame a Palaeoctopus, and you’ll never want for ink again. Your new cephalopod supplier can be gently coaxed to provide any color of ink your heart desires. \r\n\r\nWhile it may not set any land speed records, Palaeoctopus can get you up cliffs and over walls… or even onto a moving Ship or platform saddle! Above or below the sea, this formidable mollusk can take a lot of punishment. Just make sure to hold on tight if it uses its underwater jet-propulsion.",
-      "Trans": {"SC":"","JA":""},
+      "Trans": {"SC":"通用名称: 古蛸\r\n拉丁学名: Palaeoctopus aquacaptor\r\n正式名称: 水猎古蛸\r\n时代: 晚白垩世\r\n食性: 肉食\r\n性情: 喜怒无常、贪婪\r\n\r\n\r\n野生\r\n看来我们这些生存者探入了不该涉足的深海，竟惊醒了一种宛如幽灵般的海怪。古蛸善于利用体色变化隐藏自己，常常在猎物毫无察觉时突然发起袭击，用强劲的腕足将其牢牢缠住，甚至能同时捕获两只猎物。它那可怕的喙足以咬碎最坚硬的外壳或护甲，吞食其中柔软的内脏。\r\n古蛸在水中鲜少需要逃避敌害，但一旦有此必要，它便会通过漏斗管喷出强劲的水流，击退敌人，并以惊人的速度脱身。凭借强有力的腕足，古蛸甚至能够拖着身躯爬攀上陡峭的崖壁。不过，它在陆地上的行动远不如在水中灵活，这倒也在情理之中。\r\n\r\n\r\n家养\r\n由于古蛸本身具有毒性，麻醉和驯服它都格外困难。想要让它陷入昏迷，还真需要几分胆量...你必须任由它将你拖到嘴边，冒着被它咬伤的风险，避开那致命的喙，趁机将麻醉药喂入它的口中。\r\n若能成功驯服一只古蛸，今后便不必再为墨汁发愁。只需耐心引导，这位头足类的新伙伴便能为你提供任何颜色的墨汁。\r\n虽然古蛸在陆地上行动迟缓，却能载着你攀登悬崖、翻越高墙...甚至登上正在航行的船只或移动中的平台鞍! 无论身处海面之上还是海面之下，这种强悍的软体动物都有着极强的抗打击能力。只是，当它在水下借助喷射推进迅速前行时，千万别忘了抓稳!","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "GraphLiteral::1977359039",
       "Source": "Species: Umbris phasmequester\r\nTime: Unknown\r\nDiet: Carrion Feeder\r\nTemperament: Aggressive near carcasses\r\n\r\nWild \r\nI’d have thought an apex predator like T. Rex or Giganotosaurus would be the scariest thing on the ARK, until I first saw this vision from a heavy metal album cover spread its wings. Dreadmare can induce an acute threat response in literally anything. All the better to scare away other scavengers from the dead meat it’s drawn to.\r\n\r\n\r\nThose wings can focus gusts to create pressure blasts at the point of impact. Dreadmare also has an uncanny way of disrupting a target’s healing abilities while boosting its own. And there’s no outnumbering this terror, since its dreadful aura seems to drain the will to live from everything around it. \r\n\r\n\r\nDomesticated\r\nYou aren’t going to break this beast the usual way. The only way to gain a Dreadmare’s respect is by killing it a few times. Yes, you read that right -- you will need to respawn one to fight again and again until you prove yourself worthy. \r\n\r\n\r\nOnce you’ve won its favor, your Dreadmare will reveal its greatest ability: to tuck another of your war-beasts into a pocket dimension for later access. Soon you’ll be riding into battle on a shadowy pegasus that can bring along surprise backup!\r\n",
-      "Trans": {"SC":"","JA":""},
-      //标记-翻译未完成.
+      "Trans": {"SC":"通用名称: 梦魇马\r\n拉丁学名: Umbris phasmequester\r\n正式名称: 幽影梦魇马\r\n时代: 未知\r\n食性: 食腐\r\n性情: 在尸体附近具有攻击性\r\n\r\n\r\n野生\r\n我原以为，像霸王龙或南方巨兽龙这样的顶级掠食者，已经是方舟上最可怕的生物了，直到我第一次看见这头仿佛从重金属音乐专辑封面中走出来的怪物展开双翼。梦魇马能够让任何生物产生强烈的恐惧反应，这恰好有助于它吓退聚集在腐肉附近的其他食腐动物。\r\n梦魇马的双翼能够汇聚气流，在击中的位置产生强烈的气压冲击。它还拥有一种难以解释的能力，能够抑制目标的恢复，同时增强自身的恢复。即使凭借数量优势，也很难对付这头可怕的生物，因为它散发出的恐怖气息似乎能逐渐消磨周围所有生物的求生意志。\r\n\r\n\r\n家养\r\n常规的驯服方式对这种生物并不起作用。想要赢得梦魇马的认可，唯一的办法就是将它杀死几次。没错，你没有看错 —— 你需要让它重生，反复与它交战，直到证明自己有资格获得它的认可。\r\n一旦赢得它的青睐，梦魇马便会展现出它最为惊人的能力：将你的另一只战兽藏入一个独立的次元空间，待需要时再将其唤出。届时，你便能骑着这匹幽影般的飞马奔赴战场，还能带来令敌人意想不到的援军!","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -77041,14 +77017,15 @@
     {
       "NamespaceHash": "GraphLiteral::2175022073",
       "Source": "Common name: Cerberax \r\nSpecies:\t\tCerberax tricipitis\r\nTime:\t\t\tUnknown\r\nDiet:\t\t\tCarnivore\r\nTemperament:\tAggressive\r\n\r\nWild\r\nSomething affecting evolution on the ARKs seems to have a knack for mythology! Cerberax tricipitis is a huge three-headed canid, capable of taking on even a Rex or Ossidon in a fair fight. Anything short of a Giga or Carcha is going to have a tough time fighting Cerberax. Its sheer size allows it to take a beating, so be sure to make it bleed if you plan to fight one.\r\n\r\nThe three heads of Cerberax all use separate tactics, but their real strength is working together. The right head applies fire to subdue its prey, while consuming venom to cripple it. The left head applies venom to weaken it prey, while consuming fire to heal its body. The central head coordinates the other two, resulting in more damage from the side heads, and causing their venom and their flames to spread to nearby targets.\r\n\r\nDomesticated\r\nTaming Cerberax involves winning over not one, but three animals. When subdued by narcotics, all its adrenaline surges to a single head. By quickly mounting that head and placating its anger, you can wear down its reserves of energy. Another head will wake, so repeat until all three collapse and you can feed it into submission.\r\n\r\nOnce finally tamed, Cerberax is best ridden by a team of three Survivors. One Survivor controls the body and main head, while the other Survivors control the left and right heads to maximize combat efficiency. Working as a team, the three heads bolster each other's abilities to their maximum potential!",
-      "Trans": {"SC":"通用名称: 三相狱犬\r\n拉丁学名: Cerberax tricipitis\r\n时代: 未知\r\n食性: 肉食\r\n性情: 好斗\r\n\r\n\r\n野生\r\n影响方舟生物演化的那股力量, 看来还真对神话情有独钟! 三相狱犬长着三个头, 是犬类中的庞然大物, 足以与霸王龙或奥西顿正面抗衡。没有南方巨兽龙或鲨齿龙那样的实力, 想与它较量可不轻松。它身躯庞大, 格外耐打, 真要交战, 务必设法让它流血。\r\n三颗头颅各有一套本领, 联手才最可怕。右首用烈焰制敌, 还能吞噬毒液, 削弱猎物的反抗能力; 左首施毒削弱猎物, 也能吞噬火焰为自身疗伤。中首则统御左右二首, 让它们的攻势更具威力, 毒液与烈焰也会随之蔓延至附近的目标。\r\n\r\n\r\n驯养\r\n驯服三相狱犬, 等于同时收服三头野兽。麻醉剂将它放倒后, 全身的肾上腺素会涌向其中一个头。赶紧骑上那颗头, 平息它的怒火, 就能逐渐耗尽它的精力。接着, 又会有另一个头苏醒。如此反复, 直到三个头都瘫倒下来, 便可喂食将它驯服。\r\n驯服后的三相狱犬, 最适合由三名生存者共同驾驭。一人操控躯体和中首, 另外两人分别掌控左右二首, 分工协作, 战斗才最有效率。三首彼此助力, 才能将各自的本领发挥到极致!\r\n","JA":""},
+      "Trans": {"SC":"通用名称: 三相狱犬\r\n拉丁学名: Cerberax tricipitis\r\n时代: 未知\r\n食性: 肉食\r\n性情: 好斗\r\n\r\n\r\n野生\r\n影响方舟生物演化的那股力量, 看来还真对神话情有独钟! 三相狱犬长着三个头, 是犬类中的庞然大物, 足以与霸王龙或奥西顿正面抗衡。没有南方巨兽龙或鲨齿龙那样的实力, 想与它较量可不轻松。它身躯庞大, 格外耐打, 真要交战, 务必设法让它流血。\r\n三颗头颅各有一套本领, 联手才最可怕。右首用烈焰制敌, 还能吞噬毒液, 削弱猎物的反抗能力; 左首施毒削弱猎物, 也能吞噬火焰为自身疗伤。中首则统御左右二首, 让它们的攻势更具威力, 毒液与烈焰也会随之蔓延至附近的目标。\r\n\r\n\r\n驯养\r\n驯服三相狱犬, 等于同时收服三头野兽。麻醉剂将它放倒后, 全身的肾上腺素会涌向其中一个头。赶紧骑上那颗头, 平息它的怒火, 就能逐渐耗尽它的精力。接着, 又会有另一个头苏醒。如此反复, 直到三个头都瘫倒下来, 便可喂食将它驯服。\r\n驯服后的三相狱犬, 最适合由三名生存者共同驾驭。一人操控躯体和中首, 另外两人分别掌控左右二首, 分工协作, 战斗才最有效率。三首彼此助力, 才能将各自的本领发挥到极致!","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "GraphLiteral::2136251779",
       "Source": "Common Name: Ossidon\r\nSpecies: Cryopithecus Dominus\r\nTime: Necrocene\r\nDiet: Carnivore\r\nTemperament: Relentless\r\n\r\nOverview\r\nProject Ossidon has already yielded the ideal apex protector for our people! Experimentation with Red Element infusion of creatures engineered for hardiness has given us a truly fearsome anthropoid that can dominate the Antarctic wastes. \r\n\r\nNote Information\r\nBy design, these noble snow-beasts can be sorted at a distance by adaption. Each specimen morphologically expresses its most useful genomic trait. The healthiest Ossidon will grow largest, while the deadliest will flash the longest claws.\r\n\r\nApplications\r\nBiotech teams are laboring around the clock to gestate and domesticate as many Ossidons as possible, for the day they may be needed to keep a Titan at bay. In the near term, these glorious behemoths will be employed as our peacekeepers and guardians.\r\n\r\nVisual Attachment\r\nOssidon was engineered to produce excessive quantities of cryogenic mucus. This foul substance is the creature's greatest weapon, whether rolled into an icy wrecking ball or spit in a shower of bone-chilling slush.\r\n\r\nAny rider will feel unstoppable astride one of these imposing brutes! Our mounted forces will soon become as integral to the defense of this outpost as our shielding.",
-      "Trans": {"SC":"","JA":""},
+      "Trans": {"SC":"通用名称: 奥西顿\r\n拉丁学名: Cryopithecus Dominus\r\n正式名称: 主宰冰猿\r\n时代: 死寂世\r\n食性: 肉食\r\n性情: 不死不休\r\n\r\n概述\r\n奥西顿计划已经为我们的族人培育出了最理想的守护兽! 通过向经过耐受性改造的生物注入腥红能量元素，我们成功创造出了一种令人生畏的类人猿，足以称霸南极荒原。\r\n\r\n补充记录\r\n得益于我们有意为之的基因设计，即便相隔甚远，也能通过外貌辨别这些威武的雪原巨兽各自的适应性特征。每个个体都会在形态上呈现出自身基因组中最具优势的性状。生命力最旺盛的个体拥有最庞大的体型，而杀伤力最强的个体则拥有最为修长的利爪。\r\n\r\n用途\r\n生物技术团队正夜以继日地培育和驯化尽可能多的奥西顿，以备将来需要抵御泰坦之时。在此之前，这些威武的巨兽将肩负起维持秩序与守护我们族人的职责。\r\n\r\n附图资料\r\n经过基因改造，奥西顿能够分泌大量极寒黏液。这种令人作呕的物质恰恰是它最强大的武器，无论是将其滚成极具破坏力的冰球，还是将其化作彻骨寒冷的冰柱喷向敌人，都能发挥惊人的威力。\r\n骑上这般威猛的巨兽，任谁都会觉得自己所向披靡! 不久之后，我们的骑兵部队将与护盾系统一样，成为这座前哨站不可或缺的防御力量。","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+      //You awaken in the Necrocene - a brutal, post-Cataclysmic era where the Earth's southern pole has been plunged into eternal night.
     },
     {
       "NamespaceHash": "GraphLiteral::3857148935",
@@ -77092,14 +77069,13 @@
     {
       "NamespaceHash": "GraphLiteral::872370676",
       "Source": "Common Name: Helicoprion\r\nSpecies: Helicoprion Frendo\r\nTime: Early Permian \r\nDiet: Soft bodied prey\r\nTemperament: Relaxed\r\n\r\nWild \r\nSimilar in size to Megaladon but far more calm, Helicoprion reclusively lurk in the open waters of the Arks ocean environments. While they are imposing with their familiar silhouette, Helicoprion pose no threat unless provvoked. That is, unless you happen to be an unfortunate ammonite, which Helicoprion have a strong desire to chomp down on!\r\n\r\nWith strong jaws and an evven stronger tail, Helicoprion can pose a dangerous threat if they'e been bothered. The jaws of Helicoprion are used to quickly and efficiently slice up the soft bodies of cephalopod creatures, and the tail in particular has evolvved to be more like a Thresher sharks. This significant change is used to great effect at stunning prey. Some survviving claim more powerful Heli can evven knock out foes with a powerful whip of their tail!\r\n\r\nDomesticated\r\nThe truly remarkable jaw of Helicoprion can be used for much more than just eating Ammonites. Oddly enough, the precise cutting power the tooth whorl provvides can be used to seperate the various components of equipment. For some older specimens, this process allows survivors to record the crafting requirements for their various equipment. I've only seen the most experienced crafters employ this bizarre utility, but it's an astonishingly useful one for sure!",
-      "Trans": {"SC":"通用名称: 旋齿鲨\r\n拉丁学名: Helicoprion Frendo\r\n正式名称: 粉碎旋齿鲨\r\n时代: 早二叠世 \r\n食性: 软体动物\r\n性情: 随和\r\n\r\n野生 \r\nSimilar in size to Megaladon but far more calm, Helicoprion reclusively lurk in the open waters of the Arks ocean environments. While they are imposing with their familiar silhouette, Helicoprion pose no threat unless provvoked. That is, unless you happen to be an unfortunate ammonite, which Helicoprion have a strong desire to chomp down on!\r\n\r\nWith strong jaws and an evven stronger tail, Helicoprion can pose a dangerous threat if they'e been bothered. The jaws of Helicoprion are used to quickly and efficiently slice up the soft bodies of cephalopod creatures, and the tail in particular has evolvved to be more like a Thresher sharks. This significant change is used to great effect at stunning prey. Some survviving claim more powerful Heli can evven knock out foes with a powerful whip of their tail!\r\n\r\n家养\r\nThe truly remarkable jaw of Helicoprion can be used for much more than just eating Ammonites. Oddly enough, the precise cutting power the tooth whorl provvides can be used to seperate the various components of equipment. For some older specimens, this process allows survivors to record the crafting requirements for their various equipment. I've only seen the most experienced crafters employ this bizarre utility, but it's an astonishingly useful one for sure!","JA":""},
-      //粉碎或磨碎, 粉碎感觉更有冲击力和霸气.
+      "Trans": {"SC":"通用名称: 旋齿鲨\r\n拉丁学名: Helicoprion Frendo\r\n正式名称: 啮碎旋齿鲨\r\n时代: 早二叠世\r\n食性: 软体动物\r\n性情: 随和\r\n\r\n\r\n野生\r\n旋齿鲨的体型与巨齿鲨相仿，性情却要温和得多，常隐居于方舟的开阔海域。尽管它们那熟悉的鲨鱼轮廓颇具威慑力，但只要不主动招惹，便不会构成威胁。当然，除非你恰好不幸是一只的菊石，因为旋齿鲨对这类猎物情有独钟!\r\n旋齿鲨拥有强有力的颌部，以及更为强劲的尾部，一旦受到挑衅，便会变得相当危险。它们的颌部能够迅速而高效地切开头足类动物柔软的躯体，而尾部则演化出了与长尾鲨相似的形态。这一显著的演化特征使它们能够有效地击晕猎物。据一些生存者所述，较为强壮的旋齿鲨甚至能凭借一次猛烈的甩尾，使对手陷入昏迷!\r\n\r\n\r\n家养\r\n旋齿鲨那独特的颌部，其用途远不止捕食菊石。令人意外的是，借助螺旋齿列精准的切割能力，它们竟能将各类装备拆解为不同的组成部件。一些年长的个体甚至能在拆解过程中，帮助幸存者记录下这些装备的制作要求。迄今为止，我只见过那些经验最为丰富的工匠运用这一奇特的能力，但其惊人的实用价值毋庸置疑!","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "GraphLiteral::2689608362",
       "Source": "Common Name: Drakelings\r\nSpecies: Draco temporanima\r\nTime: Unknown\r\nDiet: Carnivore (Prefers Cooked)\r\nTemperament: Curious\r\n\r\nWild\r\nI must be adapting to my weird new life on these ARKs, because I wasn’t even surprised to run across a new type of dragon. Despite its smaller stature, this friendly little fella seems more like the four-legged guardian of the Island than its bipedal wyvern cousins.\r\n\r\nSince all four varieties of Drakeling seem to be able to interbreed, I’ve decided they must all belong to the same species. Each type seems attuned to its own climate, making it tempting for survivors to sort them by the seasons we remember on Earth.\r\n\r\nDomesticated\r\nDrakelings are drawn to our fires, and curious about people. Show one a bit of kindness and attention, and you’ll gain a powerful -- and portable -- new apprentice. These clever critters seem eager to learn, and to share their knowledge in turn. Let a Drakeling teach your other pets, and in return it will lead you to its hoarded treasure! \r\n\r\nThough all Drakelings can act like a reserve parachute, each seasonal variety also has its own powerful breath-attack and special gift. A spring Drakeling will invigorate you, while the summer variety will keep you moving. The autumnal breed empowers you and increases your harvest yields, while the wintery type insulates and cushions you from damage.\r\n",
-      "Trans": {"SC":"","JA":""},
+      "Trans": {"SC":"通用名称: 精灵龙\r\n拉丁学名: 四季精灵龙\r\n时代: 未知\r\n食性: 肉食 (偏爱熟食)\r\n性情: 好奇\r\n\r\n\r\n野生\r\n想来我已经逐渐习惯了在方舟上的离奇生活，如今遇见一种前所未见的龙，竟也丝毫不觉得惊讶。尽管体型较小，这种友善的小家伙却更像是孤岛上那头四足的守护巨龙，而非与其有着亲缘关系的双足飞龙。\r\n鉴于四种精灵龙似乎都能相互交配繁衍，我认为它们应当属于同一物种。每种精灵龙似乎都适应着不同的气候，这也让生存者很自然地联想到记忆中地球的四季，并以此对它们加以区分。\r\n\r\n\r\n家养\r\n精灵龙容易被我们生起的篝火所吸引，也对人类充满好奇。只需给予它些许善意与关怀，你便能收获一位能力出众、又能随身携带的新帮手。这些聪慧的生物似乎十分热衷于学习，也乐于将所学的知识传授给其他生物。若让精灵龙教导你的其他宠物，作为回报，它便会带你找到自己收藏的宝藏!\r\n除了都能在必要时充当降落伞，四种精灵龙还各自拥有威力不俗的吐息攻击与独特的能力。春季精灵龙能使你恢复活力，夏季精灵龙则能助你持续行动。秋季精灵龙能够增强你的力量，并提高采集收益；冬季精灵龙则能帮助你抵御外界温度的影响，同时减轻你所受到的伤害。","JA":""},
       //Drakelings-待翻译
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
@@ -77178,7 +77154,7 @@
     {
       "NamespaceHash": "GraphLiteral::2976659729",
       "Source": "Common Name: Armadoggo\r\nSpecies: Canis fodiensocius\r\nTime: Late Anthropocene\r\nDiet: Omnivore (but prefers meat)\r\nTemperament: Bestest!\r\n\r\nWild\r\nI’m told this clever canine was commonly sighted in areas contaminated by Element a few centuries after my time, so it may be one of the few lifeforms to have survived the collapse of the ecosphere. Like the dogs of my day, this is a social animal that hunts smaller prey in packs.\r\n\r\nThat bony, scaled shell likely protects Armadoggo from radiation while also allowing it to burrow through the ground. It can cross long distances tunneling under the surface to avoid larger threats. It doesn’t seem threatened by us, and is in fact unusually curious about humans.\r\n\r\nDomesticated\r\nArmadoggo seems happier once tamed and eager to help, much like its pampered cousins from my time. And it’s one fiercely protective pet, alerting you to nearby dangers and even keeping some at bay.\r\n\r\nArmadoggo turns out to have a knack for tracking down valuable technological trinkets hoarded by some of the corrupted local wildlife. Once it picks up the scent from an Element-poisoned kill, it will take you to its hoarded, eminently weaponizable treasure.\r\n\r\nNo leash training needed -- your loyal new companion will happily carry gear and armaments while never straying too far away. If your Armadoggo gets hurt, it’s smart enough to hide away underground where it can lick its wounds until it can rejoin you. Looking around at the mess we made of the world, I’m not sure we deserve their devotion.\r\n",
-      "Trans": {"SC":"通用名称: 铠护犬\r\n拉丁学名: Canis fodiensocius\r\n正式名称: 掘地随伴犬\r\n时代: 晚期人类世\r\n食性: 杂食 (更喜欢吃肉)\r\n性情: 超乖的!\r\n\r\n\r\n野生\r\nI’m told this clever canine was commonly sighted in areas contaminated by Element a few centuries after my time, so it may be one of the few lifeforms to have survived the collapse of the ecosphere. Like the dogs of my day, this is a social animal that hunts smaller prey in packs.\r\nThat bony, scaled shell likely protects Armadoggo from radiation while also allowing it to burrow through the ground. It can cross long distances tunneling under the surface to avoid larger threats. It doesn’t seem threatened by us, and is in fact unusually curious about humans.\r\n\r\n\r\n家养\r\nArmadoggo seems happier once tamed and eager to help, much like its pampered cousins from my time. And it’s one fiercely protective pet, alerting you to nearby dangers and even keeping some at bay.\r\nArmadoggo turns out to have a knack for tracking down valuable technological trinkets hoarded by some of the corrupted local wildlife. Once it picks up the scent from an Element-poisoned kill, it will take you to its hoarded, eminently weaponizable treasure.\r\nNo leash training needed -- your loyal new companion will happily carry gear and armaments while never straying too far away. If your Armadoggo gets hurt, it’s smart enough to hide away underground where it can lick its wounds until it can rejoin you. Looking around at the mess we made of the world, I’m not sure we deserve their devotion.","JA":""},
+      "Trans": {"SC":"通用名称: 铠护犬\r\n拉丁学名: Canis fodiensocius\r\n正式名称: 掘地随伴犬\r\n时代: 晚期人类世\r\n食性: 杂食 (更喜欢肉)\r\n性情: 超乖的!\r\n\r\n\r\n野生\r\nI’m told this clever canine was commonly sighted in areas contaminated by Element a few centuries after my time, so it may be one of the few lifeforms to have survived the collapse of the ecosphere. Like the dogs of my day, this is a social animal that hunts smaller prey in packs.\r\nThat bony, scaled shell likely protects Armadoggo from radiation while also allowing it to burrow through the ground. It can cross long distances tunneling under the surface to avoid larger threats. It doesn’t seem threatened by us, and is in fact unusually curious about humans.\r\n\r\n\r\n家养\r\nArmadoggo seems happier once tamed and eager to help, much like its pampered cousins from my time. And it’s one fiercely protective pet, alerting you to nearby dangers and even keeping some at bay.\r\nArmadoggo turns out to have a knack for tracking down valuable technological trinkets hoarded by some of the corrupted local wildlife. Once it picks up the scent from an Element-poisoned kill, it will take you to its hoarded, eminently weaponizable treasure.\r\nNo leash training needed -- your loyal new companion will happily carry gear and armaments while never straying too far away. If your Armadoggo gets hurt, it’s smart enough to hide away underground where it can lick its wounds until it can rejoin you. Looking around at the mess we made of the world, I’m not sure we deserve their devotion.","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
       //会挖地过来陪伴你
     },
@@ -78061,8 +78037,278 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     }
   ],
-  //2026-11-18 23:46:32
+  //为以后上线模组版汉化补丁铺路 - 2026-11-30 07:18:25
   "Var": [
+    {
+      "NamespaceHash": "GraphLiteral::916110334",
+      "Source": "Speed",
+      "Trans": { "SC": "", "JA": "" },
+      "Config": { "Item": false, "Dino": false, "Default_Hash": "" }
+    },
+    {
+      "NamespaceHash": "Content::744942581",
+      "Source": "speed",
+      "Trans": { "SC": "", "JA": "" },
+      "Config": { "Item": false, "Dino": false, "Default_Hash": "" }
+    },
+    {
+      "NamespaceHash": "GraphLiteral::675527418",
+      "Source": "Quantity",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::4294280328",
+      "Source": "Input",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::4082722309",
+      "Source": "console",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::217163825",
+      "Source": "Value",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::3304469483",
+      "Source": "Spot",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::3181308872",
+      "Source": "dmg",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::46084092",
+      "Source": "Duration",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::1795865723",
+      "Source": "Chance",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::2493946632",
+      "Source": "recharge",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::4272396559",
+      "Source": "type",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::2123035526",
+      "Source": "item",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::822926992",
+      "Source": "Reason",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::1264832226",
+      "Source": "Reload",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::1063735600",
+      "Source": "Health",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::3011605248",
+      "Source": "Stamina",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::3248292783",
+      "Source": "Torpidity",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::691314809",
+      "Source": "Oxygen",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::1981674865",
+      "Source": "Food",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::2420363974",
+      "Source": "Weight",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::1993336256",
+      "Source": "Melee",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::2497453368",
+      "Source": "Run",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::4046092849",
+      "Source": "Use",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::2225307345",
+      "Source": "camera",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::3847016908",
+      "Source": "Enemy",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::2857297041",
+      "Source": "Jump",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::817456356",
+      "Source": "Distance",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::976941217",
+      "Source": "socket",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::1357697191",
+      "Source": "number",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::2098950655",
+      "Source": "intensity",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::454344568",
+      "Source": "wave",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::1512780080",
+      "Source": "current",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::3671845099",
+      "Source": "slot",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::26845765",
+      "Source": "name",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::3309658587",
+      "Source": "stat",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::370014266",
+      "Source": "value",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::2538260819",
+      "Source": "num",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::115201015",
+      "Source": "surv",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::1194728545",
+      "Source": "NightPct",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::3709012709",
+      "Source": "val",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::303335696",
+      "Source": "dino",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::1741903911",
+      "Source": "Max",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::1821676176",
+      "Source": "Current",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::3837213998",
+      "Source": "NumLevel",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
     {
       "NamespaceHash": "Content::2141312471",
       "Source": "Stack",
