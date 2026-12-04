@@ -65001,7 +65001,7 @@
     {
       "NamespaceHash": "GraphLiteral::2550371173",
       "Source": "Unable to dive here.",
-      "Trans": {"SC":"无法在此下潜。","JA":""},
+      "Trans": {"SC":"无法在此下潜.","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -65241,7 +65241,7 @@
     {
       "NamespaceHash": "GraphLiteral::2226994069",
       "Source": "WATER",
-      "Trans": {"SC":"WATER","JA":""},
+      "Trans": {"SC":"水","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
