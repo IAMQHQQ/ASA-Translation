@@ -1,6 +1,186 @@
 {
   "Official": [
     {
+      "NamespaceHash": "Content::1070613238",
+      "Source": "Xeranox",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":true,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1503944841",
+      "Source": "Silvanor",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":true,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::272188509",
+      "Source": "Khoron",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":true,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2901025301",
+      "Source": "Zuffin",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":true,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3405126968",
+      "Source": "Vitryon",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":true,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3368101994",
+      "Source": "Fertilized Xeranox Egg",
+      "Trans": {"SC":"受精的Xeranox蛋","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::707499251",
+      "Source": "Fertilized Silvanor Egg",
+      "Trans": {"SC":"受精的Silvanor蛋","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::147344842",
+      "Source": "Fertilized Khoron Egg",
+      "Trans": {"SC":"受精的Khoron蛋","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3503408393",
+      "Source": "Fertilized Zuffin Egg",
+      "Trans": {"SC":"受精的Zuffin蛋","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1925593998",
+      "Source": "Fertilized Vitryon Egg",
+      "Trans": {"SC":"受精的Vitryon蛋","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::429750096",
+      "Source": "Xeranox Egg",
+      "Trans": {"SC":"Xeranox蛋","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::898045345",
+      "Source": "Silvanor Egg",
+      "Trans": {"SC":"Silvanor蛋","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::529014749",
+      "Source": "Khoron Egg",
+      "Trans": {"SC":"Khoron蛋","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3348207390",
+      "Source": "Zuffin Egg",
+      "Trans": {"SC":"Zuffin蛋","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2744804532",
+      "Source": "Vitryon Egg",
+      "Trans": {"SC":"Vitryon蛋","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3220000517",
+      "Source": "Xeranox Dossier",
+      "Trans": {"SC":"Xeranox图鉴","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3857146098",
+      "Source": "Silvanor Dossier",
+      "Trans": {"SC":"Silvanor图鉴","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::622453776",
+      "Source": "Khoron Dossier",
+      "Trans": {"SC":"Khoron图鉴","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3294328311",
+      "Source": "Zuffin Dossier",
+      "Trans": {"SC":"Zuffin图鉴","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2751369753",
+      "Source": "Vitryon Dossier",
+      "Trans": {"SC":"Vitryon图鉴","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1725222296",
+      "Source": "Xeranox Saddle",
+      "Trans": {"SC":"Xeranox鞍","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3842842764",
+      "Source": "Silvanor Saddle",
+      "Trans": {"SC":"Silvanor鞍","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3224823757",
+      "Source": "Khoron Saddle",
+      "Trans": {"SC":"Khoron鞍","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1581936884",
+      "Source": "Zuffin Saddle",
+      "Trans": {"SC":"Zuffin鞍","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::633669311",
+      "Source": "Vitryon Saddle",
+      "Trans": {"SC":"Vitryon鞍","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1952553734",
+      "Source": "Equip a Xeranox with this to ride it.",
+      "Trans": {"SC":"装备到Xeranox上以骑乘。","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3216963933",
+      "Source": "Equip a Silvanor with this to ride it.",
+      "Trans": {"SC":"装备到Silvanor上以骑乘。","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3082000089",
+      "Source": "Equip a Khoron with this to ride it.",
+      "Trans": {"SC":"装备到Khoron上以骑乘。","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::4010263467",
+      "Source": "Equip a Zuffin with this to ride it.",
+      "Trans": {"SC":"装备到Zuffin上以骑乘。","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3585647478",
+      "Source": "Equip a Vitryon with this to ride it.",
+      "Trans": {"SC":"装备到Vitryon上以骑乘。","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
       "NamespaceHash": "GraphLiteral::327103969",
       "Source": "No Freq.",
       "Trans": {"SC":"无频率","JA":""},
@@ -10020,7 +10200,13 @@
     },
     {
       "NamespaceHash": "Content::861622814",
-      "Source": "Equip a Umbra with this to ride it.",
+      "Source": "Equip a Umbra with this to ride it.", //不规范
+      "Trans": {"SC":"装备到幽影仔上以骑乘。","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3309508314",
+      "Source": "Equip an Umbra with this to ride it.", //添加修正, 以防后续失效
       "Trans": {"SC":"装备到幽影仔上以骑乘。","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
@@ -75973,14 +76159,15 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     }
   ],
-  //地图介绍 - 2026-11-18 19:23:16
+  //地图介绍 - 2026-12-05 15:41:18
   "MapIntroduction": [
     {
       "NamespaceHash": "GraphLiteral::1548549318",
       "Source": "Embark on an epic odyssey with Astraeos, a colossal 260km² world steeped in Greek mythology! Majestic mountain ridges & marble cliffs meet pristine white beaches, and ancient ruins rise over sacred temples. Face powerful new enemies and gigantic new mythical bosses, and tame unique creatures found only on Astraeos: the nimble Maeguana, the Grand Tortugar, and the fiery Boratos! Sail the new physical seas upon Triremes, confront enemy fleets and the gargantuan Kraken itself! Will you bow to fate, or rise in defiance of Olympus?",
-      "Trans": {"SC":"一起来探索星耀这张以希腊神话为主题的广袤地图, 开启一场史诗般的冒险! 踏上这片260km²的土地, 将这里的壮丽景观尽收眼底: 巍峨的山脊与大理石断崖, 洁白无瑕的沙滩, 以及俯瞰神圣庙宇的古老遗迹。迎战全新强敌与体型庞大的神话首领, 驯服星耀独有的生物 —— 迅疾如风的“风行蜥”、宛如移动堡垒的“巨甲龟”, 以及烈焰缠身的“焰鬃獠猪”! 驾驶三列桨战船, 在采用全新物理模拟的海洋上破浪远航, 迎击敌方舰队, 直面庞大无比的海怪“北海巨妖”! 你会向命运低头, 还是奋起挑战奥林匹斯众神?","JA":""},
+      "Trans": {"SC":"一起来探索星耀这张以希腊神话为主题的广袤地图! 踏上这片260km²的土地, 尽览壮丽景观: 巍峨的山脊与大理石断崖, 洁白无瑕的沙滩, 以及高耸于神圣庙宇之上的古老遗迹。迎战全新强敌与巨型神话首领, 驯服星耀独有的生物 —— 迅疾如风的“风行蜥”、宛如移动堡垒的“巨甲龟”, 以及烈焰缠身的“焰鬃獠猪”! 驾驶三列桨战船, 在采用全新物理模拟的海洋上破浪远航, 迎击敌方舰队, 直面庞大无比的“北海巨妖”! 你会向命运低头, 还是奋起挑战奥林匹斯众神?","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
       //Boratos；Boaratos
+      //重新修改了一下感觉顺眼多了.
     },
     {
       "NamespaceHash": "GraphLiteral::4070555597",
@@ -76007,217 +76194,186 @@
       "Source": "As a man or woman stranded naked, freezing & starving on a mysterious island, you must hunt, harvest, craft items, grow crops, and build shelters to survive. Use skill and cunning to kill, tame, breed, and ride dinosaurs & primeval creatures. Master your environment and explore the hidden depths to uncover ARK's secrets!",
       "Trans": {"SC":"你孤身一人苏醒在空旷的海岸边, 身无寸缕, 饥寒交迫。面前的这座岛屿环境原始, 危机四伏, 你必须尽快学会狩猎采集资源、制作物品、种植庄稼以及建造栖身之处, 从而让自己更好地生存下去。同时, 你也可以运用技巧和智慧去击杀或驯养、繁育、骑乘那些生活在这片岛屿上的史前巨兽。活下来并掌握这片土地的生存之道, 深入探索这座岛屿, 揭开方舟的秘密!","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-      //新地图说明
     },
     {
       "NamespaceHash": "GraphLiteral::1873623764",
       "Source": "THE ISLAND:\r\nAs a man or woman stranded naked, freezing & starving on a mysterious island, you must hunt, harvest, craft items, grow crops, and build shelters to survive. Use skill and cunning to kill, tame, breed, and ride dinosaurs & primeval creatures. Master your environment and explore the hidden depths to uncover ARK's secrets!",
       "Trans": {"SC":"你孤身一人苏醒在空旷的海岸边, 身无寸缕, 饥寒交迫。面前的这座岛屿环境原始, 危机四伏, 你必须尽快学会狩猎采集资源、制作物品、种植庄稼以及建造栖身之处, 从而让自己更好地生存下去。同时, 你也可以运用技巧和智慧去击杀或驯养、繁育、骑乘那些生活在这片岛屿上的史前巨兽。活下来并掌握这片土地的生存之道, 深入探索这座岛屿, 揭开方舟的秘密!","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-      //新地图说明
     },
     {
       "NamespaceHash": "Content::3085151063",
       "Source": "The Center is a massive new map for survivors to explore, nearly double the size of the playable geography of the Island landscape making it about 70 sq. kilometers. The Center complements the current ARK biomes with a rich, hand-drawn Tolkien-esque aesthetic. Filled with stunning lighting effects, lava rivers, giant picturesque mountains, misty floating islands, ancient underground ice caves, and more!",
       "Trans": {"SC":"这是一张有着巨大可探索面积的新地图, 其可探索地域的面积之广, 几乎是孤岛的两倍, 约70平方公里。中心岛以其丰富多彩, 充满手绘 \"托尔金美学\" 的元素, 为方舟现有生态系统增添了美学的深度。这里充满了令人叹为观止的光影效果, 蜿蜒流淌的熔岩河流, 风景如画的巨大山脉, 云遮雾绕的浮空岛屿, 古老深幽的地下冰洞, 等多种美景!","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-      //新地图说明
     },
     {
       "NamespaceHash": "GraphLiteral::3639834756",
       "Source": "THE CENTER:\r\nThe Center is a massive new map for survivors to explore, nearly double the size of the playable geography of the Island landscape making it about 70 sq. kilometers. The Center complements the current ARK biomes with a rich, hand-drawn Tolkien-esque aesthetic. Filled with stunning lighting effects, lava rivers, giant picturesque mountains, misty floating islands, ancient underground ice caves, and more!",
       "Trans": {"SC":"这是一张有着巨大可探索面积的新地图, 其可探索地域的面积之广, 几乎是孤岛的两倍, 约70平方公里。中心岛以其丰富多彩, 充满手绘 \"托尔金美学\" 的元素, 为方舟现有生态系统增添了美学的深度。这里充满了令人叹为观止的光影效果, 蜿蜒流淌的熔岩河流, 风景如画的巨大山脉, 云遮雾绕的浮空岛屿, 古老深幽的地下冰洞, 等多种美景!","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-      //新地图说明
     },
     {
       "NamespaceHash": "Content::2103755951",
       "Source": "Put your survival skills to the test as you find yourself stranded naked, dehydrated & starving in a vast desert. Even the most seasoned ARK survivors must quickly find water, hunt for food, harvest, craft items, and build shelter to have any chance for survival. Use skills honed on ARK's Island to kill, tame, breed, and ride the fantastical new creatures that have evolved to survive the Desert's ultra harsh conditions, including... DRAGONS!",
       "Trans": {"SC":"周遭的一切都将会是考验你的生存技巧, 你身无寸缕地被困在一片广袤的沙漠之中, 又饥又渴, 即便是最老练的生存者, 想要存活下来就必须迅速找到水源寻得食物、采集资源、制作物品并且搭建栖身之所。用从遥远的孤岛上磨炼出的技能来击杀或驯养、繁育、骑乘这些在沙漠超严苛条件下进化求存的神秘新生物, 其中包括...飞龙!","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-      //新地图说明
     },
     {
       "NamespaceHash": "GraphLiteral::2857050577",
       "Source": "SCORCHED EARTH:\r\nPut your survival skills to the test as you find yourself stranded naked, dehydrated & starving in a vast desert. Even the most seasoned ARK survivors must quickly find water, hunt for food, harvest, craft items, and build shelter to have any chance for survival. Use skills honed on ARK's Island to kill, tame, breed, and ride the fantastical new creatures that have evolved to survive the Desert's ultra harsh conditions, including... DRAGONS!",
       "Trans": {"SC":"周遭的一切都将会是考验你的生存技巧, 你身无寸缕地被困在一片广袤的沙漠之中, 又饥又渴, 即便是最老练的生存者, 想要存活下来就必须迅速找到水源寻得食物、采集资源、制作物品并且搭建栖身之所。用从遥远的孤岛上磨炼出的技能来击杀或驯养、繁育、骑乘这些在沙漠超严苛条件下进化求存的神秘新生物, 其中包括...飞龙!","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-      //新地图说明
     },
     {
       "NamespaceHash": "Content::1732919087",
       "Source": "Journey through an expansive 144 sq. kilometer fantasty highland, where common and all-new biomes are combined to bring the ultimate survivor experience. Whether tackling the extreme cold atop the highest mountains, harvesting resources from an active volcano, or just searching for that perfect base location, Ragnarok plays host to explorers and base builders alike. But survivors beware, Ragnarok houses such creatures as Polar Bears, Ice Wyverns, and a mystical creature many have yet to tame in the ARK universe.",
       "Trans": {"SC":"踏上这144平方公里广袤天地的旅程, 这里融合了多个生物群, 为你的旅程带来一场极致的体验。无论是在山峰抵御寒冷, 在火山中采集资源, 还是寻找完美的建家位置, 仙境都是探险者和建造爱好者的大本营。不过要切记, 北极熊以及寒冰飞龙都居住此地, 甚至有许多在方舟宇宙中尚未被驯服的神秘生物。","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-      //新地图说明
     },
     {
       "NamespaceHash": "GraphLiteral::4272949926",
       "Source": "RAGNAROK:\r\nJourney through an expansive 144 sq. kilometer fantasty highland, where common and all-new biomes are combined to bring the ultimate survivor experience. Whether tackling the extreme cold atop the highest mountains, harvesting resources from an active volcano, or just searching for that perfect base location, Ragnarok plays host to explorers and base builders alike. But survivors beware, Ragnarok houses such creatures as Polar Bears, Ice Wyverns, and a mystical creature many have yet to tame in the ARK universe.",
       "Trans": {"SC":"踏上这144平方公里广袤天地的旅程, 这里融合了多个生物群, 为你的旅程带来一场极致的体验。无论是在山峰抵御寒冷, 在火山中采集资源, 还是寻找完美的建家位置, 仙境都是探险者和建造爱好者的大本营。不过要切记, 北极熊以及寒冰飞龙都居住此地, 甚至有许多在方舟宇宙中尚未被驯服的神秘生物。","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-      //新地图说明
     },
     {
       "NamespaceHash": "Content::2010010883",
       "Source": "Explore new heights and hidden depths; whether it’s creating your foundations in the White Cliffs or unearthing the secrets of the Aberration Trench, Valguero offers a new experience in the ARK universe. With new biomes, challenging dungeon bosses, and mysterious ruins to discover, there’s always something exciting — and dangerous — on Valguero.",
       "Trans": {"SC":"来探索这里的角角落落吧。无论是在白色峭壁中建立你的基地, 或是发掘异变海沟中的秘密, 瓦尔盖罗给方舟世界带来了全新的体验。这里拥有新的生态圈、富有挑战性的最终BOSS以及神秘的废墟等待着你的探索。瓦尔盖罗, 一个充满着刺激和危险的神奇世界。","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-      //新地图说明
     },
     {
       "NamespaceHash": "GraphLiteral::628308952",
       "Source": "VALGUERO:\r\nExplore new heights and hidden depths; whether it’s creating your foundations in the White Cliffs or unearthing the secrets of the Aberration Trench, Valguero offers a new experience in the ARK universe. With new biomes, challenging dungeon bosses, and mysterious ruins to discover, there’s always something exciting — and dangerous — on Valguero.",
       "Trans": {"SC":"来探索这里的角角落落吧。无论是在白色峭壁中建立你的基地, 或是发掘异变海沟中的秘密, 瓦尔盖罗给方舟世界带来了全新的体验。这里拥有新的生态圈、富有挑战性的最终BOSS以及神秘的废墟等待着你的探索。瓦尔盖罗, 一个充满着刺激和危险的神奇世界。","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-      //新地图说明
     },
     {
       "NamespaceHash": "Content::3513156799",
       "Source": "Waking up on Aberration, a derelict, malfunctioning ARK with an elaborate underground biome system, survivors face exotic new challenges unlike anything before: extreme radioactive sunlight and environmental hazards, ziplines, wingsuits, climbing gear, cave dwellings, charge-batteries, and far more, along with a stable of extraordinary new creatures await within the mysterious depths. But beware the 'Nameless': unrelenting, Element-infused humanoids which have evolved into vicious light-hating monstrosities! On Aberration, survivors will uncover the ultimate secrets of the ARKs, and discover what the future holds in store for those strong and clever enough to survive!",
       "Trans": {"SC":"这是一个因故障而被废弃的方舟。在畸变的地下世界中醒来, 在这里面临异乎寻常的挑战: 极端日照辐射和环境灾害、滑索、滑翔翼、登山镐、穴居生物、蓄电池等等。神秘的深渊里还有各种非凡的新物种等待人们的发现。但是要特别小心 “无名怪” , 这是一种被元素腐蚀且畏光的类人生物! 在畸变的世界中, 只有最坚强聪明的生存者才能发现方舟的终极秘密!","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-      //新地图说明
     },
     {
       "NamespaceHash": "GraphLiteral::5209468",
       "Source": "ABERRATION:\r\nWaking up on Aberration, a derelict, malfunctioning ARK with an elaborate underground biome system, survivors face exotic new challenges unlike anything before: extreme radioactive sunlight and environmental hazards, ziplines, wingsuits, climbing gear, cave dwellings, charge-batteries, and far more, along with a stable of extraordinary new creatures await within the mysterious depths. But beware the 'Nameless': unrelenting, Element-infused humanoids which have evolved into vicious light-hating monstrosities! On Aberration, survivors will uncover the ultimate secrets of the ARKs, and discover what the future holds in store for those strong and clever enough to survive!",
       "Trans": {"SC":"这是一个因故障而被废弃的方舟。在畸变的地下世界中醒来, 在这里面临异乎寻常的挑战: 极端日照辐射和环境灾害、滑索、滑翔翼、登山镐、穴居生物、蓄电池等等。神秘的深渊里还有各种非凡的新物种等待人们的发现。但是要特别小心 “无名怪” , 这是一种被元素腐蚀且畏光的类人生物! 在畸变的世界中, 只有最坚强聪明的生存者才能发现方舟的终极秘密!","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-      //新地图说明
     },
     {
       "NamespaceHash": "Content::1246458858",
       "Source": "Finish your journey through the worlds of ARK in Extinction, where the story began and ends: on Earth itself! An Element-infested, ravaged planet filled with fantastical creatures both organic & technological, Earth holds both the secrets of the past and the keys to its salvation. As a veteran Survivor who has conquered all previous obstacles, your ultimate challenge awaits: can you defeat the gigantic roaming Titans which dominate the planet, and complete the ARK cycle to save Earth's future?",
       "Trans": {"SC":"你将回到地球, 在这\"灭绝\"的世界中迎来旅程的终点, 因为这里正是一切方舟故事的起源与终焉! 地球, 现在是一颗元素泛滥、饱受蹂躏、遍布科技生物和奇异有机体的星球。作为身经百战的精英生存者, 面前摆着一个终极挑战: 你是否有能力击败肆虐地球的巨型泰坦, 完成方舟计划的最后一环, 最终拯救地球的未来?","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-      //新地图说明
     },
     {
       "NamespaceHash": "GraphLiteral::1338204075",
       "Source": "EXTINCTION\r\nFinish your journey through the worlds of ARK in Extinction, where the story began and ends: on Earth itself! An Element-infested, ravaged planet filled with fantastical creatures both organic & technological, Earth holds both the secrets of the past and the keys to its salvation. As a veteran Survivor who has conquered all previous obstacles, your ultimate challenge awaits: can you defeat the gigantic roaming Titans which dominate the planet, and complete the ARK cycle to save Earth's future?",
       "Trans": {"SC":"你将回到地球, 在这\"灭绝\"的世界中迎来旅程的终点, 因为这里正是一切方舟故事的起源与终焉! 地球, 现在是一颗元素泛滥、饱受蹂躏、遍布科技生物和奇异有机体的星球。作为身经百战的精英生存者, 面前摆着一个终极挑战: 你是否有能力击败肆虐地球的巨型泰坦, 完成方舟计划的最后一环, 最终拯救地球的未来?","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-      //新地图说明
     },
     {
       "NamespaceHash": "Content::2089050258",
       "Source": "Continue your quest for ultimate survival and unlock a whole new chapter in the saga of ARK: Survival Evolved! Waking up inside a virtual simulation, with a strangely familiar robotic companion, you must overcome rigorous missions to survive across multiple exotic worlds unlike anything you've seen before!",
       "Trans": {"SC":"继续你对终极生存的追求之路, 并在 \"方舟:生存飞升\" 开启一个全新的篇章! 你在一个虚拟模拟中醒来, 身边是一位奇怪而熟悉的机械伙伴。你必须完成严苛的任务, 以求在数个前所未见的异域世界中生存, 这些地方与你以往所见完全不同!","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-      //新地图说明
     },
     {
       "NamespaceHash": "GraphLiteral::933755097",
       "Source": "GENESIS: PART 1\r\nContinue your quest for ultimate survival and unlock a whole new chapter in the saga of ARK: Survival Evolved! Waking up inside a virtual simulation, with a strangely familiar robotic companion, you must overcome rigorous missions to survive across multiple exotic worlds unlike anything you've seen before!",
       "Trans": {"SC":"继续你对终极生存的追求之路, 并在 \"方舟:生存飞升\" 开启一个全新的篇章! 你在一个虚拟模拟中醒来, 身边是一位奇怪而熟悉的机械伙伴。你必须完成严苛的任务, 以求在数个前所未见的异域世界中生存, 这些地方与你以往所见完全不同!","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-      //新地图说明
     },
     {
       "NamespaceHash": "Content::2304267519",
       "Source": "Complete the eons-spanning story of ARK: Survival Evolved! Everything that your tribe has built, tamed, and fought for has led to this final challenge. With your faithful artificial companion HLN-A by your side, you’ve emerged from the Genesis simulation to find yourself aboard a gigantic starship being overtaken by a familiar threat from the distant past. Humanity’s future is in your hands, Survivor -- one last time!",
       "Trans": {"SC":"完成这场 \"方舟生存:飞升\" 中跨时代的故事! 一直以来你所建立的部落, 所驯服的生物和为之奋斗的一切都是为了这一最终挑战。在你忠实的伙伴HLN-A的陪伴下, 你成功从创世模拟中走了出来, 发现自己身处一艘巨大的宇宙飞船上, 一个来自遥远的过去的你所熟悉的威胁正在降临。人类的未来掌握在你手中, 生存者! 最后一战!","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-      //新地图说明
     },
     {
       "NamespaceHash": "GraphLiteral::3953188457",
       "Source": "GENESIS: PART 2\r\nComplete the eons-spanning story of ARK: Survival Evolved! Everything that your tribe has built, tamed, and fought for has led to this final challenge. With your faithful artificial companion HLN-A by your side, you’ve emerged from the Genesis simulation to find yourself aboard a gigantic starship being overtaken by a familiar threat from the distant past. Humanity’s future is in your hands, Survivor -- one last time!",
       "Trans": {"SC":"完成这场 \"方舟生存:飞升\" 中跨时代的故事! 一直以来你所建立的部落, 所驯服的生物和为之奋斗的一切都是为了这一最终挑战。在你忠实的伙伴HLN-A的陪伴下, 你成功从创世模拟中走了出来, 发现自己身处一艘巨大的宇宙飞船上, 一个来自遥远的过去的你所熟悉的威胁正在降临。人类的未来掌握在你手中, 生存者! 最后一战!","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-      //新地图说明
     },
     {
       "NamespaceHash": "Content::511930998",
       "Source": "This ARK has been dynamically generated, for a unique, custom experience!",
       "Trans": {"SC":"这座方舟是随机生成的, 可为你提供一种独一无二, 定制化的体验!","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-      //新地图说明
     },
     {
       "NamespaceHash": "GraphLiteral::3144997537",
       "Source": "PROCEDURAL ARK:\r\nThis ARK has been dynamically generated, for a unique, custom experience!",
       "Trans": {"SC":"随机生成方舟: \r\n这座方舟是随机生成的, 可为你提供一种独一无二, 定制化的体验!","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-      //新地图说明
     },
     {
       "NamespaceHash": "Content::2423112757",
       "Source": "This is a user-created ARK!",
       "Trans": {"SC":"这是一座由用户创建的方舟!","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-      //新地图说明
     },
     {
       "NamespaceHash": "GraphLiteral::2627230169",
       "Source": "CUSTOM ARK:\r\nThis is a user-created ARK!",
       "Trans": {"SC":"自定义方舟:\r\n这是一座由用户创建的方舟!","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-      //新地图说明
     },
     {
       "NamespaceHash": "Content::326932360",
       "Source": "A community classic ARK map returns, updated for the Official Server networks! Crystal Isles is 150 square kilometers of awe-inspiring biomes… Build bases high in forest canopy and floating islands, and tame your own Tropeognathus to ride into aerial combat!",
       "Trans": {"SC":"一张深受广大玩家喜爱的经典的方舟地图在官方服务器回归了! 水晶岛占地150平方公里, 有着令人敬畏的生物群落...在森林的树冠上和浮动的岛屿上建立基地, 并驯服属于你自己的全新脊颌翼龙 -- 骑着它在空中进行战斗!","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-      //新地图说明
     },
     {
       "NamespaceHash": "GraphLiteral::2047086560",
       "Source": "CRYSTAL ISLES:\r\nA community classic ARK map returns, updated for the Official Server networks! Crystal Isles is 150 square kilometers of awe-inspiring biomes… Build bases high in forest canopy and floating islands, and tame your own Tropeognathus to ride into aerial combat!",
       "Trans": {"SC":"一张深受广大玩家喜爱的经典的方舟地图在官方服务器回归了! 水晶岛占地150平方公里, 有着令人敬畏的生物群落...在森林的树冠上和浮动的岛屿上建立基地, 并驯服属于你自己的全新脊颌翼龙 -- 骑着它在空中进行战斗!","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-      //新地图说明
     },
     {
       "NamespaceHash": "Content::225923269",
       "Source": "Explore the soaring heights and hidden depths of Lost Island, featuring three powerful new creatures for you to tame. Discover jungle valleys fed by giant waterfalls, build a treehouse high in the forest canopies, get down and dirty in vast mangrove swamps, dive deep underwater, brave treacherous snowy peaks, or spelunk uncharted cave systems in search of treasure... whichever way you go, wild adventure awaits!",
       "Trans": {"SC":"探索迷失岛霄汉的高空以及深邃的低谷吧! 三种强大的全新的生物可供你驯服! 快来发现由巨大瀑布滋养的丛林山谷, 在高大的森林树冠上建造树屋, 在红树林沼泽里跌打翻滚, 在清凉的水下深潜, 勇敢地挑战险峻的雪峰, 又或是在未知的洞穴中寻宝...总会有一款适合你!","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-      //新地图说明
     },
     {
       "NamespaceHash": "GraphLiteral::3948051391",
       "Source": "LOST ISLAND:\r\nExplore the soaring heights and hidden depths of Lost Island, featuring three powerful new creatures for you to tame. Discover jungle valleys fed by giant waterfalls, build a treehouse high in the forest canopies, get down and dirty in vast mangrove swamps, dive deep underwater, brave treacherous snowy peaks, or spelunk uncharted cave systems in search of treasure... whichever way you go, wild adventure awaits!",
       "Trans": {"SC":"探索迷失岛霄汉的高空以及深邃的低谷吧! 三种强大的全新的生物可供你驯服! 快来发现由巨大瀑布滋养的丛林山谷, 在高大的森林树冠上建造树屋, 在红树林沼泽里跌打翻滚, 在清凉的水下深潜, 勇敢地挑战险峻的雪峰, 又或是在未知的洞穴中寻宝...总会有一款适合你!","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-      //新地图说明
     },
     {
       "NamespaceHash": "Content::2895813347",
       "Source": "Explore a magical Norse-inspired world, and travel to the legendary planes of Asgard, Jotunheim, and Vanaheim. Fjordur features four powerful new creatures for you to tame, including Andrewsarchus, Desmodus, Fjordhawk, and even Fenrir itself! Journey across over 75 square kilometers of new biomes, and face new challenges as you discover over 200 Runes to increase your Survivor's power!",
       "Trans": {"SC":"一起来方舟探索这寒冷又严峻的北欧群岛吧! 前往阿斯加德, 约顿海姆和瓦纳海姆等平行世界! 此次的全新地图维京有着四种全新的生物供你收集! 通过发现200多处符文来增加生存者的力量! 更囊括了超过75平方公里的新生物群落, 新的挑战, 以及不可错过的景致与探险!","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-      //新地图说明
     },
     {
       "NamespaceHash": "GraphLiteral::2118878490",
       "Source": "FJORDUR:\r\nExplore a magical Norse-inspired world, and travel to the legendary planes of Asgard, Jotunheim, and Vanaheim. Fjordur features four powerful new creatures for you to tame, including Andrewsarchus, Desmodus, Fjordhawk, and even Fenrir itself! Journey across over 75 square kilometers of new biomes, and face new challenges as you discover over 200 Runes to increase your Survivor's power!",
       "Trans": {"SC":"一起来方舟探索这寒冷又严峻的北欧群岛吧! 前往阿斯加德, 约顿海姆和瓦纳海姆等平行世界! 此次的全新地图维京有着四种全新的生物供你收集! 通过发现200多处符文来增加生存者的力量! 更囊括了超过75平方公里的新生物群落, 新的挑战, 以及不可错过的景致与探险!","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-      //新地图说明
     },
     {
       "NamespaceHash": "Content::3106634666",
       "Source": "Enter a mysterious simulation of a fantastical “Club” inspired by the worlds of ARK and beyond. As you put up your feet and hang-out, you can dive into a variety of ever-growing mini-games and missions, earning prizes, items and dinos that you can take back \"home\" with you!",
       "Trans": {"SC":"进入一个充满奇妙色彩的仿真俱乐部, 这奇妙的 \"俱乐部\" 灵感来自方舟和其它世界。您可以沉浸在愉悦的氛围中放松身心, 享受悠闲时光的同时, 您也可以通过投身一系列精彩纷呈的小游戏和任务, 不断挑战自我, 积累积分, 赢取丰厚的奖励、珍稀物资以及恐龙伙伴, 并且你可以带着它们跟你 \"回家\" !","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-      //新地图说明
     },
     {
       "NamespaceHash": "GraphLiteral::3260994849",
       "Source": "CLUB ARK:\r\nEnter a mysterious simulation of a fantastical “Club” inspired by the worlds of ARK and beyond. As you put up your feet and hang-out, you can dive into a variety of ever-growing mini-games and missions, earning prizes, items and dinos that you can take back \"home\" with you!",
       "Trans": {"SC":"进入一个充满奇妙色彩的仿真俱乐部, 这奇妙的 \"俱乐部\" 灵感来自方舟和其它世界。您可以沉浸在愉悦的氛围中放松身心, 享受悠闲时光的同时, 您也可以通过投身一系列精彩纷呈的小游戏和任务, 不断挑战自我, 积累积分, 赢取丰厚的奖励、珍稀物资以及恐龙伙伴, 并且你可以带着它们跟你 \"回家\" !","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-      //新地图说明
     },
     {
       "NamespaceHash": "GraphLiteral::904789816",
       "Source": "Discover Astraeos, a colossal ARK map steeped in Greek mythology. Explore 260km² of stunning landscapes, from ancient ruins and majestic marble cliffs to blossoming cherry groves. Face powerful new enemies and tame the Maeguana, a unique, Maewing-like creature found only on Astraeos!",
       "Trans": {"SC":"一起来探索星耀这张以希腊神话为主题的大型方舟地图吧! 踏上这片260km²的土地, 将这壮丽景观尽收眼底, 从斑驳的古老遗迹, 到巍峨的大理石断崖, 再到樱花盛放的秘境森林。这里有着许多新内容等着你来挑战, 还有一只星耀地图独有且外形酷似鸭嘴飞鼠的神秘生物“风行蜥”正等待着你来驯服!","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-      //新地图说明
     }
   ],
   //骨架物品, 可能后续要删除 - 2026-09-05 10:21:23
@@ -76902,8 +77058,14 @@
       "Config": {"Item":false,"Dino":true,"Default_Hash":""}
     }
   ],
-  //生物图鉴 - 2026-12-04 07:55:14
+  //生物图鉴 - 2026-12-04 19:10:07
   "CreatureDossier": [
+    {
+      "NamespaceHash": "GraphLiteral::2951306209",
+      "Source": "Common Name: Acrocanthosaurus\r\nSpecies: Acrocanthosaurus Aegis\r\nTime: Early Cretaceous \r\nDiet: Carnivore \r\nTemperament: Aggressive\r\n\r\nAppearing much larger than expected, Acrocanthosaurus is a fearsom carnivorous theropod that makes even Rex look small. While doing slightly less damage than the fearsom Rex, Acro's gargantuan stature make their attacks particularly lethal against smaller opponents. When suffering from significant wounds in battle, Acro resort to using the massive flanks of their body as a sort of shield, mitigating the damage they recieve considerably. This \"shield stance\" can rapidly lead to Acro entering a state of adrenaline... so be careful. This rush of adrenaline will make an Acro frighteningly fast and extremely dangerous.\r\n\r\nAcrocanthosaurus appear to be immune to the typical method of applying narcotics. I have met few survivors which have managed to tame these beasts however, and they claim you can knockout an Acro by forcing narcotics down its throat as it gains its rush of adrenaline... no thank you... That being said, I have no doubt a tamed Acrocanthosaurus would prove very useful in combat, if its tanking and adrenaline can be utilized properly.\r\n",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
     {
       "NamespaceHash": "GraphLiteral::3089279206",
       "Source": "Common Name: Gloon\r\nSpecies: Microluminis pupulis \r\nTime: Necrocene\r\nDiet: Carnivore\r\nTemperament: Repellant\r\n\r\nOverview\r\nOur kingdom's perimeter is plagued by the fever dreams of a mad wizard! Consider this floating little freak, the ‘Gloon,’ as my Thralls have named it. I refuse to speak the word again. They are, to me, Oddities. Edmund Rockwell must have fashioned these repulsive balloon animals to function like the charge-absorbing pets Helena Walker was able to tame, aboard the ARK that eventually delivered her old friend to our doorstep. I very much doubt the potential utility of such an Oddity can outshine its absurdity.\r\n\r\nApplications\r\nIn her archived field notes from that malfunctioning orbital arcology, Walker described the ability of bioluminous creatures to attract or repel various cavern-dwelling mutants. These Oddities seem similarly capable of manipulating the invasive creatures at our borders, but I am loath to tolerate their use as living so-called ‘charge lanterns’. Like their clever but cowardly master, Rockwell’s gifts tend to come with a curse.\r\n\r\nThe pupils of the Oddities can widen or contract to flood an area with charged light or focus it into destructive lasers. It can also wriggle those same glowing spots across its bulbous eye-sacs to mesmerize the weak-minded. Most annoyingly, the Oddities can warp light around themselves to effectively become invisible.\r\n\r\nAs if their ocular abilities weren’t confounding enough, the bilious spit of these floating gaslights seems to enrage any nearby aberrations. Although my Thralls have learned to isolate and tame the little Oddities by destroying their attendant revenants, I have expressly forbidden their use within our city limits. I think I may decree summary execution for any of my subjects who dares call them a ‘Gloon’ henceforth. Damn.",
