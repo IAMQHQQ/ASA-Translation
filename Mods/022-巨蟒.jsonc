@@ -823,12 +823,6 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":"1061031621"}
     },
     {
-      "NamespaceHash": "Globals::3290736409",
-      "Source": "If you press Accept you will be logged out of the current game session to open the Mod Browser.",
-      "Trans": {"SC":"如果您点击 “接受”，将退出当前游戏会话，以打开模组页面。","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Content::1259974523",
       "Source": "MorosGigantophis",
       "Trans": {"SC":"巨蟒","JA":""},
