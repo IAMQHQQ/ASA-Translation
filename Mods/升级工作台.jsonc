@@ -1,0 +1,66 @@
+{
+  "UpgradeStation": [
+
+    //{
+    //  "NamespaceHash": "Content::1402069156",
+    //  "Source": "{direction} {stat}",
+    //  "Trans": {"SC":"{direction} {stat}","JA":""},
+    //  "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    //},
+    {
+      "NamespaceHash": "Content::3394752881",
+      "Source": "<RichColor color=\"{color}\">{direction} {stat}.</> Can be applied to <RichColor color=\"1,1,1,1\">{target}s</> at an Augment Station.",
+      "Trans": {"SC":"可在强化工作台里用于<RichColor color=\"{color}\">{direction}</><RichColor color=\"1,1,1,1\">{target}的</><RichColor color=\"{color}\">{stat}</>。\r\n\r\nIncreases: 提升\r\nDecreases: 降低","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+      //可在强化工作台里用于提升武器的伤害
+    },
+    {
+      "NamespaceHash": "B7CB5EFF44F9B38CDEFD8F9AE13569C8",
+      "Source": "Efficiency",
+      "Trans": {"SC":"有效性","JA":""}, //鱼竿
+      "Config": {"Item":false,"Dino":false,"Default_Hash":"3695560767"}
+    },
+    {
+      "NamespaceHash": "95EF2F19404B9ABFBDCFE9914B18B6A2",
+      "Source": "Armor",
+      "Trans": {"SC":"护甲","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":"2039226689"}
+    },
+    {
+      "NamespaceHash": "4091B56042E175217AB5C79F98C4D435",
+      "Source": "Durability",
+      "Trans": {"SC":"耐久度","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":"3378800053"}
+    },
+    {
+      "NamespaceHash": "811FF71B42BACF7396D19AA70B42E0DA",
+      "Source": "Damage",
+      "Trans": {"SC":"伤害","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":"4082246843"}
+    },
+    {
+      "NamespaceHash": "4B736D9F459DE148F0B285B5FFE7F638",
+      "Source": "Unknown 4",
+      "Trans": {"SC":"未知 4","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":"678397068"}
+    },
+    {
+      "NamespaceHash": "21D716474FD632C7F2720F80A6519622",
+      "Source": "Cold Resist",
+      "Trans": {"SC":"低温抗性","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":"3416295898"}
+    },
+    {
+      "NamespaceHash": "8D63CF194B732A5DFE74F5BC6B4A6E0E",
+      "Source": "Unknown 6",
+      "Trans": {"SC":"未知 6","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":"2187742215"}
+    },
+    {
+      "NamespaceHash": "4411A15546A2D2F835FD2F967D6672A9",
+      "Source": "Heat Resist",
+      "Trans": {"SC":"高温抗性","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":"12252376"}
+    }
+  ]
+}

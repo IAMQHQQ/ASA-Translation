@@ -25873,12 +25873,6 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Content::909124945",
-      "Source": "Only Survivors & Mounted Creatures",
-      "Trans": {"SC":"仅生存者和有骑手的生物","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Content::247220655",
       "Source": "Only Survivors or Tamed Creatures",
       "Trans": {"SC":"仅生存者或已驯养的生物","JA":""},
@@ -30724,12 +30718,6 @@
       "NamespaceHash": "Content::354556655",
       "Source": "SET",
       "Trans": {"SC":"设置","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Content::773102129",
-      "Source": "SET ACTIVE GROUP",
-      "Trans": {"SC":"设为激活的小组","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -43353,7 +43341,7 @@
     {
       "NamespaceHash": "Content::3525891606",
       "Source": "VR Kaprosuchus",
-      "Trans": {"SC":"VR 猪鳄","JA":""},
+      "Trans": {"SC":"灵境猪鳄","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -48469,12 +48457,6 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "DialogButtons::OKAY",
-      "Source": "OK",
-      "Trans": {"SC":"好的","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":"3649753108"}
-    },
-    {
       "NamespaceHash": "EditorActorSelectionExtensions::ARKNXCommandMenu",
       "Source": "ARKNX Commands",
       "Trans": {"SC":"ARKNX Commands","JA":""},
@@ -48511,22 +48493,10 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":"3104584743"}
     },
     {
-      "NamespaceHash": "Globals::3426547636",
-      "Source": "\n\n<RichColor Color=\"1, 0.2, 0.2, 1\">Min Survivor Level Requirement : %i</>",
-      "Trans": {"SC":"\n\n<RichColor Color=\"1, 0.2, 0.2, 1\">最低生存者等级要求: %i</>","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":"282037071"}
-    },
-    {
       "NamespaceHash": "Globals::570541073",
       "Source": "\n<RichColor Color=\"1, 0.9, 0.5, 1\">Can only be crafted at:",
       "Trans": {"SC":"\n<RichColor Color=\"1, 0.9, 0.5, 1\">只能制作于:","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":"3122712004"}
-    },
-    {
-      "NamespaceHash": "Globals::3560461300",
-      "Source": "\n<RichColor Color=\"1, 0.9, 0.5, 1\">Crafts Remaining: %i</>",
-      "Trans": {"SC":"\n<RichColor Color=\"1, 0.9, 0.5, 1\">剩余制作次数: %i</>","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":"1276729889"}
     },
     {
       "NamespaceHash": "Globals::2500369898",
@@ -48574,12 +48544,6 @@
       "NamespaceHash": "Globals::3031970429",
       "Source": " (Locked) ",
       "Trans": {"SC":" (已上锁) ","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::4222587482",
-      "Source": " (Mate Boosted)",
-      "Trans": {"SC":" (配偶加成)","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -48661,12 +48625,6 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::4067152793",
-      "Source": " Could Not Retrieve Address ",
-      "Trans": {"SC":" 无法获取地址 ","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::2777604063",
       "Source": " Dermis",
       "Trans": {"SC":" 标本","JA":""},
@@ -48682,18 +48640,6 @@
       "NamespaceHash": "Globals::1020914692",
       "Source": " Joining failed",
       "Trans": {"SC":" 加入失败","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::759303890",
-      "Source": " Porthole",
-      "Trans": {"SC":" 舷窗","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3584220020",
-      "Source": " Room Does Not Exist ",
-      "Trans": {"SC":" 房间不存在 ","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -48733,18 +48679,6 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::3459484836",
-      "Source": " [Unconnected]",
-      "Trans": {"SC":" [未连线]","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::4188511036",
-      "Source": " defecated.",
-      "Trans": {"SC":" 排泄了。","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::342111126",
       "Source": " has been defeated!",
       "Trans": {"SC":" 被打败了!","JA":""},
@@ -48772,24 +48706,6 @@
       "NamespaceHash": "Globals::1707018770",
       "Source": " has left this ARK.",
       "Trans": {"SC":" 离开了这个方舟.","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::702560042",
-      "Source": " joined Tribe '%s'",
-      "Trans": {"SC":" 加入了部落 '%s'","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3362706573",
-      "Source": " left Tribe '%s'",
-      "Trans": {"SC":" 离开了部落 '%s'","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::967548986",
-      "Source": " may be downloaded again.",
-      "Trans": {"SC":" 可以重新下载。","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -48835,12 +48751,6 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":"3394205679"}
     },
     {
-      "NamespaceHash": "Globals::4173764121",
-      "Source": "%i seconds",
-      "Trans": {"SC":"%i 秒","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::526318389",
       "Source": "%i. PlayerName: %s, PlayerID: %llu, SteamID: %llu",
       "Trans": {"SC":"%i. 玩家名称: %s, 玩家ID: %llu, SteamID: %llu","JA":""},
@@ -48850,12 +48760,6 @@
       "NamespaceHash": "Globals::4256169673",
       "Source": "%im",
       "Trans": {"SC":"%i米","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::798509014",
-      "Source": "%s %s Egg - Lvl %i",
-      "Trans": {"SC":"%s %s 蛋-等级%i","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -48889,45 +48793,15 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::4177632200",
-      "Source": "%s Does Not Want To Be Tamed Right Now",
-      "Trans": {"SC":"%s 现在不想要被驯养","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::1419298229",
       "Source": "%s HAS A LEVEL-UP AVAILABLE! Access Tame Inventory To Apply It!",
       "Trans": {"SC":"%s升级了! 打开恐龙物品栏加点!","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::3871802239",
-      "Source": "%s Wants Care from %s!",
-      "Trans": {"SC":"%s 想要 %s 的关注!","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3526006065",
-      "Source": "%s [%s(%s)] from Tribe[%i]\"%s\" died.",
-      "Trans": {"SC":"%s [%s(%s)] 来自部落[%i]\"%s\" 已死亡.","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":"4186309459"}
-    },
-    {
-      "NamespaceHash": "Globals::3446934182",
-      "Source": "%s has invited your Tribe to Alliance '%s'!",
-      "Trans": {"SC":"%s 邀请你的部落加入联盟 '%s'!","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::1682914471",
       "Source": "%s has invited your Tribe to Alliance '%s', but you're not a Tribe Admin!",
       "Trans": {"SC":"%s 邀请你的部落加入联盟 '%s', 但你不是部落管理!","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::4214630220",
-      "Source": "%s has leveled up!",
-      "Trans": {"SC":"%s 已升级!","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -48943,21 +48817,9 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::897413812",
-      "Source": "%s left this ARK!",
-      "Trans": {"SC":"%s 已离开当前方舟!","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::1701100765",
       "Source": "%s lock to %s",
       "Trans": {"SC":"%s锁在%s","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3848127293",
-      "Source": "%s of Tribe %s Tamed %s %s!",
-      "Trans": {"SC":"%s来自部落%s驯养了%s%s!","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -48967,27 +48829,9 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::4102401722",
-      "Source": "%s starved to death!",
-      "Trans": {"SC":"%s饿死了!","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::4219090134",
-      "Source": "%s unlock from %s",
-      "Trans": {"SC":"%s从%s解锁","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::2566149299",
       "Source": "%s wants to be hand-fed comfort food: %s!",
       "Trans": {"SC":"%s 想要被人亲手喂: %s!","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::722341930",
-      "Source": "%s wants to cuddle with you!",
-      "Trans": {"SC":"%s 想要你抱抱它!","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -48997,21 +48841,9 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::3918013416",
-      "Source": "%s was destroyed as an invalid tame!",
-      "Trans": {"SC":"%s 作为无效的驯服被摧毁了!","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::108685895",
       "Source": "%s was killed by %s!",
       "Trans": {"SC":"%s 被 %s 击杀!","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::4029135269",
-      "Source": "%s was killed!",
-      "Trans": {"SC":"%s 已死亡!","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -49042,12 +48874,6 @@
       "NamespaceHash": "Globals::1336109803",
       "Source": "'%s' In Area: %i / %i",
       "Trans": {"SC":"区域内“%s”: %i / %i","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::4108534958",
-      "Source": "(ALLY)",
-      "Trans": {"SC":"(盟友)","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -49189,18 +49015,6 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::366280932",
-      "Source": ", Distance: %i",
-      "Trans": {"SC":", 距离: %i","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3742117813",
-      "Source": ", Requires Engram: %s",
-      "Trans": {"SC":", 需要解锁印痕: %s","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::1888116840",
       "Source": ", Unable To Upload",
       "Trans": {"SC":", 无法上传","JA":""},
@@ -49210,12 +49024,6 @@
       "NamespaceHash": "Globals::120015562",
       "Source": ", Upload Cooldown: %s",
       "Trans": {"SC":", 上传冷却时间: %s","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3807060694",
-      "Source": ", Zone: %s",
-      "Trans": {"SC":", 地区: %s","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -49261,12 +49069,6 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::3903917543",
-      "Source": "2 Second Warning",
-      "Trans": {"SC":"2秒警告","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::2095967259",
       "Source": "4 Second Warning",
       "Trans": {"SC":"4秒警告","JA":""},
@@ -49289,18 +49091,6 @@
       "Source": "<RichColor Color=\"0, 1, 0, 1\">%s Tamed %s %s!</>",
       "Trans": {"SC":"<RichColor Color=\"0, 1, 0, 1\">%s 驯养了 %s %s!</>","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":"3449544067"}
-    },
-    {
-      "NamespaceHash": "Globals::3840345996",
-      "Source": "<RichColor Color=\"0, 1, 0, 1\">Your Tribe Tamed %s %s!</>",
-      "Trans": {"SC":"<RichColor Color=\"0, 1, 0, 1\">你的部落驯养了%s%s!</>","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":"1051115113"}
-    },
-    {
-      "NamespaceHash": "Globals::3697682211",
-      "Source": "<RichColor Color=\"0, 1, 1, 1\">%s added '%s' Tribe to %s Alliance!</>",
-      "Trans": {"SC":"<RichColor Color=\"0, 1, 1, 1\">%s 已将部落 '%s' 添加至 %s 联盟!</>","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":"3302610994"}
     },
     {
       "NamespaceHash": "Globals::1057825421",
@@ -49345,12 +49135,6 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":"2062318951"}
     },
     {
-      "NamespaceHash": "Globals::399814682",
-      "Source": "<RichColor Color=\"1, 0, 0, 1\">%s removed '%s' Tribe from %s Alliance!</>",
-      "Trans": {"SC":"<RichColor Color=\"1, 0, 0, 1\">%s 已将 '%s' 部落移出 %s 联盟!</>","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":"4291444207"}
-    },
-    {
       "NamespaceHash": "Globals::2121625798",
       "Source": "<RichColor Color=\"1, 0, 0, 1\">Anti-meshing destroyed '%s' at %s!</>",
       "Trans": {"SC":"<RichColor Color=\"1, 0, 0, 1\">'%s' (%s)由于违反建造规则被摧毁!</>","JA":""},
@@ -49375,18 +49159,6 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":"3385251728"}
     },
     {
-      "NamespaceHash": "Globals::3612330029",
-      "Source": "<RichColor Color=\"1, 0, 0, 1\">World barrier destroyed '%s' at %s!</>",
-      "Trans": {"SC":"<RichColor Color=\"1, 0, 0, 1\">世界屏障摧毁了 %s 坐标位于 %s !</>","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":"3104038976"}
-    },
-    {
-      "NamespaceHash": "Globals::4232328853",
-      "Source": "<RichColor Color=\"1, 0, 0, 1\">Your %s was %s by %s!</>",
-      "Trans": {"SC":"<RichColor Color=\"1, 0, 0, 1\">你的 %s %s , 击杀者: %s!</>","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":"2890644661"}
-    },
-    {
       "NamespaceHash": "Globals::1010916472",
       "Source": "<RichColor Color=\"1, 0, 0, 1\">Your %s was %s!</>",
       "Trans": {"SC":"<RichColor Color=\"1, 0, 0, 1\">你的 %s %s!</>","JA":""},
@@ -49397,18 +49169,6 @@
       "Source": "<RichColor Color=\"1, 0, 0, 1\">Your '%s' was auto-decay destroyed!</>",
       "Trans": {"SC":"<RichColor Color=\"1, 0, 0, 1\">你的'%s'被自动摧毁了!</>","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":"606980069"}
-    },
-    {
-      "NamespaceHash": "Globals::3587389115",
-      "Source": "<RichColor Color=\"1, 0, 0, 1\">Your '%s' was destroyed!</>",
-      "Trans": {"SC":"<RichColor Color=\"1, 0, 0, 1\">你的 '%s' 被摧毁了!</>","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":"3690306211"}
-    },
-    {
-      "NamespaceHash": "Globals::3377281446",
-      "Source": "<RichColor Color=\"1, 0, 1, 1\">%s claimed '%s'!</>",
-      "Trans": {"SC":"<RichColor Color=\"1, 0, 1, 1\">%s 认养了 %s!</>","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":"2694732385"}
     },
     {
       "NamespaceHash": "Globals::2812973226",
@@ -49423,41 +49183,17 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":"85497911"}
     },
     {
-      "NamespaceHash": "Globals::4107889545",
-      "Source": "<RichColor Color=\"1, 0.4, 0, 1\">%s was demoted from Tribe Admin by %s!</>",
-      "Trans": {"SC":"<RichColor Color=\"1, 0.4, 0, 1\">%s 被 %s 免去了部落管理员!</>","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":"30725170"}
-    },
-    {
-      "NamespaceHash": "Globals::3635924136",
-      "Source": "<RichColor Color=\"1, 0.75, 0.3, 1\">%s destroyed their '%s (%s)')!</>",
-      "Trans": {"SC":"<RichColor Color=\"1, 0.75, 0.3, 1\">%s 摧毁了他们的 '%s (%s)')!</>","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":"1017134141"}
-    },
-    {
-      "NamespaceHash": "Globals::433297368",
-      "Source": "<RichColor Color=\"1, 1, 0, 1\">%s demolished a '%s'!</>",
-      "Trans": {"SC":"<RichColor Color=\"1, 1, 0, 1\">%s 拆除了 '%s'!</>","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":"200822674"}
-    },
-    {
       "NamespaceHash": "Globals::2270946226",
       "Source": "<RichColor Color=\"1, 1, 0, 1\">%s unclaimed '%s'!</>",
       "Trans": {"SC":"<RichColor Color=\"1, 1, 0, 1\">%s 放生了 '%s'!</>","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":"1599366282"}
     },
-    {
-      "NamespaceHash": "Globals::3411650144",
-      "Source": "<RichColor Color=\"1, 1, 0, 1\">%s was removed from the Tribe by %s!</>",
-      "Trans": {"SC":"<RichColor Color=\"1, 1, 0, 1\">%s 被 %s 从部落中移除!</>","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":"4229352263"}
-    },
-    {
-      "NamespaceHash": "Globals::962636248",
-      "Source": "<RichColor Color=\"1, 1, 0, 1\">%s was removed from the Tribe!</>",
-      "Trans": {"SC":"<RichColor Color=\"1, 1, 0, 1\">%s 被踢出了部落!</>","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":"2507572590"}
-    },
+    //{
+    //  "NamespaceHash": "Globals::3411650144",
+    //  "Source": "<RichColor Color=\"1, 1, 0, 1\">%s was removed from the Tribe by %s!</>",
+    //  "Trans": {"SC":"<RichColor Color=\"1, 1, 0, 1\">%s 被 %s 从部落中移除!</>","JA":""},
+    //  "Config": {"Item":false,"Dino":false,"Default_Hash":"4229352263"}
+    //},
     {
       "NamespaceHash": "Globals::2852233573",
       "Source": "<RichColor Color=\"1, 1, 1, 1\">%s set to Rank Group %s!</>",
@@ -49469,12 +49205,6 @@
       "Source": "???\n(Kill to Unlock)",
       "Trans": {"SC":"???\n(击杀后解锁)","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":"4251084943"}
-    },
-    {
-      "NamespaceHash": "Globals::3387735806",
-      "Source": "???\n(Tame to Unlock)",
-      "Trans": {"SC":"???\n(驯养后解锁)","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":"2448072239"}
     },
     {
       "NamespaceHash": "Globals::2634827687",
@@ -49525,12 +49255,6 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::4216529855",
-      "Source": "ALARM WAS TRIPPED AT %s",
-      "Trans": {"SC":"警铃于 %s被触发","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::2245217502",
       "Source": "ALL MISSIONS",
       "Trans": {"SC":"全部任务","JA":""},
@@ -49546,12 +49270,6 @@
       "NamespaceHash": "Globals::868063715",
       "Source": "ALPHA",
       "Trans": {"SC":"困难","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::4134751142",
-      "Source": "ALPHA (%s)",
-      "Trans": {"SC":"困难 (%s)","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -49573,22 +49291,10 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::4253039527",
-      "Source": "ARK DATA",
-      "Trans": {"SC":"方舟数据","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::2444097174",
       "Source": "ARK Data Downloads Allowed\n",
       "Trans": {"SC":"下载方舟数据 已允许\n","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":"3791294133"}
-    },
-    {
-      "NamespaceHash": "Globals::3338768526",
-      "Source": "ARK Data Downloads Disabled\n",
-      "Trans": {"SC":"下载方舟数据 已禁用\n","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":"2750075014"}
     },
     {
       "NamespaceHash": "Globals::2771860447",
@@ -49600,24 +49306,6 @@
       "NamespaceHash": "Globals::1622082166",
       "Source": "ARK Data Transfers are currently disabled.Please try again soon!",
       "Trans": {"SC":"方舟数据传输当前已禁用。请稍后再试!","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3763379661",
-      "Source": "ARK Extinction In: %s",
-      "Trans": {"SC":"方舟毁灭倒计时: %s","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3822619365",
-      "Source": "ARK Inventory",
-      "Trans": {"SC":"方舟物品栏","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::4216836765",
-      "Source": "ARK Item downloads are disabled on this server.",
-      "Trans": {"SC":"此服务器禁用方舟物品下载功能。","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -49639,33 +49327,9 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":"970363919"}
     },
     {
-      "NamespaceHash": "Globals::3397831466",
-      "Source": "ARK-ALARM: %s on %s, ALARM '%s' IN '%s' WAS TRIPPED!",
-      "Trans": {"SC":"方舟-警报: %s 在 %s, 警报'%s' 在 '%s' 被触发了!","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::1179127259",
       "Source": "ARK-ALARM: %s on %s, ALARM '%s' WAS TRIPPED!",
       "Trans": {"SC":"方舟-警报: %s 在 %s, 警报 '%s' 被触发了!","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3363099869",
-      "Source": "ARK-ALARM: %s on %s, ALARM IN '%s' WAS TRIPPED!",
-      "Trans": {"SC":"方舟-警报: %s 在 %s, 警报于 '%s' 被触发了!","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::746147211",
-      "Source": "ARK-ALARM: %s on %s, ALARM WAS TRIPPED!",
-      "Trans": {"SC":"方舟-警报: %s 在 %s, 警报被触发了!","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::4163667665",
-      "Source": "ARK-BABY: %s on %s, WAS BORN IN '%s'!",
-      "Trans": {"SC":"方舟-婴儿: %s 在 %s, 出生于 '%s'!","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -49693,18 +49357,6 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::691875804",
-      "Source": "Aberration Prologue",
-      "Trans": {"SC":"畸变序幕\n","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3837346091",
-      "Source": "Accept Invitation To Alliance '%s'",
-      "Trans": {"SC":"接受加入联盟%s的邀请","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::14467922",
       "Source": "Accept Invitation To Tribe: %s",
       "Trans": {"SC":"接受加入部落%s的邀请","JA":""},
@@ -49714,24 +49366,6 @@
       "NamespaceHash": "Globals::2184609150",
       "Source": "Accept War Declaration From '%s'",
       "Trans": {"SC":"接受来自%s的宣战","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::4217027558",
-      "Source": "Access Inventory",
-      "Trans": {"SC":"打开物品栏","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::396298896",
-      "Source": "Accessory",
-      "Trans": {"SC":"附件","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::850423289",
-      "Source": "Activate/Open Pins",
-      "Trans": {"SC":"输入密码以激活/打开设施","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -49753,28 +49387,10 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::730076176",
-      "Source": "Admin '%s' Command: ",
-      "Trans": {"SC":"管理员 '%s' 指令: ","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::260286647",
       "Source": "Admin Command Logging Disabled\n",
       "Trans": {"SC":"管理员指令日志 已禁用\n","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":"585186949"}
-    },
-    {
-      "NamespaceHash": "Globals::4066663181",
-      "Source": "Admin Command Logging Enabled\n",
-      "Trans": {"SC":"管理员指令日志 已启用\n","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":"1213828719"}
-    },
-    {
-      "NamespaceHash": "Globals::679944832",
-      "Source": "AdminCmd: %s (PlayerName: %s, ARKID: %llu, SteamID: %s)",
-      "Trans": {"SC":"管理员指令: %s (玩家名称: %s, 方舟游戏ID: %llu, SteamID: %s)","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "Globals::1451417723",
@@ -49807,12 +49423,6 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::4155305576",
-      "Source": "Alliance Admin",
-      "Trans": {"SC":"联盟管理员","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::1552527909",
       "Source": "Allow AI Special Attacks",
       "Trans": {"SC":"允许AI使用特殊技能攻击","JA":""},
@@ -49828,12 +49438,6 @@
       "NamespaceHash": "Globals::576803853",
       "Source": "Already completed this mission",
       "Trans": {"SC":"已经完成了该任务","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::4076540903",
-      "Source": "Ammo",
-      "Trans": {"SC":"弹药","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -49861,33 +49465,15 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::3721608097",
-      "Source": "Are you sure you want to %s this item?",
-      "Trans": {"SC":"你确定你想要%s这个物品吗?","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::2193050299",
       "Source": "Are you sure you want to delete data For ARK: ",
       "Trans": {"SC":"你确定你想要删除该方舟的数据吗? 方舟: ","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":"612759116"}
     },
     {
-      "NamespaceHash": "Globals::862996916",
-      "Source": "Are you sure you want to delete data for all ARKs?",
-      "Trans": {"SC":"你确定你想要删除所有方舟的数据吗?","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::2706668390",
       "Source": "Are you sure you want to delete server data for all ARKs?",
       "Trans": {"SC":"你确定你想要删除所有方舟的服务器数据吗?","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::740717745",
-      "Source": "Are you sure you want to delete server data? For ARK: ",
-      "Trans": {"SC":"你确定你想要删除该方舟的服务器数据吗? 方舟: ","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -49927,63 +49513,15 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::697404107",
-      "Source": "Are you sure you want to drop all of your items in current folder and with current filter?",
-      "Trans": {"SC":"确定丢弃你当前文件夹中筛选后的所有物品吗?","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::1681061918",
       "Source": "Are you sure you want to drop all of your items in current folder?",
       "Trans": {"SC":"确定丢弃你当前文件夹中的所有物品吗?","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::3932587105",
-      "Source": "Are you sure you want to drop all of your items with current filter?",
-      "Trans": {"SC":"确定丢弃当前筛选出的所有物品吗?","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::716726002",
-      "Source": "Are you sure you want to drop all of your items?",
-      "Trans": {"SC":"确定要丢弃你的所有物品?","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::958407410",
-      "Source": "Are you sure you want to learn this engram along with its prerequisites for a total of (%i) Engram Points?",
-      "Trans": {"SC":"你确定你想要学习该印痕技能以及它的前置技能吗? 共需 %i 技能点数。","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::393534040",
-      "Source": "Are you sure you want to leave your tribe? You could lose access to your structures and tames if the tribe governance ownership settings are set to 'Tribe Owned'.",
-      "Trans": {"SC":"你确定你要离开当前部落吗? 如果部落管理权设置为 “部落所有” 那您可能无法访问您的建筑和已驯服生物。","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::917851786",
-      "Source": "Are you sure you want to lose your changes and restore the default settings?",
-      "Trans": {"SC":"您确定想要放弃您的更改并恢复为默认设置吗?","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::1027747448",
       "Source": "Are you sure you want to transfer all of your compatible items in current folder and with current filter?",
       "Trans": {"SC":"确定转移你当前文件夹中筛选后的所有兼容物品吗?","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::384355081",
-      "Source": "Are you sure you want to transfer all of your compatible items in current folder?",
-      "Trans": {"SC":"确定转移当前文件中所有的兼容物品吗?","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::891588474",
-      "Source": "Are you sure you want to transfer all of your compatible items with current filter?",
-      "Trans": {"SC":"确定转移当前筛选出的所有物品吗?","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -50011,12 +49549,6 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::3673322457",
-      "Source": "Are you sure you want to upload your Survivor Data?",
-      "Trans": {"SC":"确定要上传你生存者的数据?","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::2658637223",
       "Source": "Are you sure you want to upload your Survivor Data? This will lead to removal of your Survivor from this ARK, and dropping all of your inventory!",
       "Trans": {"SC":"确定要上传你生存者的数据? 这会删除你在该方舟中的角色, 其物品栏中所有的物品也会消失!","JA":""},
@@ -50026,12 +49558,6 @@
       "NamespaceHash": "Globals::2072338556",
       "Source": "Attachment: ",
       "Trans": {"SC":"附件: ","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::4135404539",
-      "Source": "Attack YOUR Target",
-      "Trans": {"SC":"攻击你的目标","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -50059,12 +49585,6 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::94665057",
-      "Source": "BACK",
-      "Trans": {"SC":"返回","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::526490184",
       "Source": "BETA",
       "Trans": {"SC":"中等","JA":""},
@@ -50074,12 +49594,6 @@
       "NamespaceHash": "Globals::2338172680",
       "Source": "BETA (%s)",
       "Trans": {"SC":"中等 (%s)","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3818969635",
-      "Source": "BOG BIOME MISSIONS",
-      "Trans": {"SC":"沼泽生态圈任务","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -50119,21 +49633,9 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::4027768938",
-      "Source": "CAN'T USE THIS HERE",
-      "Trans": {"SC":"无法在这里使用","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::1948404912",
       "Source": "CANCEL",
       "Trans": {"SC":"取消","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3929190386",
-      "Source": "CANCEL MISSION",
-      "Trans": {"SC":"取消任务","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -50146,12 +49648,6 @@
       "NamespaceHash": "Globals::1652645618",
       "Source": "CLEAR ACTIVE GROUP",
       "Trans": {"SC":"清空激活的小组","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::482159775",
-      "Source": "CLEAR SEARCH",
-      "Trans": {"SC":"清除搜索","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -50173,27 +49669,9 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::4082700077",
-      "Source": "CONSUMED: ",
-      "Trans": {"SC":"已使用: ","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::905487341",
-      "Source": "CRAFT %i",
-      "Trans": {"SC":"制作%i","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::1103370793",
       "Source": "CRAFT ALL (%i)",
       "Trans": {"SC":"制作全部 (%i)","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3383053695",
-      "Source": "CRAFT ONE",
-      "Trans": {"SC":"制作一个","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -50230,12 +49708,6 @@
       "NamespaceHash": "Globals::4122644312",
       "Source": "Can't Harvest this while Holding an Item.",
       "Trans": {"SC":"无法在持有道具时采集该资源","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3720840014",
-      "Source": "Can't Open",
-      "Trans": {"SC":"无法打开","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -50287,12 +49759,6 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::3841348332",
-      "Source": "Champions",
-      "Trans": {"SC":"冠军","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::2410114669",
       "Source": "Change Name",
       "Trans": {"SC":"改名","JA":""},
@@ -50317,12 +49783,6 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::3426584125",
-      "Source": "Changing game mode requires a restart, continue?",
-      "Trans": {"SC":"切换游戏模式需要重启游戏, 继续吗?","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::283392125",
       "Source": "Characters Not Allowed",
       "Trans": {"SC":"无法传输角色","JA":""},
@@ -50344,12 +49804,6 @@
       "NamespaceHash": "Globals::2608403885",
       "Source": "Claim %s",
       "Trans": {"SC":"认养 %s","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::334873779",
-      "Source": "Claiming Allowed In: %s",
-      "Trans": {"SC":"可于倒计时结束前认养: %s","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -50389,39 +49843,9 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::4252494867",
-      "Source": "Close ",
-      "Trans": {"SC":"关闭 ","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::4173866323",
-      "Source": "Color %i: %s",
-      "Trans": {"SC":"颜色 %i: %s","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::2484908125",
       "Source": "Color Region %i: %s",
       "Trans": {"SC":"颜色区域 %i: %s","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::467236213",
-      "Source": "Colorize",
-      "Trans": {"SC":"涂色","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3391487984",
-      "Source": "Connection Failure",
-      "Trans": {"SC":"连接失败","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::4016292006",
-      "Source": "Consume",
-      "Trans": {"SC":"使用","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -50461,45 +49885,15 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::3603142468",
-      "Source": "Crafted Skill Bonus: %.1f%%",
-      "Trans": {"SC":"制作技能加成: %.1f%%","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::2488688303",
       "Source": "Crafter Tribe: ",
       "Trans": {"SC":"制作者部落:","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::3686865185",
-      "Source": "Crafter: ",
-      "Trans": {"SC":"制作者: ","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3793915794",
-      "Source": "Crafting: x%i",
-      "Trans": {"SC":"制作中: x%i","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3475736376",
-      "Source": "Create New Survivor",
-      "Trans": {"SC":"创建新的生存者","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::1546723679",
       "Source": "Creatures get a 'Mate Boost' Damage, Resistance, & Aggro buff from nearby allied opposite-gendered members of their species. Use this to your advantage!",
       "Trans": {"SC":"假如附近有自己人的同种异性生物, 它们会获得“配偶加成”以提升伤害和抗性。好好利用这个特性!","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3353295605",
-      "Source": "Crop: %s",
-      "Trans": {"SC":"作物: %s","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -50527,12 +49921,6 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::3743145886",
-      "Source": "Currently Mating with %s...",
-      "Trans": {"SC":"当前在与 %s 交配...","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::1072448371",
       "Source": "Currently Mating...",
       "Trans": {"SC":"当前交配中...","JA":""},
@@ -50542,18 +49930,6 @@
       "NamespaceHash": "Globals::23296457",
       "Source": "Custom Ark",
       "Trans": {"SC":"自定义方舟","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3879002398",
-      "Source": "Cycle Placement Mode",
-      "Trans": {"SC":"Cycle Placement Mode","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::461555899",
-      "Source": "DAY",
-      "Trans": {"SC":"天数","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -50593,12 +49969,6 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::1216246316",
-      "Source": "DLC Not Installed",
-      "Trans": {"SC":"未安装DLC","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::4243324248",
       "Source": "DMG",
       "Trans": {"SC":"伤害","JA":""},
@@ -50635,12 +50005,6 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::3659087848",
-      "Source": "Declare War on ",
-      "Trans": {"SC":"向部落宣战 ","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::577289184",
       "Source": "Decomposes In: ",
       "Trans": {"SC":"分解倒计时: ","JA":""},
@@ -50656,12 +50020,6 @@
       "NamespaceHash": "Globals::1263026413",
       "Source": "Decrease Tribe Inventory Access Rank: %i",
       "Trans": {"SC":"减少物品栏等级: %i","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3806680004",
-      "Source": "Delete",
-      "Trans": {"SC":"删除","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -50755,12 +50113,6 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::3702726201",
-      "Source": "Disable Public Retraction",
-      "Trans": {"SC":"禁用公共收回","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::1052625967",
       "Source": "Disable Public Seating",
       "Trans": {"SC":"禁用公共座位","JA":""},
@@ -50773,27 +50125,9 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::947684826",
-      "Source": "Disable Trip by Allies",
-      "Trans": {"SC":"禁用被友军触发","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3936769220",
-      "Source": "Disable Trip by Wild Dinos",
-      "Trans": {"SC":"禁用被野生恐龙触发","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::2003051636",
       "Source": "Disable Turret Mode",
       "Trans": {"SC":"禁用炮塔模式","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3883400264",
-      "Source": "Disable Unpowered Auto-Activation",
-      "Trans": {"SC":"禁用停电自启动功能","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -50815,12 +50149,6 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::4192100562",
-      "Source": "Discard",
-      "Trans": {"SC":"丢弃","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::4205095952",
       "Source": "Disconnected From Xbox Live.",
       "Trans": {"SC":"Disconnected From Xbox Live.","JA":""},
@@ -50839,18 +50167,6 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::3477066111",
-      "Source": "Download Character",
-      "Trans": {"SC":"下载角色","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3896935390",
-      "Source": "Download Dino",
-      "Trans": {"SC":"下载恐龙","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::2582028251",
       "Source": "Downloading Character Data from ARK",
       "Trans": {"SC":"正在从方舟中下载角色数据","JA":""},
@@ -50863,27 +50179,9 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::3505766361",
-      "Source": "Downloading item from ARK",
-      "Trans": {"SC":"正在从方舟下载物品","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::4056670378",
-      "Source": "Downloading transferred character",
-      "Trans": {"SC":"正在下载已传送角色","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::325022147",
       "Source": "Drag Body",
       "Trans": {"SC":"拖动身体","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3673670753",
-      "Source": "Drink Water",
-      "Trans": {"SC":"喝水","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -50923,12 +50221,6 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::3596205946",
-      "Source": "EFFECTS",
-      "Trans": {"SC":"增益效果","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::2887029762",
       "Source": "EFFECTS (%i)",
       "Trans": {"SC":"增益效果 (%i)","JA":""},
@@ -50944,12 +50236,6 @@
       "NamespaceHash": "Globals::1877803198",
       "Source": "ENABLE MOUSE & KEYBOARD",
       "Trans": {"SC":"ENABLE MOUSE & KEYBOARD","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::784414696",
-      "Source": "ENABLE VR HMD",
-      "Trans": {"SC":"启用VR头戴式设备","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -50980,18 +50266,6 @@
       "NamespaceHash": "Globals::1661050870",
       "Source": "ENTER NEW TRIBE NAME",
       "Trans": {"SC":"输入新的部落名称","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::781273353",
-      "Source": "EQUIP",
-      "Trans": {"SC":"装备","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3454774091",
-      "Source": "EXTINCTION",
-      "Trans": {"SC":"灭绝","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -51052,12 +50326,6 @@
       "NamespaceHash": "Globals::2491628229",
       "Source": "Enable Resource Harvesting",
       "Trans": {"SC":"开启资源采集","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::423514312",
-      "Source": "Enable Trip by Allies",
-      "Trans": {"SC":"允许被友军触发","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -51127,18 +50395,6 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::3570665400",
-      "Source": "Enter Missile Message:",
-      "Trans": {"SC":"输入问候信息:","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3738557213",
-      "Source": "Enter Pin Code",
-      "Trans": {"SC":"输入密码","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::3171269111",
       "Source": "Enter Radio Frequency GHz:",
       "Trans": {"SC":"输入无线电频率","JA":""},
@@ -51175,18 +50431,6 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::4087719498",
-      "Source": "Export Dino",
-      "Trans": {"SC":"导出恐龙","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3477657754",
-      "Source": "Extend Ladder",
-      "Trans": {"SC":"延长梯子","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::1786106972",
       "Source": "Extinction",
       "Trans": {"SC":"灭绝","JA":""},
@@ -51202,12 +50446,6 @@
       "NamespaceHash": "Globals::3059671286",
       "Source": "FAST TRAVEL %s",
       "Trans": {"SC":"快速传送 %s","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3375800154",
-      "Source": "FAVORITES",
-      "Trans": {"SC":"收藏","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -51271,12 +50509,6 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::3431682260",
-      "Source": "Finding Game",
-      "Trans": {"SC":"寻找游戏","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::4013505230",
       "Source": "Fire is the most simple tool for warming the body, cooking food, and for keeping warm. Any source will do!",
       "Trans": {"SC":"火焰是温暖身体, 烧制食物最简单的工具。任何可燃物都可以用!","JA":""},
@@ -51299,18 +50531,6 @@
       "Source": "Floating HUDs Disabled\n",
       "Trans": {"SC":"浮动HUD 已禁用 | ","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":"1731079053"}
-    },
-    {
-      "NamespaceHash": "Globals::787225589",
-      "Source": "Follow Dist: %s",
-      "Trans": {"SC":"跟随距离: %s","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::4058094031",
-      "Source": "Following: %s",
-      "Trans": {"SC":"正在跟随: %s","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "Globals::1684901575",
@@ -51385,24 +50605,6 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::447346111",
-      "Source": "GROUP ",
-      "Trans": {"SC":"小组 ","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":"1521326713"}
-    },
-    {
-      "NamespaceHash": "Globals::3852415973",
-      "Source": "Game Mode",
-      "Trans": {"SC":"游戏模式","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::4645167",
-      "Source": "Game Mode Mismatch",
-      "Trans": {"SC":"Game Mode Mismatch","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::1244206633",
       "Source": "Gender: Female",
       "Trans": {"SC":"性别: 雌性","JA":""},
@@ -51430,12 +50632,6 @@
       "NamespaceHash": "Globals::2977713392",
       "Source": "Gestation: %.1f%%",
       "Trans": {"SC":"妊娠进度: %.1f%%","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3603518638",
-      "Source": "Gestation: %.1f%% (%s)",
-      "Trans": {"SC":"妊娠进度: %.1f%% (%s)","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -51469,12 +50665,6 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::672823187",
-      "Source": "Growthling",
-      "Trans": {"SC":"茂盛期","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::1332757148",
       "Source": "Harvest This!",
       "Trans": {"SC":"采集这个!","JA":""},
@@ -51484,12 +50674,6 @@
       "NamespaceHash": "Globals::1851695822",
       "Source": "Hatchets get more Wood, Stone, and Hide than picks.",
       "Trans": {"SC":"斧头比镐子可以采集到更多的木头, 石头和兽皮。","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::359408058",
-      "Source": "Head Hair Style: ",
-      "Trans": {"SC":"头部发型: ","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -51523,39 +50707,9 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::797716849",
-      "Source": "Hit this to harvest resources.",
-      "Trans": {"SC":"单击开火键收集资源","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::ShowUserPage",
-      "Source": "Hold To Show User Page",
-      "Trans": {"SC":"按下以显示用户页面","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":"3829702225"}
-    },
-    {
-      "NamespaceHash": "Globals::3356543239",
-      "Source": "Hold to Colorize",
-      "Trans": {"SC":"长按以上色","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3401487086",
-      "Source": "Hold to Extend Ladder",
-      "Trans": {"SC":"长按以延长绳梯","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::319884242",
       "Source": "Hold to Open ",
       "Trans": {"SC":"按下以开启 ","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::848945916",
-      "Source": "Hold to Retract Ladder",
-      "Trans": {"SC":"按下以缩短绳梯","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -51619,18 +50773,6 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::700677863",
-      "Source": "Increase Tribe Inventory Access Rank: %i",
-      "Trans": {"SC":"增加物品栏等级: %i","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3482595229",
-      "Source": "Incubating (%s)",
-      "Trans": {"SC":"孵化中 (%s)","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::3179507570",
       "Source": "Incubating... (%s)",
       "Trans": {"SC":"孵化中...(%s)","JA":""},
@@ -51655,27 +50797,9 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::4008337693",
-      "Source": "Inspect",
-      "Trans": {"SC":"查看","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::4063864405",
-      "Source": "Insufficient Resources to Repair",
-      "Trans": {"SC":"修复材料不足","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::1704504204",
       "Source": "Insufficient Stamina to jump!",
       "Trans": {"SC":"耐力不足, 无法跳跃!","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::969399994",
-      "Source": "Insufficient Stamina!",
-      "Trans": {"SC":"耐力不足!","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -51709,18 +50833,6 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::3763054366",
-      "Source": "Item Container",
-      "Trans": {"SC":"物品容器","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3897604648",
-      "Source": "Item Downloads Disabled",
-      "Trans": {"SC":"物品下载 已禁用","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::20584597",
       "Source": "Item Not Uploaded",
       "Trans": {"SC":"物品未被上传","JA":""},
@@ -51736,12 +50848,6 @@
       "NamespaceHash": "Globals::526352557",
       "Source": "Items Not Allowed",
       "Trans": {"SC":"无法传输物品","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::966318538",
-      "Source": "JOIN",
-      "Trans": {"SC":"加入","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -51799,33 +50905,9 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::882752952",
-      "Source": "Kicked: You were idle for too long!",
-      "Trans": {"SC":"已被踢出: 长时间不活跃!","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3493908835",
-      "Source": "LAN",
-      "Trans": {"SC":"局域网","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::848967398",
-      "Source": "LEARN \"",
-      "Trans": {"SC":"学习“","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":"502348450"}
-    },
-    {
       "NamespaceHash": "Globals::4254337070",
       "Source": "LEAVE GAME",
       "Trans": {"SC":"离开游戏","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3911825498",
-      "Source": "LEVEL-UP IS AVAILABLE! Access Inventory To Apply It!",
-      "Trans": {"SC":"升级了! 打开物品栏加点!","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -51850,18 +50932,6 @@
       "NamespaceHash": "Globals::1922777348",
       "Source": "LUNAR BIOME MISSIONS",
       "Trans": {"SC":"月球生态圈任务","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3949726096",
-      "Source": "Ladder",
-      "Trans": {"SC":"梯子","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3883477844",
-      "Source": "Last Death",
-      "Trans": {"SC":"最后死亡点","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -51895,27 +50965,9 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":"1314135505"}
     },
     {
-      "NamespaceHash": "Globals::3517957856",
-      "Source": "Learn on\nScorched Earth\n",
-      "Trans": {"SC":"需在\n焦土中学习\n","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":"3300482829"}
-    },
-    {
       "NamespaceHash": "Globals::2665004256",
       "Source": "Learned Engram: %s",
       "Trans": {"SC":"已学习的印痕: %s","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::4079200773",
-      "Source": "Learned Tekgram: %s",
-      "Trans": {"SC":"已学习的泰克印痕: %s","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3977883943",
-      "Source": "Leave Tribe",
-      "Trans": {"SC":"离开部落","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -51949,21 +51001,9 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::4024618519",
-      "Source": "Lost/timedout connection to host.",
-      "Trans": {"SC":"与主机丢失连接/超时","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::2156087113",
       "Source": "Lost/timedout pending connection to host.",
       "Trans": {"SC":"连接主机时丢失连接/超时","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::962716548",
-      "Source": "Lowest",
-      "Trans": {"SC":"最近","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -51982,12 +51022,6 @@
       "NamespaceHash": "Globals::1225794546",
       "Source": "MOVE SELECTED ITEM TO",
       "Trans": {"SC":"移动选中物品至","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::4065738872",
-      "Source": "MYSTERIOUS ARK",
-      "Trans": {"SC":"神秘的方舟","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -52015,18 +51049,6 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":"1940242364"}
     },
     {
-      "NamespaceHash": "Globals::3704931537",
-      "Source": "Marker Already Exists",
-      "Trans": {"SC":"标记已存在","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3827632082",
-      "Source": "Mating: %.1f%%",
-      "Trans": {"SC":"交配进度: %.1f%%","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::2287304776",
       "Source": "Maturation: %.1f%%",
       "Trans": {"SC":"发育进度: %.1f%%","JA":""},
@@ -52051,12 +51073,6 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::3403603394",
-      "Source": "Maximum Survivors Reached",
-      "Trans": {"SC":"达到最大生存者数量","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::2948935827",
       "Source": "Melee Attack to Apply More Coloring!",
       "Trans": {"SC":"点击攻击键来使用更多染料!","JA":""},
@@ -52066,12 +51082,6 @@
       "NamespaceHash": "Globals::912489373",
       "Source": "Melee Attack to Harvest",
       "Trans": {"SC":"攻击来采集资源","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3425515391",
-      "Source": "Merge-Tribe Accept Invitation To Tribe: %s",
-      "Trans": {"SC":"联合部落接受部落: %s邀请","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -52093,12 +51103,6 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::3814711168",
-      "Source": "Mission is unsupported and marked complete",
-      "Trans": {"SC":"任务不受支持并标记为完成","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::2295657887",
       "Source": "Mod Version Mismatch",
       "Trans": {"SC":"Mod版本不符","JA":""},
@@ -52114,18 +51118,6 @@
       "NamespaceHash": "Globals::1621199271",
       "Source": "Mountains are one of the only places to find Metal, but the strongest carnivores live there.",
       "Trans": {"SC":"山上是少数几个可以找到金属的地方之一, 但是各种凶悍的食肉动物也常出没于那里。","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::366930307",
-      "Source": "Move to water to Mate.",
-      "Trans": {"SC":"移至水中交配。","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::858201340",
-      "Source": "Multiplayer Servers... %d/%d",
-      "Trans": {"SC":"服务器数量... %d/%d","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -52153,21 +51145,9 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::4026837957",
-      "Source": "Must be after %s or before %s",
-      "Trans": {"SC":"必须在 %s 之后或 %s 之前","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::1542416224",
       "Source": "Must be at least level %d to start this mission.",
       "Trans": {"SC":"必须至少达到 %d 级才能开始此任务。","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::956158267",
-      "Source": "Must be between levels %i and %i",
-      "Trans": {"SC":"必须在 %i 和 %i 级之间","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -52207,12 +51187,6 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::408046295",
-      "Source": "NAME YOUR NEW GROUP",
-      "Trans": {"SC":"输入新群组的名称","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::1996681549",
       "Source": "NEUTERED",
       "Trans": {"SC":"绝育","JA":""},
@@ -52234,18 +51208,6 @@
       "NamespaceHash": "Globals::2758066884",
       "Source": "NON-DEDICATED ARKS",
       "Trans": {"SC":"非专用主机方舟","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3823009799",
-      "Source": "NON-DEDICATED SESSIONS",
-      "Trans": {"SC":"非专用主机游戏","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::4035614393",
-      "Source": "Name It!",
-      "Trans": {"SC":"起个名字!","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -52315,12 +51277,6 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::3934022225",
-      "Source": "No Fertilizer to deposit.",
-      "Trans": {"SC":"没有可添加的化肥。","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::2123149219",
       "Source": "No Warning",
       "Trans": {"SC":"无警告","JA":""},
@@ -52336,12 +51292,6 @@
       "NamespaceHash": "Globals::1118937835",
       "Source": "No missions found on this ARK.",
       "Trans": {"SC":"在此方舟上找不到任务。","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::938633522",
-      "Source": "No room for more Fertilizer.",
-      "Trans": {"SC":"栏位已满, 无法添加化肥。","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -52423,27 +51373,9 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::4265803950",
-      "Source": "ONLINE",
-      "Trans": {"SC":"在线","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::373436734",
-      "Source": "Obtaining Info...",
-      "Trans": {"SC":"获取信息中...","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::2294472289",
       "Source": "Oceans have access to two rare resources: Oil and Silica Pearls.",
       "Trans": {"SC":"海洋中存在两种稀有资源: 油和含硅珍珠。","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::741995268",
-      "Source": "Official Ark",
-      "Trans": {"SC":"官方方舟","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -52459,12 +51391,6 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::937518341",
-      "Source": "Offline Damage Will be Prevented In: %s",
-      "Trans": {"SC":"下线保护将于倒计时后生效: %s","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::4038810454",
       "Source": "One",
       "Trans": {"SC":"One","JA":""},
@@ -52474,12 +51400,6 @@
       "NamespaceHash": "Globals::2382908678",
       "Source": "Only Survivors",
       "Trans": {"SC":"仅生存者","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::909124945",
-      "Source": "Only Survivors & Mounted Creatures",
-      "Trans": {"SC":"仅生存者和有骑手的生物","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -52513,12 +51433,6 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::731346318",
-      "Source": "Open",
-      "Trans": {"SC":"打开","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::2861987143",
       "Source": "Order:\nDisable Following",
       "Trans": {"SC":"命令:\n关闭跟随","JA":""},
@@ -52531,39 +51445,15 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":"1745230720"}
     },
     {
-      "NamespaceHash": "Globals::770023461",
-      "Source": "Owned By: ",
-      "Trans": {"SC":"归属于: ","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::2071622556",
       "Source": "Owner: ",
       "Trans": {"SC":"所有者: ","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::740960344",
-      "Source": "Owner: %s",
-      "Trans": {"SC":"所有者: %s","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::4189867561",
-      "Source": "PGARK",
-      "Trans": {"SC":"PGARK","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::3019685387",
       "Source": "PING",
       "Trans": {"SC":"延迟","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::4087948050",
-      "Source": "PLACE",
-      "Trans": {"SC":"放置","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -52603,12 +51493,6 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::3934672951",
-      "Source": "Passive",
-      "Trans": {"SC":"被动","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::3333050974",
       "Source": "Passive Flee",
       "Trans": {"SC":"被动逃跑","JA":""},
@@ -52639,12 +51523,6 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::4035780868",
-      "Source": "Pick Up",
-      "Trans": {"SC":"捡起","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::1673619608",
       "Source": "Pick Up. [%s] Pickup All Nearby.",
       "Trans": {"SC":"捡起 [%s] 捡起附近全部物品","JA":""},
@@ -52654,12 +51532,6 @@
       "NamespaceHash": "Globals::323781641",
       "Source": "Picks get more Thatch, Flint, and Meat than hatchets.",
       "Trans": {"SC":"镐子比起斧头可以采集到更多的茅草, 燧石和生肉。","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::785280904",
-      "Source": "Pickup ",
-      "Trans": {"SC":"捡起 ","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -52687,12 +51559,6 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::3752970369",
-      "Source": "Please ensure the Server you are attempting to join is running the latest version of all Mod content.",
-      "Trans": {"SC":"请确保你尝试加入的服务器运行了所有最新的Mod","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::1334194494",
       "Source": "Poop may be gross, but it works as fertilizer.",
       "Trans": {"SC":"大便虽然恶心, 但是作为肥料却很好使。","JA":""},
@@ -52708,24 +51574,6 @@
       "NamespaceHash": "Globals::1425737128",
       "Source": "Powered (Has Battery)",
       "Trans": {"SC":"已供电 (有电池)","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3708764808",
-      "Source": "Powered (Using Battery)",
-      "Trans": {"SC":"已供电 (正在使用电池)","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::4007774453",
-      "Source": "Powered (Using Solar)",
-      "Trans": {"SC":"已供电 (正在使用太阳能)","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3981526495",
-      "Source": "Procedural Ark",
-      "Trans": {"SC":"随机方舟","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -52783,24 +51631,6 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::4060331422",
-      "Source": "RAGNAROK",
-      "Trans": {"SC":"仙境","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3812474312",
-      "Source": "RAISED BY:",
-      "Trans": {"SC":"驯养者: ","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3895430749",
-      "Source": "REFRESH",
-      "Trans": {"SC":"刷新","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::136681006",
       "Source": "REGION %i",
       "Trans": {"SC":"区域 %i","JA":""},
@@ -52825,39 +51655,9 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::3706870056",
-      "Source": "REMOVE FROM GROUP",
-      "Trans": {"SC":"从小组中移除","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::35259092",
-      "Source": "REMOVE SKIN",
-      "Trans": {"SC":"移除皮肤","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::2628704391",
       "Source": "REMOVED: ",
       "Trans": {"SC":"已移除: ","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3775443056",
-      "Source": "REPAIR ITEM",
-      "Trans": {"SC":"修复物品","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::4179351475",
-      "Source": "RESPAWN %s",
-      "Trans": {"SC":"重生 %s","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::439997810",
-      "Source": "RESPAWN (RANDOM LOCATION)",
-      "Trans": {"SC":"重生 (随机地点)","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -52876,12 +51676,6 @@
       "NamespaceHash": "Globals::2000628652",
       "Source": "Rain can be a blessing and a curse; water is easy to find, but in the cold, hypothermia can set in. Stay warm!",
       "Trans": {"SC":"雨水有利有弊；水是好找了, 但是寒冷容易使人体温过低。保持体温!","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3705797457",
-      "Source": "Random Mutations: %i / %i",
-      "Trans": {"SC":"随机突变: %i / %i","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -52909,12 +51703,6 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::3599129294",
-      "Source": "Ready To Mate.",
-      "Trans": {"SC":"现在可交配。","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::1617161409",
       "Source": "Recently Damaged, Repairable In: ",
       "Trans": {"SC":"近期受损, 倒计时后可修复: ","JA":""},
@@ -52933,21 +51721,9 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::3461185401",
-      "Source": "Relaunch game using %s?",
-      "Trans": {"SC":"使用 %s 重启游戏?","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::278009749",
       "Source": "Relaunch game with proper mod?",
       "Trans": {"SC":"使用正确的mod重启游戏?","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3640509803",
-      "Source": "Release Body",
-      "Trans": {"SC":"松开","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -52960,12 +51736,6 @@
       "NamespaceHash": "Globals::3592302514",
       "Source": "Remember, you don't have to run faster than the dinos, only faster than your friends.",
       "Trans": {"SC":"记住, 你不用跑得比恐龙快, 只要跑过你的朋友就行了。","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::885106501",
-      "Source": "Remove %s",
-      "Trans": {"SC":"移除 %s","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -52999,18 +51769,6 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::79006542",
-      "Source": "Remove Tame from all Groups",
-      "Trans": {"SC":"将该恐龙从所有小组中移除","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3926077343",
-      "Source": "Rename ",
-      "Trans": {"SC":"重命名 ","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::1170269020",
       "Source": "Repair",
       "Trans": {"SC":"修复","JA":""},
@@ -53023,33 +51781,15 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::3811928113",
-      "Source": "Repairing...",
-      "Trans": {"SC":"修复中...","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::2909877410",
       "Source": "Request Admin",
       "Trans": {"SC":"Request Admin","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::3769526757",
-      "Source": "Requires Survivor Level %i to Open",
-      "Trans": {"SC":"需要生存者 %i 级开启","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::417675274",
       "Source": "Requires a Tool to Harvest",
       "Trans": {"SC":"需要采集工具","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3684766915",
-      "Source": "Reset Gestation",
-      "Trans": {"SC":"强制流产","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -53080,12 +51820,6 @@
       "NamespaceHash": "Globals::1323325883",
       "Source": "Ride",
       "Trans": {"SC":"骑乘","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::4007582992",
-      "Source": "Riding Rank: %i, Order Rank: %i",
-      "Trans": {"SC":"骑乘等级: %i, 命令等级: %i","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -53137,18 +51871,6 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::3360611883",
-      "Source": "SET TO ACTIVE GROUP",
-      "Trans": {"SC":"设为激活的小组","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::480327485",
-      "Source": "SHIFT + ",
-      "Trans": {"SC":"SHIFT + ","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::1496757392",
       "Source": "SHOW PROFILE",
       "Trans": {"SC":"SHOW PROFILE","JA":""},
@@ -53173,27 +51895,9 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::681205775",
-      "Source": "SORT ITEMS BY",
-      "Trans": {"SC":"按如下规则排序","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::597289382",
       "Source": "SPAYED",
       "Trans": {"SC":"绝育","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::442148041",
-      "Source": "SPLIT HALF",
-      "Trans": {"SC":"分出一半","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::4193896574",
-      "Source": "SPLIT ONE",
-      "Trans": {"SC":"分出一个","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -53203,22 +51907,10 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::723120533",
-      "Source": "SPOIL TIME (DESC)",
-      "Trans": {"SC":"腐坏时间 (降序)","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::2421349898",
       "Source": "SPOILED: ",
       "Trans": {"SC":"已腐坏: ","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::4007771464",
-      "Source": "START Listing Tribe Members For: %s, ID: %i\n",
-      "Trans": {"SC":"开始列出该部落的成员: %s, ID: %i","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":"807989553"}
     },
     {
       "NamespaceHash": "Globals::2472928258",
@@ -53233,21 +51925,9 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::918101328",
-      "Source": "SUBTITLES",
-      "Trans": {"SC":"字幕","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::26335482",
       "Source": "Scorched Earth",
       "Trans": {"SC":"焦土","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::756907798",
-      "Source": "Scorched Earth Epilogue",
-      "Trans": {"SC":"焦土后记","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -53263,18 +51943,6 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::3469538997",
-      "Source": "Searching...",
-      "Trans": {"SC":"正在搜索...","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::4249089216",
-      "Source": "Seedling",
-      "Trans": {"SC":"萌芽期","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::2217458385",
       "Source": "Select Mission",
       "Trans": {"SC":"选择任务","JA":""},
@@ -53284,12 +51952,6 @@
       "NamespaceHash": "Globals::20204416",
       "Source": "Semicolon",
       "Trans": {"SC":"Semicolon","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3806703198",
-      "Source": "Server Ping: %d",
-      "Trans": {"SC":"服务器延迟: %d","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -53353,12 +52015,6 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::4140148523",
-      "Source": "Show Inventory",
-      "Trans": {"SC":"显示物品栏","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::2406795794",
       "Source": "Show Tribe Manager",
       "Trans": {"SC":"显示部落管理器","JA":""},
@@ -53395,12 +52051,6 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::710572340",
-      "Source": "Spawn Point: ",
-      "Trans": {"SC":"出生点: ","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::588708100",
       "Source": "Spay",
       "Trans": {"SC":"绝育","JA":""},
@@ -53431,12 +52081,6 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::3973911600",
-      "Source": "Split Stack",
-      "Trans": {"SC":"拆分堆叠","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::1298698060",
       "Source": "Spoil Time",
       "Trans": {"SC":"腐坏时间","JA":""},
@@ -53446,18 +52090,6 @@
       "NamespaceHash": "Globals::2123419825",
       "Source": "Spoil Timer",
       "Trans": {"SC":"腐坏时间","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::729592469",
-      "Source": "Start Mission: %s",
-      "Trans": {"SC":"开始任务: %s ","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::469203470",
-      "Source": "SteamID: %llu, PlayerID: %llu",
-      "Trans": {"SC":"SteamID: %llu, 玩家ID: %llu","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -53491,27 +52123,9 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::3487017329",
-      "Source": "TAMED",
-      "Trans": {"SC":"已驯服","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::2037449892",
       "Source": "THE CENTER",
       "Trans": {"SC":"中心岛","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::765553023",
-      "Source": "THE ISLAND",
-      "Trans": {"SC":"孤岛","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3468640977",
-      "Source": "THEM",
-      "Trans": {"SC":"对方","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -53554,12 +52168,6 @@
       "NamespaceHash": "Globals::4196896696",
       "Source": "TRAVEL TO: ",
       "Trans": {"SC":"传送到: ","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3455040222",
-      "Source": "TRIBUTE",
-      "Trans": {"SC":"贡品","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -53611,18 +52219,6 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::423887376",
-      "Source": "Tamed on ARK: %s",
-      "Trans": {"SC":"驯养于: %s","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::697251031",
-      "Source": "Taming Effectiveness: %.1f %%\n(+%i Lvl)",
-      "Trans": {"SC":"驯养有效性: %.1f %%\n(+%i 等级)","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":"1605565083"}
-    },
-    {
       "NamespaceHash": "Globals::2082389433",
       "Source": "Taming Effectiveness: %.1f%% (+%i Lvl)",
       "Trans": {"SC":"驯养有效性: %.1f%% (+%i 等级)","JA":""},
@@ -53665,12 +52261,6 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::78461219",
-      "Source": "The Cooking Pot must contain a Note upon which to write your Recipe!",
-      "Trans": {"SC":"烹饪锅中一定要有一个便签才能制作食谱。","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::2910695435",
       "Source": "The Island Epilogue",
       "Trans": {"SC":"孤岛后记\n","JA":""},
@@ -53680,12 +52270,6 @@
       "NamespaceHash": "Globals::2200070408",
       "Source": "The Island Prologue",
       "Trans": {"SC":"孤岛序幕\n","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3379706081",
-      "Source": "The maximum number of items to upload has been reached.",
-      "Trans": {"SC":"待上传物品数量已达上限。","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -53797,12 +52381,6 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::3468443622",
-      "Source": "Too Many '%s' In Area: %i / %i",
-      "Trans": {"SC":"区域内“%s”过多: %i / %i","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::3128987498",
       "Source": "Too Many Alliance Members: Can't Invite To '%s'",
       "Trans": {"SC":"联盟成员过多: 无法邀请至'%s'","JA":""},
@@ -53845,39 +52423,15 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::4119106702",
-      "Source": "Transfer All Items",
-      "Trans": {"SC":"转移所有物品","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::502888247",
       "Source": "Transfer Survivor",
       "Trans": {"SC":"传送生存者","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::3479802941",
-      "Source": "Transfer Tribe Ownership",
-      "Trans": {"SC":"转让部落所有权","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3512792956",
-      "Source": "Transfer failed. Please try again.",
-      "Trans": {"SC":"传输失败。 请再试一次。","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::1330405885",
       "Source": "Transferring Character",
       "Trans": {"SC":"正在传送角色","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3876396019",
-      "Source": "Tribe",
-      "Trans": {"SC":"部落","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -53899,21 +52453,9 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::821382989",
-      "Source": "Tribe '%s' has accepted War with your Tribe!",
-      "Trans": {"SC":"部落%s接受了你们部落的宣战!","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::1744489273",
       "Source": "Tribe '%s' has rejected War with your Tribe!",
       "Trans": {"SC":"部落%s拒绝了你们部落的宣战!","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::343494303",
-      "Source": "Tribe '%s' requests War with your Tribe!",
-      "Trans": {"SC":"部落%s发起了你们部落的宣战!","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -53941,12 +52483,6 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":"2559905959"}
     },
     {
-      "NamespaceHash": "Globals::688127006",
-      "Source": "Tribe War with '%s' has begun!!!",
-      "Trans": {"SC":"与%s的宣战开始!","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::2703132780",
       "Source": "Tribe War with '%s' has ended!!",
       "Trans": {"SC":"与%s的宣战结束!","JA":""},
@@ -53962,12 +52498,6 @@
       "NamespaceHash": "Globals::3140391240",
       "Source": "Tribe of %s",
       "Trans": {"SC":"%s的部落","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3813338222",
-      "Source": "Tribe: ",
-      "Trans": {"SC":"部落: ","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -54013,18 +52543,6 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::3462359032",
-      "Source": "UNSORT",
-      "Trans": {"SC":"未整理","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3645590918",
-      "Source": "UNSORTED",
-      "Trans": {"SC":"未整理","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::2998649292",
       "Source": "UNUSED",
       "Trans": {"SC":"未使用","JA":""},
@@ -54067,12 +52585,6 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::738554022",
-      "Source": "Unclaim %s",
-      "Trans": {"SC":"放生 %s","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::653946195",
       "Source": "Unequip",
       "Trans": {"SC":"取消装备","JA":""},
@@ -54100,24 +52612,6 @@
       "NamespaceHash": "Globals::1886357040",
       "Source": "Unnamed",
       "Trans": {"SC":"未命名","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::43833992",
-      "Source": "Unpowered",
-      "Trans": {"SC":"未供电","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::84485595",
-      "Source": "Unpowered (Has Battery)",
-      "Trans": {"SC":"未供能 (有电池)","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3551539197",
-      "Source": "Unpowered (Solar Blocked)",
-      "Trans": {"SC":"未供能 (太阳能被阻挡)","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -54151,18 +52645,6 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::3968052610",
-      "Source": "Upload Timer: %s",
-      "Trans": {"SC":"\n上传时间: %s","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::88610109",
-      "Source": "Uploaded From ARK: %s",
-      "Trans": {"SC":"上传于: %s","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::2410518709",
       "Source": "Uploading item To ARK",
       "Trans": {"SC":"上传物品到方舟","JA":""},
@@ -54175,21 +52657,9 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::3547077137",
-      "Source": "VALGUERO",
-      "Trans": {"SC":"瓦尔盖罗","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::2121468395",
       "Source": "VOICE CHAT",
       "Trans": {"SC":"语音聊天","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3641094586",
-      "Source": "VOLCANIC BIOME MISSIONS",
-      "Trans": {"SC":"火山生态圈任务","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -54211,12 +52681,6 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::4291907975",
-      "Source": "WAITING TO JOIN",
-      "Trans": {"SC":"等待加入","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::1800647523",
       "Source": "WAITING TO JOIN SESSION",
       "Trans": {"SC":"正在等待加入服务器...","JA":""},
@@ -54232,12 +52696,6 @@
       "NamespaceHash": "Globals::3318244828",
       "Source": "WEIGHT (DESC)",
       "Trans": {"SC":"重量 (降序)","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3567046218",
-      "Source": "Wait Until It's Hungry Again!",
-      "Trans": {"SC":"等它再饿的时候!","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -54268,12 +52726,6 @@
       "NamespaceHash": "Globals::2855363368",
       "Source": "War Start Time must be less than End Time!",
       "Trans": {"SC":"战争必须在100天内开始","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::35945227",
-      "Source": "War Start and End Times must be in the future!",
-      "Trans": {"SC":"战争开始时间必须在结束时间前!","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -54319,39 +52771,15 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::353332434",
-      "Source": "Water: ",
-      "Trans": {"SC":"水: ","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::2346048516",
       "Source": "Water: %i / %i (Irrigated)",
       "Trans": {"SC":"水: %i / %i (已灌溉)","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::4072408674",
-      "Source": "Water: %i / %i (Not Irrigated)",
-      "Trans": {"SC":"水: %i / %i (未灌溉)","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::2420363974",
       "Source": "Weight",
       "Trans": {"SC":"重量","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::4137120806",
-      "Source": "Weight: %s/%s",
-      "Trans": {"SC":"重量: %s/%s","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3597513770",
-      "Source": "Whistle Aggressive",
-      "Trans": {"SC":"吹哨 主动攻击","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -54367,39 +52795,9 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::3444232472",
-      "Source": "Whistle Follow (One)",
-      "Trans": {"SC":"吹哨 单体跟随","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3792091874",
-      "Source": "Whistle Land Flyer (One)",
-      "Trans": {"SC":"吹哨 命令该飞行单位着陆 (单体)","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::2366790686",
       "Source": "Whistle Neutral",
       "Trans": {"SC":"吹哨 中立","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::4169051869",
-      "Source": "Whistle Passive",
-      "Trans": {"SC":"吹哨 被动","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::968691367",
-      "Source": "Whistle Stop (All)",
-      "Trans": {"SC":"吹哨 全体停下","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3930815928",
-      "Source": "Whistle Stop (One)",
-      "Trans": {"SC":"吹哨 单体停下","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -54427,39 +52825,9 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::790849782",
-      "Source": "Write your Note Text:",
-      "Trans": {"SC":"输入内容: ","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3431286026",
-      "Source": "Write your Sign Text:",
-      "Trans": {"SC":"输入内容: ","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3606361414",
-      "Source": "Write your Text:",
-      "Trans": {"SC":"输入内容: ","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3439912692",
-      "Source": "XP : %.1f",
-      "Trans": {"SC":"经验值 : %.1f","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::131056306",
       "Source": "XP : %.1f / %i",
       "Trans": {"SC":"经验值 : %.1f / %i","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3597240611",
-      "Source": "YOU",
-      "Trans": {"SC":"你","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -54484,12 +52852,6 @@
       "NamespaceHash": "Globals::315951944",
       "Source": "You already have too many paintings saved!",
       "Trans": {"SC":"已保存的绘画太多了!","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::780035296",
-      "Source": "You are carrying items which are not ready for upload.  Do you want to drop them here and continue transfering?",
-      "Trans": {"SC":"你的物品栏中含有暂时无法上传的物品。你想要丢弃它们并继续传送吗?","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -54523,12 +52885,6 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::681577319",
-      "Source": "You can only have up to 8 ingredients in your Recipe!",
-      "Trans": {"SC":"你的食谱中最多只能有8种原材料!","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::1733780435",
       "Source": "You can replace Thatch structures with Wooden ones.",
       "Trans": {"SC":"你可以使用木制建筑来取代茅草建筑。","JA":""},
@@ -54544,12 +52900,6 @@
       "NamespaceHash": "Globals::2646172227",
       "Source": "You can't join now!",
       "Trans": {"SC":"你现在无法加入!","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3549347995",
-      "Source": "You cheer",
-      "Trans": {"SC":"你大声欢呼!","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -54577,45 +52927,15 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::3555946182",
-      "Source": "You have been globally banned.",
-      "Trans": {"SC":"你已被全球封禁","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::4095382835",
-      "Source": "You have been temporarily banned from officials.",
-      "Trans": {"SC":"你暂时被官方服务器封禁。","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::2463370701",
       "Source": "You have learned the '%s'!",
       "Trans": {"SC":"你学会了 '%s'!","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::3496414394",
-      "Source": "You have not yet met the requirements to equip the cosmetic.",
-      "Trans": {"SC":"您尚未满足装备该服饰的要求。","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::1179751339",
       "Source": "You have tamed ",
       "Trans": {"SC":"你已成功驯养 ","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::4112517128",
-      "Source": "You hide your hat.",
-      "Trans": {"SC":"你隐藏了你的头盔!","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::856986929",
-      "Source": "You killed yourself!",
-      "Trans": {"SC":"你自杀了!","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -54637,27 +52957,9 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::926439071",
-      "Source": "You must be at least Level %i to Feed this %s.",
-      "Trans": {"SC":"你必须至少%i级才能喂食%s。","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::2013703145",
       "Source": "You nod your head affirmatively",
       "Trans": {"SC":"你点了点头!","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::4233324047",
-      "Source": "You salute",
-      "Trans": {"SC":"你表示敬意!","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3759295837",
-      "Source": "You shake your head negatively",
-      "Trans": {"SC":"你摇了摇头!","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -54676,18 +52978,6 @@
       "NamespaceHash": "Globals::2193899430",
       "Source": "You were killed by",
       "Trans": {"SC":"你死于","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::4217213296",
-      "Source": "You were killed by %s (Tribe %s)!",
-      "Trans": {"SC":"你被 %s 击杀 (部落 %s)!","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3664468125",
-      "Source": "You were killed by %s!",
-      "Trans": {"SC":"你被 %s 击杀!","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -54721,45 +53011,15 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::420930121",
-      "Source": "Your %s was %s by %s!",
-      "Trans": {"SC":"你的 %s %s 击杀者: %s!","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3351935727",
-      "Source": "Your %s was %s!",
-      "Trans": {"SC":"你的 %s %s!","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::3081390698",
       "Source": "Your Tribe has accepted war with Tribe '%s'!",
       "Trans": {"SC":"你的部落已经接受了部落 '%s'的宣战!","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::3768962590",
-      "Source": "Your Tribe has rejected war with Tribe '%s'!",
-      "Trans": {"SC":"你的部落拒绝与部落 '%s' 开战!","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::221554912",
       "Source": "Your Tribe has requested war with Tribe '%s'!",
       "Trans": {"SC":"你的部落申请与部落 '%s' 宣战!","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3556984009",
-      "Source": "Your tribe killed %s!",
-      "Trans": {"SC":"你的部落击杀了 %s!","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::4078750094",
-      "Source": "Your tribe's %s (%s) killed %s!",
-      "Trans": {"SC":"你部落的 %s (%s) 击杀了 %s!","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -54781,21 +53041,9 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::3549589168",
-      "Source": "Your tribemate %s was killed!",
-      "Trans": {"SC":"你的部落伙伴 %s 已死亡!","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::3985658813",
       "Source": "Zero",
       "Trans": {"SC":"Zero","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3989224143",
-      "Source": "[Add Class To Group]",
-      "Trans": {"SC":"[添加该类恐龙到小组]","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -54811,12 +53059,6 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::4082157016",
-      "Source": "[Back]",
-      "Trans": {"SC":"[返回]","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::134595986",
       "Source": "[Behavior]",
       "Trans": {"SC":"[行为设置]","JA":""},
@@ -54829,27 +53071,9 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":"1537667703"}
     },
     {
-      "NamespaceHash": "Globals::3582595260",
-      "Source": "[Change From Activation Rank: %i]",
-      "Trans": {"SC":"[修改使用等级: %i]","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3985423643",
-      "Source": "[Change From Inventory Rank: %i]",
-      "Trans": {"SC":"[修改物品栏等级: %i]","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::1696558311",
       "Source": "[Change From Order Rank: %i]",
       "Trans": {"SC":"[修改命令等级: %i]","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3451531893",
-      "Source": "[Change From Riding Rank: %i]",
-      "Trans": {"SC":"[修改骑乘等级: %i]","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -54871,12 +53095,6 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":"304085638"}
     },
     {
-      "NamespaceHash": "Globals::3510315734",
-      "Source": "[Change Warning From: %s]",
-      "Trans": {"SC":"[修改警告: %s]","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::1483330674",
       "Source": "[Copy Settings Options]",
       "Trans": {"SC":"[复制设置选项]","JA":""},
@@ -54886,12 +53104,6 @@
       "NamespaceHash": "Globals::2960481663",
       "Source": "[Copy Settings to All Turrets in Range with PIN Code]",
       "Trans": {"SC":"[使用PIN码将设置复制到范围内的所有炮塔]","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3591530801",
-      "Source": "[Copy Settings to All Turrets in Range]",
-      "Trans": {"SC":"[将设置复制到范围内的所有炮塔]","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -54907,12 +53119,6 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::862491365",
-      "Source": "[Hide Copy Settings Visual Range]",
-      "Trans": {"SC":"[隐藏复制设置可视范围]","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::2998529162",
       "Source": "[Hold for %s Removal Options]",
       "Trans": {"SC":"[长按可解开%s]","JA":""},
@@ -54925,21 +53131,9 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::796073616",
-      "Source": "[Hold]",
-      "Trans": {"SC":"[长按]","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::1715158895",
       "Source": "[Hold] Mission In Progress: %s",
       "Trans": {"SC":"[长按] 正在进行中的任务: %s","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3514182879",
-      "Source": "[Modify Ordering Groups]",
-      "Trans": {"SC":"[修改命令小组]","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -54952,18 +53146,6 @@
       "NamespaceHash": "Globals::208246453",
       "Source": "[No Group]",
       "Trans": {"SC":"[无小组]","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::858784753",
-      "Source": "[No One!]",
-      "Trans": {"SC":"[没有人!]","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::878056056",
-      "Source": "[No Tribe]",
-      "Trans": {"SC":"[无部落]","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -54985,12 +53167,6 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::4043839301",
-      "Source": "[Radio  ",
-      "Trans": {"SC":"[无线电  ","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::1542028955",
       "Source": "[Radio]",
       "Trans": {"SC":"[无线电]","JA":""},
@@ -55000,18 +53176,6 @@
       "NamespaceHash": "Globals::1981718346",
       "Source": "[Set PIN Code to to All Turrets in Range]",
       "Trans": {"SC":"[为范围内的所有炮塔设置PIN码]","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::4286083730",
-      "Source": "[Show Copy Settings Visual Range]",
-      "Trans": {"SC":"[显示复制设置可视范围]","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3645938316",
-      "Source": "[Stance: %s]",
-      "Trans": {"SC":"[状态: %s]","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -55027,12 +53191,6 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::418775995",
-      "Source": "[Too many tamed creatures on the ARK!]",
-      "Trans": {"SC":"[该方舟存在过多已被驯养的生物!]","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::1622027762",
       "Source": "[Tribe Rank Settings]",
       "Trans": {"SC":"[部落等级设置]","JA":""},
@@ -55042,18 +53200,6 @@
       "NamespaceHash": "Globals::2495910715",
       "Source": "[Unpowered] ",
       "Trans": {"SC":"[未供电]","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::WyvernTooltip",
-      "Source": "[Wyvern must be hatch-raised.]",
-      "Trans": {"SC":"[Wyvern must be hatch-raised.]","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":"3010839181"}
-    },
-    {
-      "NamespaceHash": "Globals::3646017650",
-      "Source": "a ",
-      "Trans": {"SC":"一只 ","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -55807,12 +53953,6 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "GraphLiteral::746984854",
-      "Source": "Aberration",
-      "Trans": {"SC":"Aberration","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "GraphLiteral::2158634029",
       "Source": "Abil Change {0}",
       "Trans": {"SC":"Abil Change {0}","JA":""},
@@ -56092,12 +54232,6 @@
       "NamespaceHash": "GraphLiteral::233038470",
       "Source": "Alpha: ",
       "Trans": {"SC":"Alpha: ","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "GraphLiteral::917391523",
-      "Source": "Alphabetical",
-      "Trans": {"SC":"Alphabetical","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -60124,12 +58258,6 @@
       "NamespaceHash": "GraphLiteral::1266511694",
       "Source": "LAUNCHED",
       "Trans": {"SC":"LAUNCHED","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "GraphLiteral::4254337070",
-      "Source": "LEAVE GAME",
-      "Trans": {"SC":"LEAVE GAME","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -66085,46 +64213,10 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "NetworkErrors::GenericConnectionFailed",
-      "Source": "Connection Failed.",
-      "Trans": {"SC":"连接失败。","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":"821884316"}
-    },
-    {
       "NamespaceHash": "NetworkErrors::CreateSessionFailed",
       "Source": "Failed to create session.",
       "Trans": {"SC":"无法创建对话","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":"2683122791"}
-    },
-    {
-      "NamespaceHash": "NetworkErrors::HostClosedConnection",
-      "Source": "Host closed the connection.",
-      "Trans": {"SC":"主机已经关闭了连接。","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":"1998898636"}
-    },
-    {
-      "NamespaceHash": "NetworkErrors::HostHasLeft",
-      "Source": "Host has left the game.",
-      "Trans": {"SC":"主机已经离开游戏","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":"603210548"}
-    },
-    {
-      "NamespaceHash": "NetworkErrors::InvalidPlayerController",
-      "Source": "Invalid Player Controller",
-      "Trans": {"SC":"玩家控制器无效","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":"654574499"}
-    },
-    {
-      "NamespaceHash": "NetworkErrors::InvalidPassword",
-      "Source": "Invalid Server Password.",
-      "Trans": {"SC":"服务器密码无效","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":"1334081322"}
-    },
-    {
-      "NamespaceHash": "NetworkErrors::JoinSessionFailed",
-      "Source": "Join failed.",
-      "Trans": {"SC":"无法加入游戏","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":"2173316595"}
     },
     {
       "NamespaceHash": "NetworkErrors::NETDISCONNECTMSG",
@@ -66137,36 +64229,6 @@
       "Source": "Not allowed to join private session.",
       "Trans": {"SC":"Steam验证码无效","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":"206828547"}
-    },
-    {
-      "NamespaceHash": "NetworkErrors::OSSMissing",
-      "Source": "OSS missing",
-      "Trans": {"SC":"开放源码软件缺失","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":"4164724327"}
-    },
-    {
-      "NamespaceHash": "NetworkErrors::ClientReliableBufferOverflow",
-      "Source": "Outgoing reliable buffer overflow",
-      "Trans": {"SC":"Outgoing reliable buffer overflow","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":"2336311915"}
-    },
-    {
-      "NamespaceHash": "NetworkErrors::HostQuit",
-      "Source": "The host has quit the match.",
-      "Trans": {"SC":"主机已经退出比赛","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":"2102247661"}
-    },
-    {
-      "NamespaceHash": "NetworkErrors::ContentUnavailable",
-      "Source": "The required content has not been downloaded yet.",
-      "Trans": {"SC":"所需内容暂未下载完成.","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":"4019725748"}
-    },
-    {
-      "NamespaceHash": "NetworkErrors::TravelSessionFailed",
-      "Source": "Travel to Session failed.",
-      "Trans": {"SC":"传送到游戏失败","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":"3953813560"}
     },
     {
       "NamespaceHash": "NetworkFailures::ServiceDisconnected",
@@ -66197,12 +64259,6 @@
       "Source": "Sign in status change occurred.",
       "Trans": {"SC":"登录情况已经改变","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":"3757841581"}
-    },
-    {
-      "NamespaceHash": "ProfileMessages::DLCPleaseDownloadFromStore",
-      "Source": "The required DLC has not yet been installed. Continue to the store to install it?",
-      "Trans": {"SC":"邀请失败。所需要的DLC尚未安装。是否继续到商店安装它?","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":"1232271059"}
     },
     {
       "NamespaceHash": "ProfileMessages::NeedLicense",
@@ -67684,13 +65740,6 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::3582055001",
-      "Source": "Imprinted By: ",
-      "Trans": {"SC":"留痕者: ","JA":""},
-      //补上个空格而已
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "GraphLiteral::1867131011",
       "Source": "Charge: ",
       "Trans": {"SC":"电量: ","JA":""},
@@ -68660,7 +66709,7 @@
       "NamespaceHash": "Content::81356559",
       "Source": "VR Karkinos",
       "Trans": {"SC":"VR 巨蟹","JA":""},
-      "Config": {"Item":false,"Dino":true,"Default_Hash":""}
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "Content::3071768287",
@@ -68980,13 +67029,6 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::4244957784",
-      "Source": "DROP",
-      //手柄
-      "Trans": {"SC":"丢弃","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Content::2334706523",
       "Source": "Tyrannosaurus Rex",
       "Trans": {"SC":"霸王龙","JA":""},
@@ -69020,12 +67062,6 @@
       "NamespaceHash": "Content::1625454091",
       "Source": "Location:",
       "Trans": {"SC":"位置:","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3339414341",
-      "Source": "ACTIVE MISSION",
-      "Trans": {"SC":"任务进行中","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -69303,13 +67339,6 @@
       "NamespaceHash": "Content::2734304695",
       "Source": "Craft this to make random dino candy with a sugar rush and a festive look.\n\nA cornucopia of flavors in each bite!",
       "Trans": {"SC":"制作带有节日气氛和甜蜜刺激的随机恐龙造型糖果。\n\n每一口都有丰富多样的味道!","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3745699517",
-      "Source": "%s This Item",
-      "Trans": {"SC":"%s这个物品","JA":""},
-      //如:使用这个物品
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -70304,12 +68333,6 @@
       "NamespaceHash": "GraphLiteral::3318471538",
       "Source": "Level {1}",
       "Trans": {"SC":"等级 {1}","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::4081360609",
-      "Source": "Admin Only Access",
-      "Trans": {"SC":"仅管理员","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
