@@ -4165,7 +4165,6 @@
       "Trans": {"SC":"钓鱼","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
-
     {
       "NamespaceHash": "Globals::322024157",
       "Source": "IN PROGRESS",
@@ -14940,8 +14939,6 @@
       "Trans": {"SC":"自定义水族箱","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
-
-
     {
       "NamespaceHash": "Globals::1627148048",
       "Source": "Withdraw Quantity",
@@ -53285,7 +53282,6 @@
       "Trans": {"SC":"蓝图: ","JA":""},
       "Config": {"Item":true,"Dino":false,"Default_Hash":""}
     },
-    
     {
       "NamespaceHash": "Globals::12186006",
       "Source": "Radio",
@@ -58169,7 +58165,6 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
       //放建筑
     },
-
     {
       "NamespaceHash": "Globals::2348004908",
       "Source": "Free Adjustment",
@@ -80815,8 +80810,14 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     }
   ],
-  //全局文本 - 2026-12-13 15:40:06
+  //全局文本 - 2026-12-14 07:53:16
   "AsaGlobalsText": [
+    {
+      "NamespaceHash": "DropShip::HUDModePickup",
+      "Source": "CREATURE PICKUP",
+      "Trans": {"SC":"生物回收","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":"3620442226"}
+    },
     {
       "NamespaceHash": "AppIconWidget::System",
       "Source": "System Menu",
@@ -82641,7 +82642,6 @@
       "Trans": {"SC":"断开连接","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
-
     {
       "NamespaceHash": "Globals::1378496396",
       "Source": "Rewire",
@@ -82906,7 +82906,6 @@
       "Trans": {"SC":"必须拥有 奇幻生物: 梦魇马 才能对此生物进行留痕","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
-    
     //{
     //  "NamespaceHash": "Globals::1487848754",
     //  "Source": "Bow",
@@ -83381,7 +83380,6 @@
       "Trans": {"SC":"部落等级名称包含不当用语! 请重试!","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
-
     {
       "NamespaceHash": "Globals::1696348506",
       "Source": "NO AMMO",
@@ -85422,7 +85420,6 @@
       "Trans": {"SC":" %i 秒后可以开火","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
-
     {
       "NamespaceHash": "Globals::2416977819",
       "Source": "You can only recall your own creatures",
@@ -85668,7 +85665,6 @@
       "Source": "Lock Rotation",
       "Trans": {"SC":"锁定旋转","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-     
     },
     {
       "NamespaceHash": "Globals::2515145925",
@@ -86063,14 +86059,14 @@
     {
       "NamespaceHash": "GraphLiteral::3888210821",
       "Source": "Crafting Skill %.2f",
-      "Trans": { "SC": "制作技能 %.2f", "JA": "" },
-      "Config": { "Item": false, "Dino": false, "Default_Hash": "" }
+      "Trans": {"SC":"制作技能 %.2f","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "GraphLiteral::2665675784",
       "Source": "Crafting Skill: %.2f",
-      "Trans": { "SC": "制作技能: %.2f", "JA": "" },
-      "Config": { "Item": false, "Dino": false, "Default_Hash": "" }  //3888210821
+      "Trans": {"SC":"制作技能: %.2f","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""} //3888210821
     },
     {
       "NamespaceHash": "Globals::2678161657",
