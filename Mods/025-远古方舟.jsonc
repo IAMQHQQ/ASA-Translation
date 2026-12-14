@@ -9,12 +9,6 @@
   // Paleo ARK - Evolution | Hard Hitting Herbivores——远古方舟：进化 | 强力素食性生物(EVO镰刀龙.雷龙)
   "EVO霸王龙.南巨": [
     {
-      "NamespaceHash": "Content::982937274",
-      "Source": "Wasteland Giganotosaurus",
-      "Trans": {"SC":"荒原南方巨兽龙","JA":"荒原南方巨獸龙"},
-      "Config": {"Item":false,"Dino":true,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Content::3088513515",
       "Source": "Alpha Legacy Tyrannosaurus",
       "Trans": {"SC":"精英遗迹暴龙","JA":"精英遺迹暴龙"},
@@ -471,12 +465,6 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Content::117169460",
-      "Source": "EVO Giganotosaurus",
-      "Trans": {"SC":"EVO南方巨兽龙","JA":""},
-      "Config": {"Item":false,"Dino":true,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Content::2079328264",
       "Source": "EVO Tarbosaurus",
       "Trans": {"SC":"EVO特暴龙","JA":""},
@@ -486,12 +474,6 @@
       "NamespaceHash": "Content::1974815823",
       "Source": "EVO Tyrannosaurus",
       "Trans": {"SC":"EVO霸王龙","JA":""},
-      "Config": {"Item":false,"Dino":true,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Content::2374623066",
-      "Source": "Paleo Giganotosaurus",
-      "Trans": {"SC":"远古南方巨兽龙","JA":"遠古南方巨獸龙"},
       "Config": {"Item":false,"Dino":true,"Default_Hash":""}
     },
     {
@@ -525,12 +507,6 @@
       "Config": {"Item":false,"Dino":true,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Content::1075788907",
-      "Source": "X-Giganotosaurus",
-      "Trans": {"SC":"X-南方巨兽龙","JA":"X-南方巨獸龙"},
-      "Config": {"Item":false,"Dino":true,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Content::4083569191",
       "Source": "X-Tyrannosaurus",
       "Trans": {"SC":"X-EVO霸王龙","JA":""},
@@ -553,6 +529,36 @@
       "Source": "Roar | Release grabbed target",
       "Trans": {"SC":"咆哮｜释放被抓取的目标","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3687574901",
+      "Source": "Evogiganotosaurus",
+      "Trans": {"SC":"EVO南方巨兽龙","JA":"EVO南方巨獸龙"},
+      "Config": {"Item":false,"Dino":true,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3864227884",
+      "Source": "Paleo Evogiganotosaurus",
+      "Trans": {"SC":"远古EVO南方巨兽龙","JA":"遠古EVO南方巨獸龙"},
+      "Config": {"Item":false,"Dino":true,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1581147249",
+      "Source": "Corrupted Evogiganotosaurus",
+      "Trans": {"SC":"腐化EVO南方巨兽龙","JA":"腐化EVO南方巨獸龙"},
+      "Config": {"Item":false,"Dino":true,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3395528118",
+      "Source": "Wasteland Evogiganotosaurus",
+      "Trans": {"SC":"荒原EVO南方巨兽龙","JA":"荒原EVO南方巨獸龙"},
+      "Config": {"Item":false,"Dino":true,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1379259216",
+      "Source": "X-Evogiganotosaurus",
+      "Trans": {"SC":"X-EVO南方巨兽龙","JA":"X-EVO南方巨獸龙"},
+      "Config": {"Item":false,"Dino":true,"Default_Hash":""}
     }
     //{
     //  "NamespaceHash": "Content::1941688548",
@@ -803,9 +809,33 @@
       "Config": {"Item":true,"Dino":false,"Default_Hash":""}
     },
     {
+      "NamespaceHash": "Content::1739906590",
+      "Source": "Fertilized Paleo Megaraptor Egg",
+      "Trans": {"SC":"受精的大盗龙蛋","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
       "NamespaceHash": "Content::58966270",
       "Source": "Paleo Otter",
       "Trans": {"SC":"远古水獭","JA":"遠古水獺"},
+      "Config": {"Item":false,"Dino":true,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3369133246",
+      "Source": "Paleo Mammoth Embryo",
+      "Trans": {"SC":"远古猛犸象胚胎","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2770905076",
+      "Source": "Paleo Bison",
+      "Trans": {"SC":"远古野牛","JA":"遠古野牛"},
+      "Config": {"Item":false,"Dino":true,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::731676940",
+      "Source": "Paleo Megaraptor",
+      "Trans": {"SC":"远古大盗龙","JA":"遠古大盗龙"},
       "Config": {"Item":false,"Dino":true,"Default_Hash":""}
     }
   ],
@@ -1853,6 +1883,72 @@
       "Source": "Tier",
       "Trans": {"SC":"阶级","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1731229097",
+      "Source": "Simbakubwa Saddle",
+      "Trans": {"SC":"辛巴库巴鞍","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2202984769",
+      "Source": "Equip a Simbakubwa with this to ride it.",
+      "Trans": {"SC":"装备到辛巴库巴上以骑乘。","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::4144277539",
+      "Source": "Fertilized Paleo Empirosaurus Egg",
+      "Trans": {"SC":"受精的远古帝王龙蛋","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1443248249",
+      "Source": "Fertilized Molten Empirosaurus Egg",
+      "Trans": {"SC":"受精的熔岩帝王龙蛋","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3783008766",
+      "Source": "Red bone marrow",
+      "Trans": {"SC":"红骨髓","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2222736506",
+      "Source": "Bow marrow extracted by a Simbakubwa. Carnivores can eat this to restore health. As a bonus it's also a nutritious meal!",
+      "Trans": {"SC":"由辛巴库巴提取的弓骨髓。食肉动物可以食用以恢复生命值。作为额外好处，这也是一顿营养餐！","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2352137569",
+      "Source": "Bone That Marrows",
+      "Trans": {"SC":"骨髓之骨","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::295563853",
+      "Source": "The most marrow of all bones.",
+      "Trans": {"SC":"所有骨头中骨髓最多的。","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2746071077",
+      "Source": "Yellow bone marrow",
+      "Trans": {"SC":"黄骨髓","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3139524296",
+      "Source": "Bow marrow extracted by a Simbakubwa. Carnivores can eat this to restore stamina. As a bonus it's also a nutritious meal!",
+      "Trans": {"SC":"由辛巴库巴提取的弓骨髓。食肉动物可以食用以恢复耐力。作为额外好处，这也是一顿营养餐！","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::546938866",
+      "Source": "Molten Empirosaurus",
+      "Trans": {"SC":"熔岩帝王龙","JA":""},
+      "Config": {"Item":false,"Dino":true,"Default_Hash":""}
     }
   ]
 }
