@@ -87,7 +87,7 @@
     {
       "NamespaceHash": "GraphLiteral::3864138492",
       "Source": "Charge",
-      "Trans": {"SC":"电量","JA":""},
+      "Trans": {"SC":"充能","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
