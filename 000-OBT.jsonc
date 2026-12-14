@@ -12159,7 +12159,7 @@
     {
       "NamespaceHash": "Content::859978371",
       "Source": "Egg Incubation: 0.0%",
-      "Trans": {"SC":"孵化进度: 0%","JA":""},
+      "Trans": {"SC":"孵化进度: 0.0%","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -28833,13 +28833,13 @@
     {
       "NamespaceHash": "Content::572087016",
       "Source": "Recipe",
-      "Trans": {"SC":"食谱","JA":""},
+      "Trans": {"SC":"配方","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "Content::1682897443",
       "Source": "Recipes",
-      "Trans": {"SC":"食谱","JA":""},
+      "Trans": {"SC":"配方","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -47487,7 +47487,7 @@
     {
       "NamespaceHash": "Content::3743506953",
       "Source": "You're burning up! 20% of your Health will burn away!",
-      "Trans": {"SC":"你着火了! 将消耗你20%的生命值!","JA":""},
+      "Trans": {"SC":"你着火了! 将消耗你 20% 的生命值!","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -48727,12 +48727,6 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::1552527909",
-      "Source": "Allow AI Special Attacks",
-      "Trans": {"SC":"允许AI使用特殊技能攻击","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Globals::917391523",
       "Source": "Alphabetical",
       "Trans": {"SC":"名称","JA":""},
@@ -48826,12 +48820,6 @@
       "NamespaceHash": "Globals::283392125",
       "Source": "Characters Not Allowed",
       "Trans": {"SC":"无法传输角色","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::1603585760",
-      "Source": "Chef: ",
-      "Trans": {"SC":"厨师:","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -49326,12 +49314,12 @@
       "Trans": {"SC":"Network Error","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
-    {
-      "NamespaceHash": "Globals::955083829",
-      "Source": "Neuter",
-      "Trans": {"SC":"绝育","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
+    //{
+    //  "NamespaceHash": "Globals::955083829",
+    //  "Source": "Neuter",
+    //  "Trans": {"SC":"绝育","JA":""},
+    //  "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    //},
     {
       "NamespaceHash": "Globals::1623950186",
       "Source": "Night vision is Off",
@@ -49536,12 +49524,12 @@
       "Trans": {"SC":"Slash","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
-    {
-      "NamespaceHash": "Globals::588708100",
-      "Source": "Spay",
-      "Trans": {"SC":"绝育","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
+    //{
+    //  "NamespaceHash": "Globals::588708100",
+    //  "Source": "Spay",
+    //  "Trans": {"SC":"绝育","JA":""},
+    //  "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    //},
     {
       "NamespaceHash": "Globals::472417519",
       "Source": "Survivors List Failed",
