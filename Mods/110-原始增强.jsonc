@@ -1,0 +1,1019 @@
+{
+  //2026-12-13 18:07:55
+  "Primitive-Plus": [
+    {
+      "NamespaceHash": "Content::1524393249",
+      "Source": "Primitive Plus Bee Hive",
+      "Trans": {"SC":"Prim蜂箱","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::858319072",
+      "Source": "A lump of Claystone.",
+      "Trans": {"SC":"一块黏土岩。","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1798589447",
+      "Source": "A  concrete wall that insulates the inside from the outside and separates rooms.",
+      "Trans": {"SC":"一堵混凝土墙，隔绝内外并分隔房间。","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::410160258",
+      "Source": "Brick Medium Cliff Platform",
+      "Trans": {"SC":"中型砖制悬崖平台","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2401600069",
+      "Source": "Cryofridge-Prim",
+      "Trans": {"SC":"Prim低温冰箱","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2376349629",
+      "Source": "TanningRack",
+      "Trans": {"SC":"制革架","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3308173022",
+      "Source": "Primitive Storage Box",
+      "Trans": {"SC":"Prim储物箱","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::773582074",
+      "Source": "Feeding Trough Primitive",
+      "Trans": {"SC":"Prim饲料槽","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3547012735",
+      "Source": "Gene Scanner Primitive",
+      "Trans": {"SC":"Prim基因扫描仪","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3487761958",
+      "Source": "Canteen_Primitive",
+      "Trans": {"SC":"Prim水壶","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2638457377",
+      "Source": "Recurved-Bow",
+      "Trans": {"SC":"反曲弓","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3069743786",
+      "Source": "Recurved Bow Flame Arrow-Prim",
+      "Trans": {"SC":"Prim反曲弓火焰箭","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3834829598",
+      "Source": "Recurved Bow Tranq Arrow-Prim",
+      "Trans": {"SC":"Prim反曲弓麻醉箭","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3336999482",
+      "Source": "Recurved Bow Obsidian Arrow",
+      "Trans": {"SC":"反曲弓黑曜石箭","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1635138036",
+      "Source": "Can be refined in a Forge. Put Metal Ingot + Carbon into your Forge!",
+      "Trans": {"SC":"可在熔炉中精炼。把金属锭 + 碳放入你的熔炉！","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::4249553581",
+      "Source": "Ghillie Chestpiece-Prim",
+      "Trans": {"SC":"Prim吉利服胸甲","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1122040023",
+      "Source": "Ghillie Gauntlets-Prim",
+      "Trans": {"SC":"Prim吉利服手套","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2916802298",
+      "Source": "Ghillie Leggings-Prim",
+      "Trans": {"SC":"Prim吉利服护腿","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::875600312",
+      "Source": "Ghillie Mask-Prim",
+      "Trans": {"SC":"Prim吉利服面具","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3013986029",
+      "Source": "Ghillie Boots-Prim",
+      "Trans": {"SC":"Prim吉利服靴子","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::4130707871",
+      "Source": "Verteilt Dünger auf nahe Cropplots",
+      "Trans": {"SC":"向附近的耕地撒布肥料","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::192592923",
+      "Source": "Craft structure items here.",
+      "Trans": {"SC":"在此制作建筑物品。","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2221886676",
+      "Source": "Place materials along  in this to create certain advanced  Structures.",
+      "Trans": {"SC":"在此放入材料以制作某些高级建筑。","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::962804229",
+      "Source": "A stable concrete ceiling that provides insulation, and doubles as a floor for higher levels.",
+      "Trans": {"SC":"坚固的混凝土天花板，提供保温，也可作为上层的楼层。","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1276123691",
+      "Source": "A sturdy Brick sloped wall that insulates the inside from the outside, separates rooms, and provides structural integrity. Used in conjunction with the roof.",
+      "Trans": {"SC":"坚固的砖制斜墙，隔绝内外、分隔房间并提供结构支撑。与屋顶配合使用。","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1351856575",
+      "Source": "Large Crop Plot Prim",
+      "Trans": {"SC":"Prim大型耕地","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2669348823",
+      "Source": "A large gate that can be used with a Gateway to most keep dinosaurs in or out.",
+      "Trans": {"SC":"大型大门，可与大门框配合，将大多数恐龙挡在内外。","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::137319327",
+      "Source": "A large concrete gate that can be used with a Behemoth Gateway to allow even the largest creatures in or out.",
+      "Trans": {"SC":"大型混凝土门，可与巨兽门框配合，让最大的生物也能进出。","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1413795303",
+      "Source": "A large brick gateway that can be used with a Gate to keep most dinosaurs in or out.",
+      "Trans": {"SC":"大型砖制大门框，可与大门配合，将大多数恐龙挡在内外。","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::649450969",
+      "Source": "Large Brick Ceiling",
+      "Trans": {"SC":"大型砖制天花板","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2232816305",
+      "Source": "Brick Ceiling & Hatchframe Large",
+      "Trans": {"SC":"大型砖制天花板与天窗框","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::4125258292",
+      "Source": "Brick Large Cliff Platform",
+      "Trans": {"SC":"大型砖制悬崖平台","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2355811395",
+      "Source": "Brick Large Wall",
+      "Trans": {"SC":"大型砖墙","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3141951099",
+      "Source": "Cauldron",
+      "Trans": {"SC":"烹饪锅","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1994666279",
+      "Source": "The Cauldron is a better Cooking Pot.",
+      "Trans": {"SC":"这口锅是更好的烹饪锅。","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1545418969",
+      "Source": "A large machine that converts Coal into electricity.",
+      "Trans": {"SC":"将煤炭转化为电力的大型机器。","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1880060631",
+      "Source": "Brick Small Cliff Platform",
+      "Trans": {"SC":"小型砖制悬崖平台","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3488306282",
+      "Source": "Industrial_Grill-Prim",
+      "Trans": {"SC":"Prim工业烤箱","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2145528401",
+      "Source": "IndustrialCooker-Prim",
+      "Trans": {"SC":"Prim工业大锅","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1802353948",
+      "Source": "Industrial Forge-Prim",
+      "Trans": {"SC":"Prim工业熔炉","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2775643159",
+      "Source": "Structures - Useable",
+      "Trans": {"SC":"建筑-可使用","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2105733935",
+      "Source": "A Cliff Platform is required to build structures extending from a cliff. This one is made from heavy bricks.",
+      "Trans": {"SC":"建造从悬崖延伸的建筑需要悬崖平台。这个由厚重的砖块制成。","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::4255754713",
+      "Source": "Construction-Table",
+      "Trans": {"SC":"建筑工作台","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2343324414",
+      "Source": "Ammo-Box Fertilizer",
+      "Trans": {"SC":"弹药肥料箱","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::347798634",
+      "Source": "Infused Coal",
+      "Trans": {"SC":"强效煤炭","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::988034299",
+      "Source": "Infused Coal Generator",
+      "Trans": {"SC":"强效煤炭发电机","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1450896700",
+      "Source": "Cooks large quantities of soups, stews, and dyes quickly.  Requires Coal",
+      "Trans": {"SC":"快速大量烹制汤、炖菜和染料。需要煤炭","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::4181865621",
+      "Source": "BattleAxe",
+      "Trans": {"SC":"战斧","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2108887424",
+      "Source": "BattleAxe - be ready to chopchop",
+      "Trans": {"SC":"战斧 - 准备好劈砍吧","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2107233997",
+      "Source": "Handmill",
+      "Trans": {"SC":"手磨","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2376926000",
+      "Source": "Refines resources in bulk. Powered by Coal.",
+      "Trans": {"SC":"批量精炼资源。由煤炭驱动。","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1933732560",
+      "Source": "Verteilt Dünger",
+      "Trans": {"SC":"撒布肥料","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2556811129",
+      "Source": "Put Int Salt and Hide. It will slowly produce Leather over Time.",
+      "Trans": {"SC":"放入盐和兽皮。它会随时间缓慢生产皮革。","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3934901493",
+      "Source": "Place and arm the Barrell ....run!",
+      "Trans": {"SC":"放置后长按启动炸药桶……快跑！","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2170116309",
+      "Source": "Fresh Cement",
+      "Trans": {"SC":"新鲜水泥","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1996612306",
+      "Source": "Lumber",
+      "Trans": {"SC":"木材","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2237589875",
+      "Source": "Lumber-Station",
+      "Trans": {"SC":"木材站","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3870765809",
+      "Source": "CementMixer",
+      "Trans": {"SC":"水泥搅拌机","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3622661746",
+      "Source": "Pontoon-Bridge  - Acts as Foundation, Can only be placed in Water.",
+      "Trans": {"SC":"浮桥 - 可作为地基，只能放置在水中。","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2014342085",
+      "Source": "Pontoon",
+      "Trans": {"SC":"浮筒","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1617843808",
+      "Source": "A Concrete ceiling that provides insulation, and doubles as a floor for higher levels.",
+      "Trans": {"SC":"混凝土天花板，提供保温，也可作为上层的楼层。","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1668258339",
+      "Source": "Concrete roof, ramp & stairs for travelling up or down levels.",
+      "Trans": {"SC":"混凝土屋顶、斜坡与楼梯，用于上下楼层通行。","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::126675147",
+      "Source": "A concrete railing that acts as a simple barrier to prevent people from falling.",
+      "Trans": {"SC":"混凝土栏杆，作为简单的护栏防止坠落。","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2286103181",
+      "Source": "Musket",
+      "Trans": {"SC":"火枪","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1090453224",
+      "Source": "AlchemyTable",
+      "Trans": {"SC":"炼金台","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3587225931",
+      "Source": "Coal Generator",
+      "Trans": {"SC":"煤炭发电机","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2623500204",
+      "Source": "Smoke-House",
+      "Trans": {"SC":"烟熏室","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1110042625",
+      "Source": "Smokehouse",
+      "Trans": {"SC":"烟熏室","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1265502739",
+      "Source": "Explisove Barrel",
+      "Trans": {"SC":"爆炸桶","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2477982155",
+      "Source": "Explosive Barrel",
+      "Trans": {"SC":"爆炸桶","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3555485153",
+      "Source": "Modern_Storage_Shelf",
+      "Trans": {"SC":"现代储物架","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::884616388",
+      "Source": "Produce Lumber",
+      "Trans": {"SC":"生产木材","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1459553257",
+      "Source": "To craft Battle-Axe and Viking Axe",
+      "Trans": {"SC":"用于制作战斧和维京斧","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2000365577",
+      "Source": "Used to craft Brick Structures",
+      "Trans": {"SC":"用于制作砖制建筑","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1160922366",
+      "Source": "A large concrete gateway, reinforced with obsidian polymer, that can be used with a Behemoth Gate to allow even the largest creatures in or out.",
+      "Trans": {"SC":"用黑曜石聚合物加固的大型混凝土大门框，可与巨兽门配合，让最大的生物也能进出。","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3266025762",
+      "Source": "An odd bullet and casing made of Steel, used with forged Muskets",
+      "Trans": {"SC":"由钢制成的奇特子弹和弹壳，用于锻造的火枪。","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3720648091",
+      "Source": "Salt",
+      "Trans": {"SC":"盐","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3590315117",
+      "Source": "Limestone",
+      "Trans": {"SC":"石灰石","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3051782410",
+      "Source": "Limestone is Limestone",
+      "Trans": {"SC":"石灰石就是石灰石","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::4285827280",
+      "Source": "Brick Triangle & Quarter Foundation",
+      "Trans": {"SC":"砖制三角地基 & 小型地基","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2198891086",
+      "Source": "Brick Triangle Foundation",
+      "Trans": {"SC":"砖制三角地基","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::868949667",
+      "Source": "Brick Triangle Ceiling",
+      "Trans": {"SC":"砖制三角天花板","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3083251380",
+      "Source": "Brick Reinforced Double Door",
+      "Trans": {"SC":"砖制加固双开门","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1960913389",
+      "Source": "Brick Reinforced Cellar Door",
+      "Trans": {"SC":"砖制加固地窖门","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2125833955",
+      "Source": "Brick Reinforced Behemoth Cellar Door",
+      "Trans": {"SC":"砖制加固巨兽地窖门","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2179464011",
+      "Source": "Brick Reinforced Behemoth Hangar Door",
+      "Trans": {"SC":"砖制加固巨兽机库门","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::723206361",
+      "Source": "Brick Reinforced Behemoth Barn Door",
+      "Trans": {"SC":"砖制加固巨兽谷仓门","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1288937639",
+      "Source": "Brick Reinforced Trapdoor",
+      "Trans": {"SC":"砖制加固活板门","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3987608179",
+      "Source": "Brick Reinforced Window",
+      "Trans": {"SC":"砖制加固窗","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3832359127",
+      "Source": "Brick Reinforced Door",
+      "Trans": {"SC":"砖制加固门","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2270800941",
+      "Source": "Brick Reinforced Doors & Windows",
+      "Trans": {"SC":"砖制加固门窗","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::635798436",
+      "Source": "Brick Half Pillar",
+      "Trans": {"SC":"砖制半柱","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::423013570",
+      "Source": "Brick Half Railing",
+      "Trans": {"SC":"砖制半栏杆","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2489545699",
+      "Source": "Brick Half Beam",
+      "Trans": {"SC":"砖制半横梁","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::702377329",
+      "Source": "Brick Double Doorway",
+      "Trans": {"SC":"砖制双开门框","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3054347944",
+      "Source": "Brick Quarter & Triangle Ceiling",
+      "Trans": {"SC":"砖制小型天花板与三角天花板","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3110935681",
+      "Source": "Brick Quarter Foundation",
+      "Trans": {"SC":"砖制小型地基","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::639085397",
+      "Source": "Brick Quarter Wall",
+      "Trans": {"SC":"砖制小型墙","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1424212703",
+      "Source": "Brick Quarter Wall & Railing",
+      "Trans": {"SC":"砖制小型墙与栏杆","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2963797897",
+      "Source": "Brick Quarter Ceiling",
+      "Trans": {"SC":"砖制小型天花板","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1414349530",
+      "Source": "Brick Quarter Roof",
+      "Trans": {"SC":"砖制小型屋顶","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2318114554",
+      "Source": "Brick Quarter Ramp",
+      "Trans": {"SC":"砖制小型斜坡","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3376809067",
+      "Source": "Brick Quarter Stairs",
+      "Trans": {"SC":"砖制小型楼梯","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3016343215",
+      "Source": "Brick Foundation",
+      "Trans": {"SC":"砖制地基","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1004492182",
+      "Source": "Brick Gate",
+      "Trans": {"SC":"砖制大门","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2835627382",
+      "Source": "Brick Gateway",
+      "Trans": {"SC":"砖制大门框","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1145202605",
+      "Source": "Brick Hatchframe",
+      "Trans": {"SC":"砖制天窗框","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3254188265",
+      "Source": "Brick Ceiling",
+      "Trans": {"SC":"砖制天花板","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3372361095",
+      "Source": "Brick Ceiling & Hatchframe",
+      "Trans": {"SC":"砖制天花板与天窗框","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2670505599",
+      "Source": "Brick_DoorCeiling:_Double",
+      "Trans": {"SC":"砖制天花板双开门","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2113202067",
+      "Source": "Brick Roof",
+      "Trans": {"SC":"砖制屋顶","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2830405479",
+      "Source": "Brick Roof, Ramp & Stairs",
+      "Trans": {"SC":"砖制屋顶、斜坡与楼梯","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::4113150380",
+      "Source": "Brick Behemoth Gate",
+      "Trans": {"SC":"砖制巨兽门","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2913015602",
+      "Source": "Brick Behemoth Gateway",
+      "Trans": {"SC":"砖制巨兽门框","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1797081575",
+      "Source": "Brick Cliff Platform",
+      "Trans": {"SC":"砖制悬崖平台","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2744269747",
+      "Source": "Brick Ramp",
+      "Trans": {"SC":"砖制斜坡","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2058393313",
+      "Source": "Brick Sloped Wall",
+      "Trans": {"SC":"砖制斜墙","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2988067451",
+      "Source": "Brick Railing",
+      "Trans": {"SC":"砖制栏杆","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1002810304",
+      "Source": "lBrick Railing",
+      "Trans": {"SC":"砖制栏杆","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3127021262",
+      "Source": "Brick Tree Platform",
+      "Trans": {"SC":"砖制树平台","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1262023387",
+      "Source": "Brick Staircase",
+      "Trans": {"SC":"砖制楼梯","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3010438239",
+      "Source": "Brick Beam",
+      "Trans": {"SC":"砖制横梁","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2012401957",
+      "Source": "Brick Shallow Sloped Wall",
+      "Trans": {"SC":"砖制浅斜墙","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2110243424",
+      "Source": "Brick Window Wall",
+      "Trans": {"SC":"砖制窗墙","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3161266180",
+      "Source": "Brick Thin Half Pillar",
+      "Trans": {"SC":"砖制细半柱","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::48244295",
+      "Source": "Brick Thin Half Beam",
+      "Trans": {"SC":"砖制细半横梁","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1399226480",
+      "Source": "Brick Thin Pillar",
+      "Trans": {"SC":"砖制细柱","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::4201905199",
+      "Source": "Brick Thin Beam",
+      "Trans": {"SC":"砖制细横梁","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::8430089",
+      "Source": "Brick Doorway",
+      "Trans": {"SC":"砖制门框","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::454241964",
+      "Source": "Brick Stairs",
+      "Trans": {"SC":"砖制阶梯","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::383213328",
+      "Source": "Bricks",
+      "Trans": {"SC":"砖块","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::263065116",
+      "Source": "Brick Wall",
+      "Trans": {"SC":"砖墙","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1662767803",
+      "Source": "Brick Wall, Doorways & Windowframe",
+      "Trans": {"SC":"砖墙、门框与窗框","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3472576232",
+      "Source": "Brick Pillar",
+      "Trans": {"SC":"砖柱","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3657237548",
+      "Source": "Carbon",
+      "Trans": {"SC":"碳","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2309322588",
+      "Source": "Carbon + Metal Ingot = Steel Ingot // Silicon Pearls + Crystal = Glass",
+      "Trans": {"SC":"碳 + 金属锭 = 钢锭 // 白珍珠 + 水晶 = 玻璃","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::288585560",
+      "Source": "GrindStone",
+      "Trans": {"SC":"磨石","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::198125395",
+      "Source": "Grindstone",
+      "Trans": {"SC":"磨石","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3322083754",
+      "Source": "Sticky Charge",
+      "Trans": {"SC":"粘性炸药","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::4277478309",
+      "Source": "Sticky_Placer",
+      "Trans": {"SC":"粘性炸药放置器","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1032644124",
+      "Source": "Refining Forge-Prim",
+      "Trans": {"SC":"Prim精炼炉","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3650427765",
+      "Source": "VikingAxe",
+      "Trans": {"SC":"维京斧","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::4136269145",
+      "Source": "Fert Distributor",
+      "Trans": {"SC":"肥料分配器","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2743573759",
+      "Source": "Bee Hive PrimitivePlus",
+      "Trans": {"SC":"蜂箱 PrimitivePlus","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2116793849",
+      "Source": "Bee hives house a queen bee and produces honey and Wax",
+      "Trans": {"SC":"蜂箱里住着蜂后，生产蜂蜜和蜂蜡","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1050654679",
+      "Source": "Bee-Wax",
+      "Trans": {"SC":"蜂蜡","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::763618778",
+      "Source": "Bee-Wax.",
+      "Trans": {"SC":"蜂蜡。","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3474588835",
+      "Source": "This CementMixer is crafting  Fresh Cement.",
+      "Trans": {"SC":"这台水泥搅拌机正在制作新拌水泥。","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2823620366",
+      "Source": "This simple Handmill can be used to grind resources into new substances.",
+      "Trans": {"SC":"这台简易手磨可用于将资源研磨成新物质。","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::268977423",
+      "Source": "This Alchemy-Table can be used to grind resources into new substances.",
+      "Trans": {"SC":"这张炼金台可用于将资源研磨成新物质。","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::201403468",
+      "Source": "This Concrete pillar adds structural integrity to the area it is build under.  Can also act as stilts for buildings on inclines.",
+      "Trans": {"SC":"这根混凝土柱为所支撑的区域增加结构强度，也可作为斜坡上建筑的支柱。","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::598670623",
+      "Source": "Perfect for cooking meat in bulk, staying warm, and providing light. Powered by Coal",
+      "Trans": {"SC":"适合批量烤肉、取暖和照明。由煤炭驱动","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1263348590",
+      "Source": "Steel_Safebox",
+      "Trans": {"SC":"钢制保险箱","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::225999585",
+      "Source": "SteelLocker",
+      "Trans": {"SC":"钢制储物柜","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1832125709",
+      "Source": "Steel Rifle Ammo",
+      "Trans": {"SC":"钢制步枪子弹","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3262605110",
+      "Source": "Steel-Shotgun",
+      "Trans": {"SC":"钢制霰弹枪","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::753927876",
+      "Source": "Gas Mask Prim+",
+      "Trans": {"SC":"Prim防毒面具","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3869253699",
+      "Source": "Producing Leather over Time. Put in Salt and Hide",
+      "Trans": {"SC":"随时间生产皮革。放入盐和兽皮","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::656496538",
+      "Source": "Must contain Infused Coal  Provides power to nearby Power Outlets. Can be placed UnderWater",
+      "Trans": {"SC":"须装入强效煤炭  为附近的电源插座供电。可放置在水下","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2428543932",
+      "Source": "Must contain Coal  Provides power to nearby Power Outlets",
+      "Trans": {"SC":"须装入煤炭  为附近的电源插座供电","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2045669291",
+      "Source": "Bonemeal Fertilizer",
+      "Trans": {"SC":"骨粉肥料","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::158457774",
+      "Source": "Advanced-Workbench",
+      "Trans": {"SC":"高级工作台","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2147905760",
+      "Source": "An advanced fuel. Can only be used in Infused machines designed to consume it.",
+      "Trans": {"SC":"高级燃料。只能用于专为其设计的强化机器。","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3326354465",
+      "Source": "High Stamina Cost -> High Damage",
+      "Trans": {"SC":"高耐力消耗 -> 高伤害","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3836291744",
+      "Source": "Clay-Prim",
+      "Trans": {"SC":"黏土桶","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3064434922",
+      "Source": "Claystone",
+      "Trans": {"SC":"黏土岩","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3758701433",
+      "Source": "Leather",
+      "Trans": {"SC":"皮革","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::95784273",
+      "Source": "Obsidian-Axe",
+      "Trans": {"SC":"黑曜石斧","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3254549757",
+      "Source": "Primitive Ofen",
+      "Trans": {"SC":"Prim烤炉","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    }
+  ]
+}
