@@ -48690,12 +48690,12 @@
     //  "Trans": {"SC":"<RichColor Color=\"1, 1, 0, 1\">%s 被 %s 从部落中移除!</>","JA":""},
     //  "Config": {"Item":false,"Dino":false,"Default_Hash":"4229352263"}
     //},
-    {
-      "NamespaceHash": "Globals::2852233573",
-      "Source": "<RichColor Color=\"1, 1, 1, 1\">%s set to Rank Group %s!</>",
-      "Trans": {"SC":"<RichColor Color=\"1, 1, 1, 1\">%s 加入了 %s 组!</>","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":"2993043376"}
-    },
+    //{
+    //  "NamespaceHash": "Globals::2852233573",
+    //  "Source": "<RichColor Color=\"1, 1, 1, 1\">%s set to Rank Group %s!</>",
+    //  "Trans": {"SC":"<RichColor Color=\"1, 1, 1, 1\">%s 加入了 %s 组!</>","JA":""},
+    //  "Config": {"Item":false,"Dino":false,"Default_Hash":"2993043376"}
+    //},
     {
       "NamespaceHash": "Globals::484758897",
       "Source": "A strange power radiates from those obelisks. Can you feel it in your bones?",
@@ -58092,12 +58092,12 @@
       "Trans": {"SC":"切换HUD可见性: ","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
-    {
-      "NamespaceHash": "GraphLiteral::3779412665",
-      "Source": "TOGGLE PHOTO MODE",
-      "Trans": {"SC":"开关拍照模式","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
+    //{
+    //  "NamespaceHash": "GraphLiteral::3779412665",
+    //  "Source": "TOGGLE PHOTO MODE",
+    //  "Trans": {"SC":"开关拍照模式","JA":""},
+    //  "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    //},
     {
       "NamespaceHash": "GraphLiteral::2937856143",
       "Source": "TOGGLE RTS:",

@@ -1,6 +1,30 @@
 {
   "Official": [
     {
+      "NamespaceHash": "GraphLiteral::HoldHint", //晶毒双首龙
+      "Source": "Hold",
+      "Trans": {"SC":"长按","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":"3624928313"}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::HoldDive", //狂翼龙
+      "Source": "Hold",
+      "Trans": {"SC":"长按","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":"3624928313"}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::ChargeIdle", //狂翼龙
+      "Source": "Hold",
+      "Trans": {"SC":"长按","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":"3624928313"}
+    },
+    {
+      "NamespaceHash": "Globals::1635533219",
+      "Source": "Drathorak teleport is unavailable on this map.",
+      "Trans": {"SC":"此地图无法使用德拉索拉克的传送功能.","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
       "NamespaceHash": "Content::3406415207", // Buffname 雷晶龙
       "Source": "Static Aura",
       "Trans": {"SC":"静电光环","JA":""},
@@ -36,12 +60,6 @@
       "Trans": {"SC":"石英护盾","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
-    //{
-    //  "NamespaceHash": "Content::709788261", //Buffname 麒麟
-    //  "Source": "Stunned",
-    //  "Trans": {"SC":"击晕","JA":""},
-    //  "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    //},
     {
       "NamespaceHash": "Content::636862858", //Buffname 麒麟
       "Source": "Staggered",
@@ -213,19 +231,19 @@
     {
       "NamespaceHash": "GraphLiteral::2825245701",
       "Source": "As the Seed Ship heads towards Arat Prime, a new galaxy of possibilities will be unleashed: nimble personal starfighters, giant teamwide capital ships, burly power armors, and a suite of vehicles, robots, structures, and tools perfectly suited to colonization of the vast new stretches of deep-space!  Would you like to know more?",
-      "Trans": {"SC":"随着播种飞船驶向阿拉特-元域，银河间的无限可能也将随之开启：灵巧的单人星际战机、供全队协作驾驭的巨型主力舰、坚实的动力装甲，以及专为开拓浩瀚深空而设计的载具、机器人、建筑与工具！  想了解更多吗？","JA":""},
+      "Trans": {"SC":"随着播种飞船驶向阿拉特-源域，银河间的无限可能也将随之开启：灵巧的单人星际战机、供全队协作驾驭的巨型主力舰、坚实的动力装甲，以及专为开拓浩瀚深空而设计的载具、机器人、建筑与工具！  想了解更多吗？","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "GraphLiteral::264300087",
       "Source": "Activate both Watchtowers to join the teleport. Exposure is paused.",
-      "Trans": {"SC":"激活两座瞭望塔才能参与传送。暴露计时已暂停。","JA":""},
+      "Trans": {"SC":"激活两座瞭望塔才能参与传送. 暴露计时已暂停.","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "GraphLiteral::2618724458",
       "Source": "Activate the destination Watchtower to join the teleport. Exposure is paused.",
-      "Trans": {"SC":"激活目的地瞭望塔才能参与传送。暴露计时已暂停。","JA":""},
+      "Trans": {"SC":"激活目的地瞭望塔才能参与传送. 暴露计时已暂停.","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -243,7 +261,7 @@
     {
       "NamespaceHash": "GraphLiteral::1512793862",
       "Source": "A teleport is arriving in {Seconds}s. You are not departing with this teleport. Exposure is paused.",
-      "Trans": {"SC":"{Seconds}秒后将有传送抵达, 你不会随此次传送离开。暴露计时已暂停。","JA":""},
+      "Trans": {"SC":"{Seconds}秒后将有传送抵达, 你不会随此次传送离开. 暴露计时已暂停.","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -1075,23 +1093,29 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "GraphLiteral::689063965", // HUD 名称 · Drathorak（泰坦龙）
+      "NamespaceHash": "GraphLiteral::ElementElectric", // HUD 名称 · Drathorak（德拉索拉克）
       "Source": "Electric",
-      "Trans": {"SC":"雷电","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+      "Trans": {"SC":"雷系","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":"689063965"}
     },
-    //{
-    //  "NamespaceHash": "GraphLiteral::2223237991", // HUD 名称 · Drathorak（泰坦龙）
-    //  "Source": "Ice",
-    //  "Trans": {"SC":"冰霜","JA":""},
-    //  "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    //},
-    //{
-    //  "NamespaceHash": "GraphLiteral::1796059668", // HUD 名称 · Drathorak（泰坦龙）
-    //  "Source": "Grass",
-    //  "Trans": {"SC":"草木","JA":""},
-    //  "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    //},
+    {
+      "NamespaceHash": "GraphLiteral::ElementIce", // HUD 名称 · Drathorak（德拉索拉克）
+      "Source": "Ice",
+      "Trans": {"SC":"冰系","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":"2223237991"}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::ElementGrass", // HUD 名称 · Drathorak（德拉索拉克）
+      "Source": "Grass",
+      "Trans": {"SC":"木系","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":"1796059668"}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::ElementFire", // HUD 名称 · Drathorak（德拉索拉克）
+      "Source": "Fire",
+      "Trans": {"SC":"火系","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":"3324121870"}
+    },
     {
       "NamespaceHash": "Content::4009623134",
       "Source": "Deals {BleedPercentPerSecond}% of maximum Health as bleed damage per second for {Duration} seconds, multiplied by {MovingDamageMultiplier} while moving. Final bleed damage is capped at {BleedCapPerSecond} per second.",
@@ -81997,7 +82021,7 @@
     {
       "NamespaceHash": "Globals::3605266536",
       "Source": "Travel to Watchtower",
-      "Trans": {"SC":"快速旅行至守望塔","JA":""},
+      "Trans": {"SC":"快速旅行至瞭望塔","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -82033,13 +82057,13 @@
     {
       "NamespaceHash": "Globals::588708100",
       "Source": "Spay",
-      "Trans": {"SC":"绝育 (雌性)","JA":""},
+      "Trans": {"SC":"绝育 (母)","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::C",
+      "NamespaceHash": "Globals::955083829",
       "Source": "Neuter",
-      "Trans": {"SC":"绝育 (雄性)","JA":""},
+      "Trans": {"SC":"绝育 (公)","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -82165,7 +82189,7 @@
     {
       "NamespaceHash": "DiscordFriendsUI::RelationshipASAFriend",
       "Source": "ASA Friend",
-      "Trans": {"SC":"ASA 好友","JA":""},
+      "Trans": {"SC":"方舟飞升好友","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":"2442388159"}
     },
     {
@@ -82177,7 +82201,7 @@
     {
       "NamespaceHash": "DiscordFriendsUI::RelationshipDiscordAndASAFriend",
       "Source": "Discord + ASA Friend",
-      "Trans": {"SC":"Discord + ASA 好友","JA":""},
+      "Trans": {"SC":"Discord + 方舟飞升好友","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":"3115997200"}
     },
     {
@@ -82753,7 +82777,7 @@
     {
       "NamespaceHash": "DiscordFriendsUI::RejectRequestConfirmMessage",
       "Source": "Reject this friend request?",
-      "Trans": {"SC":"是否拒绝此好友请求？","JA":""},
+      "Trans": {"SC":"是否拒绝此好友请求?","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":"2676319269"}
     },
     {
@@ -82771,7 +82795,7 @@
     {
       "NamespaceHash": "DiscordFriendsUI::RemoveFriendConfirmMessage",
       "Source": "Remove this friend from your unified friends list?",
-      "Trans": {"SC":"是否从统一好友列表中移除此好友？","JA":""},
+      "Trans": {"SC":"是否从统一好友列表中移除此好友?","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":"1355403454"}
     },
     {
@@ -82795,7 +82819,7 @@
     {
       "NamespaceHash": "DiscordFriendsUI::UnblockUserConfirmMessage",
       "Source": "Unblock this user?",
-      "Trans": {"SC":"是否解除对此用户的屏蔽？","JA":""},
+      "Trans": {"SC":"是否解除对此用户的屏蔽?","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":"3259267112"}
     },
     {
@@ -83017,7 +83041,7 @@
     {
       "NamespaceHash": "DropShip::HUDCryosickness",
       "Source": "CRYOSICKNESS: {0}s    Deployed creatures get Cryosickness and maximum Torpor",
-      "Trans": {"SC":"低温疾病: {0}秒    部署的生物将患上低温疾病且眩晕值达到上限","JA":""},
+      "Trans": {"SC":"低温症状: {0}秒    部署的生物将患上低温症且处于晕倒状态","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":"2464482996"}
     },
     {
@@ -83143,13 +83167,13 @@
     {
       "NamespaceHash": "DropShip::NotEnoughFuel",
       "Source": "Not enough fuel in the Dropship's inventory to take off",
-      "Trans": {"SC":"登陆运输舰物品栏内的燃料不足，无法起飞","JA":""},
+      "Trans": {"SC":"登陆运输舰物品栏内的燃料不足, 无法起飞","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":"4009442557"}
     },
     {
       "NamespaceHash": "DropShip::OutOfFuelAirborne",
       "Source": "The Dropship is out of fuel and descending",
-      "Trans": {"SC":"登陆运输舰燃料耗尽，正在下降","JA":""},
+      "Trans": {"SC":"登陆运输舰燃料耗尽, 正在下降","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":"581108670"}
     },
     {
@@ -83363,12 +83387,6 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":"3137725833"}
     },
     {
-      "NamespaceHash": "Engine::GlobalShaderCacheFileMissing",
-      "Source": "The global shader cache file '{0}' is missing.\n\nYour application is built to load COOKED content. No COOKED content was found; This usually means you did not cook content for this build.\nIt also may indicate missing cooked data for a shader platform(e.g., OpenGL under Windows): Make sure your platform's packaging settings include this Targeted RHI.\n\nAlternatively build and run the UNCOOKED version instead.",
-      "Trans": {"SC":"缺少全局着色器缓存文件 '{0}'。\n\n此应用程序被构建为加载已烘焙内容，但未找到任何已烘焙内容。这通常意味着此构建的内容尚未烘焙。\n也可能是某个着色器平台 (例如 Windows 下的 OpenGL) 缺少已烘焙数据: 请确认平台的打包设置包含此目标 RHI。\n\n或者构建并运行未烘焙版本。","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":"2611762164"}
-    },
-    {
       "NamespaceHash": "Engine::InvalidLink",
       "Source": "Invalid Link: {0}",
       "Trans": {"SC":"无效链接: {0}","JA":""},
@@ -83429,28 +83447,10 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":"1843053167"}
     },
     {
-      "NamespaceHash": "EnhancedInputMappableUserSettings::Default_Profile_name",
-      "Source": "Default Profile",
-      "Trans": {"SC":"默认配置","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":"4087689068"}
-    },
-    {
-      "NamespaceHash": "EyeDroppperButton::EscapeCue",
-      "Source": "Esc",
-      "Trans": {"SC":"Esc","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":"3629762577"}
-    },
-    {
       "NamespaceHash": "EyeDroppperButton::EyeDropperButton_ToolTip",
       "Source": "Activates the eye-dropper for selecting a colored pixel from any window.",
       "Trans": {"SC":"启用吸管工具，可从任意窗口选取像素颜色。","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":"2815612519"}
-    },
-    {
-      "NamespaceHash": "EyeDroppperButton::EyeDropperEscapeCue_ToolTip",
-      "Source": "Hit Escape key to stop the eye dropper",
-      "Trans": {"SC":"按 Esc 键退出吸管工具","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":"3141341111"}
     },
     {
       "NamespaceHash": "FDiscordPartnerSDKModule::ThirdPartyLibraryError",
@@ -83476,12 +83476,6 @@
       "Trans": {"SC":"文本过长。已使用 {0} 个字符，最多允许 {1} 个字符。","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":"2712306020"}
     },
-    //{
-    //  "NamespaceHash": "GameViewportClient::PausedMessage",
-    //  "Source": "PAUSED",
-    //  "Trans": {"SC":"已暂停","JA":""},
-    //  "Config": {"Item":false,"Dino":false,"Default_Hash":"638012053"}
-    //},
     {
       "NamespaceHash": "Globals::1007822584",
       "Source": "SORT BY WEIGHT",
@@ -83569,7 +83563,7 @@
     {
       "NamespaceHash": "Globals::1034221197",
       "Source": "The dragon could not be stored.",
-      "Trans": {"SC":"无法收纳该龙。","JA":""},
+      "Trans": {"SC":"无法收纳该龙.","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -83632,12 +83626,6 @@
       "Trans": {"SC":"确定丢弃当前筛选出的所有物品吗?","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
-    //{
-    //  "NamespaceHash": "Globals::1077968860",
-    //  "Source": "Moonlit Skies of War",
-    //  "Trans": {"SC":"月下战空","JA":""},
-    //  "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    //},
     {
       "NamespaceHash": "Globals::1080556850",
       "Source": "Tameable By: ",
@@ -83683,7 +83671,7 @@
     {
       "NamespaceHash": "Globals::1105407730",
       "Source": "Dragon picked you up.",
-      "Trans": {"SC":"龙已将你抓起。","JA":""},
+      "Trans": {"SC":"龙已将你抓起.","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -83749,7 +83737,7 @@
     {
       "NamespaceHash": "Globals::1137307432",
       "Source": "Teleport cancelled: the initiating player must activate both Watchtowers.",
-      "Trans": {"SC":"传送已取消: 发起传送的玩家必须激活两座守望塔。","JA":""},
+      "Trans": {"SC":"传送已取消: 发起传送的玩家必须激活两座瞭望塔.","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -84259,7 +84247,7 @@
     {
       "NamespaceHash": "Globals::1392926500",
       "Source": "Watchtowers",
-      "Trans": {"SC":"守望塔","JA":""},
+      "Trans": {"SC":"瞭望塔","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -84878,7 +84866,7 @@
       "NamespaceHash": "Globals::1666797270",
       "Source": "<RichColor Color=\"0, 1, 1, 1\">%s with id %d was added to the Tribe by %s with id %d!</>",
       "Trans": {"SC":"<RichColor Color=\"0, 1, 1, 1\">%s (ID: %d) 已被 %s (ID: %d) 添加至部落!</>","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":"3791717315"}
+      "Config": {"Item":false,"Dino":false,"Server":true,"Default_Hash":"3791717315"}
     },
     {
       "NamespaceHash": "Globals::1668828637",
@@ -84955,7 +84943,7 @@
     {
       "NamespaceHash": "Globals::1690761764",
       "Source": "Cannot teleport: activate both Watchtowers first.",
-      "Trans": {"SC":"无法传送: 请先激活两座守望塔。","JA":""},
+      "Trans": {"SC":"无法传送: 请先激活两座瞭望塔.","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -85483,7 +85471,7 @@
     {
       "NamespaceHash": "Globals::1886359844",
       "Source": "Players or creatures are near the destination Watchtower. Teleport there anyway?",
-      "Trans": {"SC":"目标守望塔附近有玩家或生物。仍要传送至那里吗？","JA":""},
+      "Trans": {"SC":"目标瞭望塔附近有玩家或生物。仍要传送至那里吗?","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -85513,7 +85501,7 @@
     {
       "NamespaceHash": "Globals::1900839612",
       "Source": "Watchtower in use. Wait for the current teleport to finish.",
-      "Trans": {"SC":"守望塔正在使用中。请等待当前传送结束。","JA":""},
+      "Trans": {"SC":"瞭望塔正在使用中。请等待当前传送结束。","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -85555,7 +85543,7 @@
     {
       "NamespaceHash": "Globals::1918525584",
       "Source": "Watchtower",
-      "Trans": {"SC":"守望塔","JA":""},
+      "Trans": {"SC":"瞭望塔","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -86245,7 +86233,7 @@
     {
       "NamespaceHash": "Globals::214815997",
       "Source": "Tame matching dragons up to level {0}, or continue trials to unlock Alpha.",
-      "Trans": {"SC":"可驯服最高 {0} 级的对应龙类，或继续完成试炼以解锁阿尔法品阶。","JA":""},
+      "Trans": {"SC":"可驯服最高 {0} 级的对应龙类, 或继续完成试炼以解锁困难品阶。","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -87079,7 +87067,7 @@
     {
       "NamespaceHash": "Globals::2444270805",
       "Source": "Updated %d Watchtowers. Unlocked=%d.",
-      "Trans": {"SC":"已更新 %d 座守望塔。已解锁=%d。","JA":""},
+      "Trans": {"SC":"已更新 %d 座瞭望塔。已解锁=%d。","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -87841,7 +87829,7 @@
     {
       "NamespaceHash": "Globals::2762201399",
       "Source": "Watchtower in Use",
-      "Trans": {"SC":"守望塔使用中","JA":""},
+      "Trans": {"SC":"瞭望塔使用中","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -88066,12 +88054,12 @@
       "Trans": {"SC":"全部研磨","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
-    //{
-    //  "NamespaceHash": "Globals::2852233573",
-    //  "Source": "<RichColor Color=\"1, 1, 1, 1\">%s with ID %d set to Rank Group %s by %s with ID %d!</>",
-    //  "Trans": {"SC":"<RichColor Color=\"1, 1, 1, 1\">%s (ID: %d) 被设置为等级组 %s，操作者: %s (ID: %d)!</>","JA":""},
-    //  "Config": {"Item":false,"Dino":false,"Default_Hash":"3578091541"}
-    //},
+    {
+      "NamespaceHash": "Globals::2852233573",
+      "Source": "<RichColor Color=\"1, 1, 1, 1\">%s with ID %d set to Rank Group %s by %s with ID %d!</>",
+      "Trans": {"SC":"<RichColor Color=\"1, 1, 1, 1\">%s (ID: %d) 被设置为等级组 %s，操作者: %s (ID: %d)!</>","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":"3578091541"}
+    },
     {
       "NamespaceHash": "Globals::2854634497",
       "Source": "ARK Items Transfers Disabled",
@@ -88159,7 +88147,7 @@
     {
       "NamespaceHash": "Globals::2889318646",
       "Source": "Cannot teleport: activate this Watchtower first.",
-      "Trans": {"SC":"无法传送: 请先激活这座守望塔。","JA":""},
+      "Trans": {"SC":"无法传送: 请先激活这座瞭望塔。","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -88225,7 +88213,7 @@
     {
       "NamespaceHash": "Globals::2919834257",
       "Source": "Possess a character before teleporting to a Watchtower.",
-      "Trans": {"SC":"传送至守望塔前请先控制一名角色。","JA":""},
+      "Trans": {"SC":"传送至瞭望塔前请先控制一名角色。","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -88435,7 +88423,7 @@
     {
       "NamespaceHash": "Globals::2996736228",
       "Source": "the destination Watchtower",
-      "Trans": {"SC":"目标守望塔","JA":""},
+      "Trans": {"SC":"目标瞭望塔","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -89116,7 +89104,7 @@
     {
       "NamespaceHash": "Globals::3313405078",
       "Source": "Requires %s Watchtowers unlocked: %i / %i",
-      "Trans": {"SC":"需要解锁 %s 地区的守望塔: %i / %i","JA":""},
+      "Trans": {"SC":"需要解锁 %s 地区的瞭望塔: %i / %i","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -89362,7 +89350,7 @@
     {
       "NamespaceHash": "Globals::3408707888",
       "Source": "Teleport cancelled: the initiating player or Watchtower is unavailable.",
-      "Trans": {"SC":"传送已取消: 发起传送的玩家或守望塔不可用。","JA":""},
+      "Trans": {"SC":"传送已取消: 发起传送的玩家或瞭望塔不可用。","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -89597,12 +89585,6 @@
       "NamespaceHash": "Globals::3497906062",
       "Source": "Cannot be drunk or thrown",
       "Trans": {"SC":"不可饮用或投掷","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Globals::3498289850",
-      "Source": "No Watchtower with that type and index. Use ListWatchtowers.",
-      "Trans": {"SC":"没有符合该类型和索引的守望塔。请使用 ListWatchtowers。","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -90034,7 +90016,7 @@
     {
       "NamespaceHash": "Globals::3685865544",
       "Source": "Requires Watchtowers unlocked: %i / %i",
-      "Trans": {"SC":"需要解锁守望塔: %i / %i","JA":""},
+      "Trans": {"SC":"需要解锁瞭望塔: %i / %i","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -90670,7 +90652,7 @@
     {
       "NamespaceHash": "Globals::3901566572",
       "Source": "This Watchtower is already in use. Please wait until the current teleport finishes.",
-      "Trans": {"SC":"此守望塔正在使用中。请等待当前传送结束。","JA":""},
+      "Trans": {"SC":"此瞭望塔正在使用中。请等待当前传送结束。","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -90958,7 +90940,7 @@
     {
       "NamespaceHash": "Globals::4023387339",
       "Source": "No Watchtowers found in this map.",
-      "Trans": {"SC":"此地图中未找到守望塔。","JA":""},
+      "Trans": {"SC":"此地图中未找到瞭望塔。","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -90988,7 +90970,7 @@
     {
       "NamespaceHash": "Globals::4029958606",
       "Source": "Unlock Watchtower",
-      "Trans": {"SC":"解锁守望塔","JA":""},
+      "Trans": {"SC":"解锁瞭望塔","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -91354,7 +91336,7 @@
     {
       "NamespaceHash": "Globals::4143531088",
       "Source": "Teleporting to %s in %ds. Stay in the area.",
-      "Trans": {"SC":"传送至 %s 的倒计时: %d秒。请留在区域内。","JA":""},
+      "Trans": {"SC":"传送至 %s 的倒计时: %d秒. 请留在区域内.","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -91612,7 +91594,7 @@
     {
       "NamespaceHash": "Globals::4239870055",
       "Source": "Occupied Watchtower",
-      "Trans": {"SC":"已被占用的守望塔","JA":""},
+      "Trans": {"SC":"已被占用的瞭望塔","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -91678,7 +91660,7 @@
     {
       "NamespaceHash": "Globals::4285923018",
       "Source": "Permanently unlock this Watchtower for your survivor.",
-      "Trans": {"SC":"为你的生存者永久解锁这座守望塔。","JA":""},
+      "Trans": {"SC":"为你的生存者永久解锁这座瞭望塔。","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -92248,7 +92230,7 @@
     {
       "NamespaceHash": "Globals::668547978",
       "Source": "Craft this offering at its matching Watchtower.",
-      "Trans": {"SC":"请在此贡品对应的守望塔处制作它。","JA":""},
+      "Trans": {"SC":"请在此贡品对应的瞭望塔处制作它。","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -92861,7 +92843,7 @@
     {
       "NamespaceHash": "Globals::903589785",
       "Source": "Cannot teleport: move closer to the Watchtower.",
-      "Trans": {"SC":"无法传送: 请靠近守望塔。","JA":""},
+      "Trans": {"SC":"无法传送: 请靠近瞭望塔。","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -96193,8 +96175,26 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     }
   ],
-  //为以后上线模组版汉化补丁铺路 - 2026-12-13 13:02:34
+  //为以后上线模组版汉化补丁铺路 - 2026-12-21 21:16:10
   "Var": [
+    {
+      "NamespaceHash": "GraphLiteral::3021118664",
+      "Source": "Rating",
+      "Trans": { "SC": "", "JA": "" },
+      "Config": { "Item": false, "Dino": false, "Default_Hash": "" }
+    },
+    {
+      "NamespaceHash": "GraphLiteral::546374199",
+      "Source": "High",
+      "Trans": { "SC": "", "JA": "" },
+      "Config": { "Item": false, "Dino": false, "Default_Hash": "" }
+    },
+    {
+      "NamespaceHash": "GraphLiteral::3715512174",
+      "Source": "color",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
     {
       "NamespaceHash": "GraphLiteral::2896121827",
       "Source": "Radius",
