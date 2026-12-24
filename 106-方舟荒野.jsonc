@@ -1,0 +1,114 @@
+{
+  "ARK Wilds: Cockatrice": [
+    {
+      "NamespaceHash": "Content::3212802737",
+      "Source": "ARK Wilds: Cockatrice",
+      "Trans": {"SC":"鸡蛇兽","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::368218090",
+      "Source": "Cockatrice",
+      "Trans": {"SC":"鸡蛇兽","JA":"雞蛇獸"},
+      "Config": {"Item":false,"Dino":true,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::301293004",
+      "Source": "Cockatrice Saddle",
+      "Trans": {"SC":"鸡蛇兽鞍","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3152018273",
+      "Source": "Equip a Cockatrice with this to ride it.",
+      "Trans": {"SC":"装备到鸡蛇兽上以骑乘。","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2244080234",
+      "Source": "Cockatrice Egg",
+      "Trans": {"SC":"鸡蛇兽蛋","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::818755153",
+      "Source": "Fertilized Cockatrice Egg",
+      "Trans": {"SC":"受精的鸡蛇兽蛋","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1339478178",
+      "Source": "Chibi-Cockatrice",
+      "Trans": {"SC":"袖珍-鸡蛇兽","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2427320555",
+      "Source": "Petrification Cooldown",
+      "Trans": {"SC":"石化冷却时间","JA":"石化冷却時間"},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    }
+  ],
+  "ARK Wilds: Sivatherium": [
+    {
+      "NamespaceHash": "Content::430899657",
+      "Source": "ARK Wilds: Sivatherium",
+      "Trans": {"SC":"方舟荒野: 西瓦鹿","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::243438753",
+      "Source": "Sivatherium",
+      "Trans": {"SC":"西瓦鹿","JA":""},
+      "Config": {"Item":false,"Dino":true,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2455095262",
+      "Source": "Aberrant Sivatherium",
+      "Trans": {"SC":"畸变西瓦鹿","JA":"畸變西瓦鹿"},
+      "Config": {"Item":false,"Dino":true,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::332772829",
+      "Source": "Defence Mode",
+      "Trans": {"SC":"防御模式","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3875005653",
+      "Source": "Taking reduced damage",
+      "Trans": {"SC":"受到的伤害降低","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::4231342911",
+      "Source": "Sivatherium Saddle",
+      "Trans": {"SC":"西瓦鹿鞍","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2686394455",
+      "Source": "Equip a Sivatherium with this to ride it.",
+      "Trans": {"SC":"装备到西瓦鹿上以骑乘。","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3692939860",
+      "Source": "Sivatherium Saddle+",
+      "Trans": {"SC":"西瓦鹿鞍+","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::906006997",
+      "Source": "Upgrade the defence of your Sivatherium saddle!",
+      "Trans": {"SC":"升级你的西瓦鹿鞍的防御力！","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1301599410",
+      "Source": "Chibi-Sivatherium",
+      "Trans": {"SC":"袖珍-西瓦鹿","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    }
+  ]
+}
