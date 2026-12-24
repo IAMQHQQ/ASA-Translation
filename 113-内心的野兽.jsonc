@@ -1,0 +1,46 @@
+{
+  "The Beast Within": [
+    {
+      "NamespaceHash": "Content::2983014107",
+      "Source": "The Beast Within",
+      "Trans": {"SC":"内心的野兽","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1202473961",
+      "Source": "The Beast",
+      "Trans": {"SC":"野兽","JA":"野獸"},
+      "Config": {"Item":false,"Dino":true,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3865414562",
+      "Source": "Beast Talisman",
+      "Trans": {"SC":"野兽护符","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2743007924",
+      "Source": "Place this Talisman on your hotbar to activate it.  Once activated, it will unleash the beast within you.  Activate again while in Beast Mode to turn back into human form.  Any damage will take away your remaining hits, and will return you to human form when all hits are gone.  Or you could just wait out the timer.<#RN#>Crafted in Desmodus Saddle.",
+      "Trans": {"SC":"将此护符放在快捷栏上以激活它。激活后，它会释放你内心的野兽。在野兽模式下再次激活可恢复人形。任何伤害都会消耗你的剩余命中次数，当所有命中次数耗尽时，你会恢复人形。或者你也可以直接等待计时结束。<#RN#>在吸血蝠鞍中制作。","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3435072416",
+      "Source": "Ground Slam",
+      "Trans": {"SC":"地面猛击","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::801506723",
+      "Source": "Haymaker",
+      "Trans": {"SC":"重拳","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2224810691",
+      "Source": "Slash",
+      "Trans": {"SC":"劈砍","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "Arketypes: Bombardier Beetle": [
+    {
+      "NamespaceHash": "Content::3747820802",
+      "Source": "Arketypes: Bombardier Beetle",
+      "Trans": {"SC":"原种: 炮步甲","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1983741844",
+      "Source": "Bombardier Beetle",
+      "Trans": {"SC":"炮步甲","JA":""},
+      "Config": {"Item":false,"Dino":true,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1464881815",
+      "Source": "Blaze Beetle",
+      "Trans": {"SC":"烈焰甲虫","JA":""},
+      "Config": {"Item":false,"Dino":true,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1668622081",
+      "Source": "Bloodsap Beetle",
+      "Trans": {"SC":"血浆甲虫","JA":""},
+      "Config": {"Item":false,"Dino":true,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3891346716",
+      "Source": "Blister Beetle",
+      "Trans": {"SC":"疱蚀甲虫","JA":"疱蝕甲虫"},
+      "Config": {"Item":false,"Dino":true,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2724860435",
+      "Source": "Bombardier Beetle Saddle",
+      "Trans": {"SC":"炮步甲鞍","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::876691257",
+      "Source": "Equip a Bombardier Beetle with this to ride it.",
+      "Trans": {"SC":"装备到炮步甲上以骑乘。","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::362383290",
+      "Source": "Bombardier Beetle Egg",
+      "Trans": {"SC":"炮步甲卵","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::239383464",
+      "Source": "Fertilized Bombardier Beetle Egg",
+      "Trans": {"SC":"受精的炮步甲卵","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1882350444",
+      "Source": "Pyrodex Powder",
+      "Trans": {"SC":"派罗代克斯火药","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3338642310",
+      "Source": "An organic alternative to Gunpowder. Necessary for any firearm or explosive.",
+      "Trans": {"SC":"一种火药的有机替代品。任何枪械或爆炸物都必不可少。","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2043604123",
+      "Source": "Blister Beetle Egg",
+      "Trans": {"SC":"疱蚀甲虫卵","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1287947878",
+      "Source": "Fertilized Blister Beetle Egg",
+      "Trans": {"SC":"受精的疱蚀甲虫卵","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::834403685",
+      "Source": "Fertilized Inferno Beetle Egg",
+      "Trans": {"SC":"受精的炼狱甲虫卵","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::492114648",
+      "Source": "Blaze Beetle Egg",
+      "Trans": {"SC":"烈焰甲虫卵","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1380295028",
+      "Source": "Fertilized Blaze Beetle Egg",
+      "Trans": {"SC":"受精的烈焰甲虫卵","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1201533063",
+      "Source": "Acidic Enzyme",
+      "Trans": {"SC":"酸性酶","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2677524016",
+      "Source": "An organic alternative to Congealed Gas Balls.",
+      "Trans": {"SC":"一种凝结的气体球的有机替代品。","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1518204985",
+      "Source": "Exothermic Fluids",
+      "Trans": {"SC":"放热液体","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2600382748",
+      "Source": "An organic alternative to Propellant. Used to manufacture highly flammable substances.",
+      "Trans": {"SC":"一种推进剂的有机替代品。用于制造高度易燃物质。","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3877184001",
+      "Source": "Melee/Ranged Damage",
+      "Trans": {"SC":"近战/远程伤害","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2126458256",
+      "Source": "Explosion Radius",
+      "Trans": {"SC":"爆炸半径","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1991309016",
+      "Source": "Firing Stance",
+      "Trans": {"SC":"射击姿态","JA":"射擊姿態"},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2160654245",
+      "Source": "Reduces movement speed, reduces incoming damage by 20% and halves knockback",
+      "Trans": {"SC":"降低移动速度，受到的伤害降低20%，并使击退效果减半","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2893852817",
+      "Source": "Flamethrower Range",
+      "Trans": {"SC":"火焰喷射射程","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    }
+  ]
+}

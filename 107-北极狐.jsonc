@@ -1,0 +1,64 @@
+{
+    "Feras Fauna: Foxes": [
+        {
+            "NamespaceHash": "Content::3174906549",
+            "Source": "Arctic Fox",
+            "Trans": {"SC":"北极狐","JA":""},
+            "Config": {"Item":false,"Dino":true,"Default_Hash":""}
+        },
+        {
+            "NamespaceHash": "Content::3669071808",
+            "Source": "Feras Fauna: Foxes",
+            "Trans": {"SC":"北极狐","JA":""},
+            "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+        },
+        {
+            "NamespaceHash": "Content::1172045208",
+            "Source": "Greater Arctic Fox",
+            "Trans": {"SC":"G-北极狐","JA":""},
+            "Config": {"Item":false,"Dino":true,"Default_Hash":""}
+        },
+        {
+            "NamespaceHash": "Content::139360183",
+            "Source": "Skeletal Greater Arctic Fox",
+            "Trans": {"SC":"G-骷髅北极狐","JA":"G-骷髏北极狐"},
+            "Config": {"Item":false,"Dino":true,"Default_Hash":""}
+        },
+        {
+            "NamespaceHash": "Content::1380394605",
+            "Source": "Greater Melanistic Arctic Fox",
+            "Trans": {"SC":"G-黑化北极狐","JA":""},
+            "Config": {"Item":false,"Dino":true,"Default_Hash":""}
+        },
+        {
+            "NamespaceHash": "Content::3980220583",
+            "Source": "Greater Red Fox",
+            "Trans": {"SC":"G-红狐","JA":"G-紅狐"},
+            "Config": {"Item":false,"Dino":true,"Default_Hash":""}
+        },
+        {
+            "NamespaceHash": "Content::301757859",
+            "Source": "Greater Arctic Fox Saddle",
+            "Trans": {"SC":"G-北极狐鞍","JA":""},
+            "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+        },
+        {
+            "NamespaceHash": "Content::1938274948",
+            "Source": "Greater Arctic Fox Bone Costume",
+            "Trans": {"SC":"G-北极狐骸骨服装","JA":""},
+            "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+        },
+        {
+            "NamespaceHash": "Content::4135048471",
+            "Source": "This costume can be used to make your Greater Arctic Fox look just like a skeleton! Spoopy!",
+            "Trans": {"SC":"此服装可用来让你的G-北极狐看起来就像一具骷髅！吓人！","JA":""},
+            "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+        },
+        {
+            "NamespaceHash": "Content::199030487",
+            "Source": "Thick Fur",
+            "Trans": {"SC":"厚毛皮","JA":""},
+            "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+        }
+    ]
+}

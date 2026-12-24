@@ -1,0 +1,70 @@
+{
+  "Cyrus's Critters: Redpanda": [
+    {
+      "NamespaceHash": "Content::787097983",
+      "Source": "Cyrus's Critters: Redpanda",
+      "Trans": {"SC":"Cyrus的小动物: 小熊猫","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2613006198",
+      "Source": "Snow Red Panda",
+      "Trans": {"SC":"雪地小熊猫","JA":""},
+      "Config": {"Item":false,"Dino":true,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2500110767",
+      "Source": "Jungle Red Panda",
+      "Trans": {"SC":"丛林小熊猫","JA":"叢林小熊猫"},
+      "Config": {"Item":false,"Dino":true,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1904868124",
+      "Source": "Red Panda",
+      "Trans": {"SC":"小熊猫","JA":""},
+      "Config": {"Item":false,"Dino":true,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3847850462",
+      "Source": "Redpanda Abilities",
+      "Trans": {"SC":"小熊猫能力","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2358505118",
+      "Source": "Transferring Resources to Redpanda",
+      "Trans": {"SC":"将资源转移给小熊猫","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2393389401",
+      "Source": "Primal Slop",
+      "Trans": {"SC":"原始饲糜","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2795118731",
+      "Source": "Sates your hunger, and provides health while being digested.  Red pandas seem to love this snack!",
+      "Trans": {"SC":"满足你的饥饿感，并在消化时提供生命值。小熊猫似乎很喜欢这种零食！","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1788447337",
+      "Source": "Chibi-Redpanda",
+      "Trans": {"SC":"袖珍-小熊猫","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::4142797933",
+      "Source": "Redpanda Tail Scarf",
+      "Trans": {"SC":"小熊猫尾巴围巾","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1376919290",
+      "Source": "A soft and fluffy red panda tail scarf that keeps you warm in cold climates. Stylish and cozy for any survivor!",
+      "Trans": {"SC":"一条柔软蓬松的小熊猫尾巴围巾，在寒冷的气候中让你保持暖和。对任何幸存者来说既时尚又舒适！","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    }
+  ]
+}

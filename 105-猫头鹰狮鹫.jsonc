@@ -1,0 +1,88 @@
+{
+  "MarniiMods Griffins": [
+    {
+      "NamespaceHash": "Content::1126231934",
+      "Source": "MarniiMods Griffins",
+      "Trans": {"SC":"猫头鹰狮鹫","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::607511838",
+      "Source": "Radiant Owl Griffin",
+      "Trans": {"SC":"辉光猫头鹰狮鹫","JA":"輝光猫頭鷹獅鷲"},
+      "Config": {"Item":false,"Dino":true,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::551806021",
+      "Source": "Royal Owl Griffin",
+      "Trans": {"SC":"皇家猫头鹰狮鹫","JA":"皇家猫頭鷹獅鷲"},
+      "Config": {"Item":false,"Dino":true,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::760724559",
+      "Source": "Owl Griffin",
+      "Trans": {"SC":"猫头鹰狮鹫","JA":"猫頭鷹獅鷲"},
+      "Config": {"Item":false,"Dino":true,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2138315587",
+      "Source": "Owl Griffin Saddle",
+      "Trans": {"SC":"猫头鹰狮鹫鞍","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2108635430",
+      "Source": "A basic saddle for an Owl griffin",
+      "Trans": {"SC":"猫头鹰狮鹫的基础鞍","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::638932976",
+      "Source": "Fertilized Royal Owl Griffin Egg",
+      "Trans": {"SC":"受精的皇家猫头鹰狮鹫蛋","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2133462944",
+      "Source": "Egg from an Owl griffin! Perhaps there is something inside? ",
+      "Trans": {"SC":"来自猫头鹰狮鹫的蛋！也许里面有什么东西？","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1484586107",
+      "Source": "Fertilized Owl Griffin Egg",
+      "Trans": {"SC":"受精的猫头鹰狮鹫蛋","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1368408313",
+      "Source": "Fertilized Radiant Owl Griffin Egg",
+      "Trans": {"SC":"受精的辉光猫头鹰狮鹫蛋","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3803612229",
+      "Source": "Glowing Royal Owl Griffin Egg",
+      "Trans": {"SC":"发光的皇家猫头鹰狮鹫蛋","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2928268349",
+      "Source": "What can it be? ",
+      "Trans": {"SC":"它会是什么呢？","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1036542946",
+      "Source": "Royal Owl Griffin Egg",
+      "Trans": {"SC":"皇家猫头鹰狮鹫蛋","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::4266571080",
+      "Source": "Owl Griffin Egg",
+      "Trans": {"SC":"猫头鹰狮鹫蛋","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    }
+  ]
+}

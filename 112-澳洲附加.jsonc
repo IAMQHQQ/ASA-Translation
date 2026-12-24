@@ -1,0 +1,270 @@
+{
+  "Aussie Additions Muttaburrasaurus": [
+    {
+      "NamespaceHash": "Content::1514167485",
+      "Source": "Muttaburrasaurus",
+      "Trans": {"SC":"穆塔布拉龙","JA":""},
+      "Config": {"Item":false,"Dino":true,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2784516745",
+      "Source": "Aussie Additions Muttaburrasaurus",
+      "Trans": {"SC":"澳洲附加: 穆塔布拉龙","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1352680270",
+      "Source": "Scorched Muttaburrasaurus",
+      "Trans": {"SC":"焦土穆塔布拉龙","JA":""},
+      "Config": {"Item":false,"Dino":true,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2199804773",
+      "Source": "Paleo Muttaburrasaurus",
+      "Trans": {"SC":"远古穆塔布拉龙","JA":"遠古穆塔布拉龙"},
+      "Config": {"Item":false,"Dino":true,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2312624544",
+      "Source": "Muttaburrasaurus Saddle",
+      "Trans": {"SC":"穆塔布拉龙鞍具","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3353463442",
+      "Source": "Equip a Muttaburrasaurus with this to ride it.",
+      "Trans": {"SC":"装备到穆塔布拉龙上以骑乘。","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1806303804",
+      "Source": "Fertilized Scorched Muttaburrasaurus Egg",
+      "Trans": {"SC":"受精的焦土穆塔布拉龙蛋","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::301248920",
+      "Source": "Fertilized Paleo Muttaburrasaurus Egg",
+      "Trans": {"SC":"受精的原始穆塔布拉龙蛋","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::842307566",
+      "Source": "Muttaburrasaurus Egg",
+      "Trans": {"SC":"穆塔布拉龙蛋","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2982580558",
+      "Source": "Fertilized Muttaburrasaurus Egg",
+      "Trans": {"SC":"受精的穆塔布拉龙蛋","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1612540029",
+      "Source": "Aspect of Self",
+      "Trans": {"SC":"真我形态","JA":"真我形態"},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::602895358",
+      "Source": "3 health regen",
+      "Trans": {"SC":"3 生命恢复","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::43788981",
+      "Source": "Tyrannosaurus' Might",
+      "Trans": {"SC":"霸王龙之力","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1746442747",
+      "Source": "10% increased damage and 2.5 health regen",
+      "Trans": {"SC":"伤害提高10%，生命恢复2.5","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::10282941",
+      "Source": "Stegosarurus' Durability",
+      "Trans": {"SC":"剑龙之耐久","JA":"劍龙之耐久"},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1036601038",
+      "Source": "10% damage resistence and 2.5 health regen",
+      "Trans": {"SC":"伤害抗性提高10%，生命恢复2.5","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1926272183",
+      "Source": "Muttaburra Cammo",
+      "Trans": {"SC":"穆塔布拉龙迷彩","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::812175340",
+      "Source": "Makes you much harder to detect",
+      "Trans": {"SC":"使你更难被察觉","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::991066257",
+      "Source": "Raptor's Swiftness",
+      "Trans": {"SC":"迅猛龙之迅捷","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::766047305",
+      "Source": "20% increased land speed, 10% stamina drain reduction and 2.5 stam regen",
+      "Trans": {"SC":"陆地移动速度提高20%，耐力消耗减少10%，耐力恢复2.5","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3372471234",
+      "Source": "Baryonyx's Alacrity",
+      "Trans": {"SC":"重爪龙之敏捷","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::4277287959",
+      "Source": "20% increased swim speed, 40% oxygen drain reduction and 2.5 stamina regen",
+      "Trans": {"SC":"游泳速度提升20%，氧气消耗降低40%，耐力恢复2.5","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1374985255",
+      "Source": "Aspect of Tyrannosaurus",
+      "Trans": {"SC":"霸王龙之相","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2735699531",
+      "Source": "5% increased damage",
+      "Trans": {"SC":"伤害提升5%","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1754376091",
+      "Source": "Aspect of Baryonyx",
+      "Trans": {"SC":"重爪龙之相","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1607468375",
+      "Source": "10% increased swim speed, 20% oxygen drain reduction",
+      "Trans": {"SC":"游泳速度提升10%，氧气消耗降低20%","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::763156424",
+      "Source": "Aspect of Stegosarurus",
+      "Trans": {"SC":"剑龙之相","JA":"劍龙之相"},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::4244836568",
+      "Source": "5% damage resistence",
+      "Trans": {"SC":"5%伤害抗性","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2477895620",
+      "Source": "Calmed",
+      "Trans": {"SC":"冷静","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2544092528",
+      "Source": "Friend :)",
+      "Trans": {"SC":"朋友 :)","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::328001339",
+      "Source": "Mammoth's Ire",
+      "Trans": {"SC":"猛犸象之怒","JA":"猛獁象之怒"},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1396794275",
+      "Source": "10% melee damage reduction",
+      "Trans": {"SC":"近战伤害降低10%","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1823256793",
+      "Source": "Aspect of Mammoth",
+      "Trans": {"SC":"猛犸象之相","JA":"猛獁象之相"},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::630572273",
+      "Source": "10% weight reduction",
+      "Trans": {"SC":"负重降低10%","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1783100905",
+      "Source": "Aspect of Raptor",
+      "Trans": {"SC":"迅猛龙之相","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1262908358",
+      "Source": "10% increased land speed",
+      "Trans": {"SC":"陆地移动速度提升10%","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    }
+  ],
+  "AussieAdditions Minmi": [
+    {
+      "NamespaceHash": "Content::2766474394",
+      "Source": "Minmi",
+      "Trans": {"SC":"敏迷龙","JA":""},
+      "Config": {"Item":false,"Dino":true,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2682294897",
+      "Source": "AussieAdditions Minmi",
+      "Trans": {"SC":"澳洲附加: 敏迷龙","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2913110475",
+      "Source": "Minmi Inspiration",
+      "Trans": {"SC":"敏迷龙鼓舞","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::440020637",
+      "Source": "Thanks to your happy Minmi you are currently gaining 25% bonus exp! ",
+      "Trans": {"SC":"多亏了你快乐的敏迷龙，你当前正在获得 25% 的额外经验值！","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3979926864",
+      "Source": "Fertilized Minmi Egg",
+      "Trans": {"SC":"受精的敏迷龙蛋","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::4005690629",
+      "Source": "Minmi Saddle",
+      "Trans": {"SC":"敏迷龙鞍","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1664515521",
+      "Source": "Equip a Minmi with this to ride it.",
+      "Trans": {"SC":"装备到敏迷龙上以骑乘。","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2091343008",
+      "Source": "Minmi Egg",
+      "Trans": {"SC":"敏迷龙蛋","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    }
+  ]
+}
