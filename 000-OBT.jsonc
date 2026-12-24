@@ -30555,7 +30555,7 @@
     {
       "NamespaceHash": "Content::3911529615",
       "Source": "SADDLE",
-      "Trans": {"SC":"鞍","JA":""},
+      "Trans": {"SC":"鞍具","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -31299,7 +31299,7 @@
     {
       "NamespaceHash": "Content::2777876841",
       "Source": "Saddle",
-      "Trans": {"SC":"鞍","JA":""},
+      "Trans": {"SC":"鞍具","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -31323,7 +31323,7 @@
     {
       "NamespaceHash": "Content::3991002582",
       "Source": "Saddles",
-      "Trans": {"SC":"鞍","JA":""},
+      "Trans": {"SC":"鞍具","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -40713,19 +40713,19 @@
     {
       "NamespaceHash": "Content::1213684059",
       "Source": "Tier 1 Lootcrate",
-      "Trans": {"SC":"一等战利品箱","JA":""},
+      "Trans": {"SC":"一阶战利品箱","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "Content::909054461",
       "Source": "Tier 2 Lootcrate",
-      "Trans": {"SC":"二等战利品箱","JA":""},
+      "Trans": {"SC":"二阶战利品箱","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "Content::470231455",
       "Source": "Tier 3 Lootcrate",
-      "Trans": {"SC":"三等战利品箱","JA":""},
+      "Trans": {"SC":"三阶战利品箱","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -42339,7 +42339,7 @@
     {
       "NamespaceHash": "Content::43833992",
       "Source": "Unpowered",
-      "Trans": {"SC":"无动力","JA":""},
+      "Trans": {"SC":"未供能","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -43159,33 +43159,9 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Content::2320626531",
-      "Source": "VA5",
-      "Trans": {"SC":"VA5","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Content::2565102733",
-      "Source": "VA6",
-      "Trans": {"SC":"VA6","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Content::6184312",
       "Source": "VALGUERO:\nExplore new heights and hidden depths; whether it’s creating your foundations in the White Cliffs or unearthing the secrets of the Aberration Trench, Valguero offers a new experience in the ARK universe. With new biomes, challenging dungeon bosses, and mysterious ruins to discover, there’s always something exciting — and dangerous — on Valguero.",
       "Trans": {"SC":"瓦尔盖罗: \n来探索这里的角角落落吧。无论是在白色峭壁中建立你的基地, 或是发掘异变海沟中的秘密, 瓦尔盖罗给方舟世界带来了全新的体验。这里拥有新的生态圈、富有挑战性的最终BOSS以及神秘的废墟等待着你的探索。瓦尔盖罗, 一个充满着刺激和危险的神奇世界。","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Content::81720448",
-      "Source": "VB5",
-      "Trans": {"SC":"VB5","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "Content::376134510",
-      "Source": "VB6",
-      "Trans": {"SC":"VB6","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -43231,12 +43207,6 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Content::2540691969",
-      "Source": "VR",
-      "Trans": {"SC":"VR","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "Content::2402674964",
       "Source": "VR AI Here!",
       "Trans": {"SC":"虚拟现实AI在这里!","JA":""},
@@ -43245,37 +43215,37 @@
     {
       "NamespaceHash": "Content::3182810261",
       "Source": "VR Allosaurus",
-      "Trans": {"SC":"VR 异特龙","JA":""},
+      "Trans": {"SC":"VR-异特龙","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "Content::4194200938",
       "Source": "VR Allosaurus Pack",
-      "Trans": {"SC":"一组VR 异特龙","JA":""},
+      "Trans": {"SC":"一组VR-异特龙","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "Content::792345203",
       "Source": "VR Allosaurus Pack Summon",
-      "Trans": {"SC":"召唤一组VR 异特龙","JA":""},
+      "Trans": {"SC":"召唤一组VR-异特龙","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "Content::409436627",
       "Source": "VR Araneo",
-      "Trans": {"SC":"VR 蜘蛛","JA":""},
+      "Trans": {"SC":"VR-蜘蛛","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "Content::2285318385",
       "Source": "VR Bloodstalker",
-      "Trans": {"SC":"VR 血蛛","JA":""},
+      "Trans": {"SC":"VR-血蛛","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "Content::46557800",
       "Source": "VR Bloodstalker Summon",
-      "Trans": {"SC":"召唤VR 血蛛","JA":""},
+      "Trans": {"SC":"召唤VR-血蛛","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -43287,253 +43257,253 @@
     {
       "NamespaceHash": "Content::1146366402",
       "Source": "VR Dimorphodon",
-      "Trans": {"SC":"VR 双型齿翼龙","JA":""},
+      "Trans": {"SC":"VR-双型齿翼龙","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "Content::1750836867",
       "Source": "VR Dimorphodon Flock",
-      "Trans": {"SC":"一大群VR 双型齿翼龙 ","JA":""},
+      "Trans": {"SC":"一大群VR-双型齿翼龙 ","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "Content::2947714045",
       "Source": "VR Dimorphodon Flock Summon",
-      "Trans": {"SC":"召唤一大群VR 双型齿翼龙","JA":""},
+      "Trans": {"SC":"召唤一大群VR-双型齿翼龙","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "Content::4102765188",
       "Source": "VR Enforcer",
-      "Trans": {"SC":"VR 执行者","JA":""},
+      "Trans": {"SC":"VR-执行者","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "Content::4082547366",
       "Source": "VR Enforcer Pair",
-      "Trans": {"SC":"一对VR 执行者","JA":""},
+      "Trans": {"SC":"一对VR-执行者","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "Content::396564834",
       "Source": "VR Enforcer Pair Summon",
-      "Trans": {"SC":"召唤一对VR 执行者","JA":""},
+      "Trans": {"SC":"召唤一对VR-执行者","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "Content::773213522",
       "Source": "VR Ferox",
-      "Trans": {"SC":"VR 猿狐","JA":""},
+      "Trans": {"SC":"VR-猿狐","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "Content::2134881764",
       "Source": "VR Ferox Summon",
-      "Trans": {"SC":"召唤VR 猿狐","JA":""},
+      "Trans": {"SC":"召唤VR-猿狐","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "Content::3525891606",
       "Source": "VR Kaprosuchus",
-      "Trans": {"SC":"灵境猪鳄","JA":""},
+      "Trans": {"SC":"VR-猪鳄","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "Content::2452249858",
       "Source": "VR Kaprosuchus Bask",
-      "Trans": {"SC":"晒太阳的VR 猪鳄","JA":""},
+      "Trans": {"SC":"VR-猪鳄群","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "Content::2683591111",
       "Source": "VR Kaprosuchus Bask Summon",
-      "Trans": {"SC":"召唤晒太阳的VR 猪鳄","JA":""},
+      "Trans": {"SC":"召唤VR-猪鳄群","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "Content::3617363992",
       "Source": "VR Lymantria",
-      "Trans": {"SC":"VR 沙蛾","JA":""},
+      "Trans": {"SC":"VR-沙蛾","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "Content::3519216627",
       "Source": "VR Lymantria Pair",
-      "Trans": {"SC":"一对VR 沙蛾","JA":""},
+      "Trans": {"SC":"一对VR-沙蛾","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "Content::1485134831",
       "Source": "VR Lymantria Pair Summon",
-      "Trans": {"SC":"召唤一对VR 沙蛾","JA":""},
+      "Trans": {"SC":"召唤一对VR-沙蛾","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "Content::3383122450",
       "Source": "VR Mantis",
-      "Trans": {"SC":"VR 螳螂","JA":""},
+      "Trans": {"SC":"VR-螳螂","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "Content::309274888",
       "Source": "VR Mantis Pair",
-      "Trans": {"SC":"一对VR 螳螂","JA":""},
+      "Trans": {"SC":"一对VR-螳螂","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "Content::339087459",
       "Source": "VR Mantis Pair Summon",
-      "Trans": {"SC":"召唤一对VR 螳螂","JA":""},
+      "Trans": {"SC":"召唤一对VR-螳螂","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "Content::2622303153",
       "Source": "VR Megalania",
-      "Trans": {"SC":"VR 古巨蜥","JA":""},
+      "Trans": {"SC":"VR-古巨蜥","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "Content::4115832763",
       "Source": "VR Megatherium",
-      "Trans": {"SC":"VR 大地懒","JA":""},
+      "Trans": {"SC":"VR-大地懒","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "Content::2464614971",
       "Source": "VR Onyc",
-      "Trans": {"SC":"VR 爪蝠","JA":""},
+      "Trans": {"SC":"VR-爪蝠","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "Content::3137796298",
       "Source": "VR Pachy",
-      "Trans": {"SC":"VR 肿头龙","JA":""},
+      "Trans": {"SC":"VR-肿头龙","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "Content::1364837494",
       "Source": "VR Parasaur",
-      "Trans": {"SC":"VR 副栉龙","JA":""},
+      "Trans": {"SC":"VR-副栉龙","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "Content::3987638321",
       "Source": "VR Raptor",
-      "Trans": {"SC":"VR 迅猛龙","JA":""},
+      "Trans": {"SC":"VR-迅猛龙","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "Content::3791553198",
       "Source": "VR Raptor Pack",
-      "Trans": {"SC":"一组VR 迅猛龙","JA":""},
+      "Trans": {"SC":"一组VR-迅猛龙","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "Content::2052820678",
       "Source": "VR Raptor Pack Summon",
-      "Trans": {"SC":"召唤一组VR 迅猛龙","JA":""},
+      "Trans": {"SC":"召唤一组VR-迅猛龙","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "Content::3251854788",
       "Source": "VR Ravager",
-      "Trans": {"SC":"VR 劫掠者","JA":""},
+      "Trans": {"SC":"VR-掠者","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "Content::367970917",
       "Source": "VR Ravager Pack",
-      "Trans": {"SC":"一组VR 劫掠者","JA":""},
+      "Trans": {"SC":"一组VR-劫掠者","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "Content::224069421",
       "Source": "VR Ravager Pack Summon",
-      "Trans": {"SC":"召唤一组VR 劫掠者","JA":""},
+      "Trans": {"SC":"召唤一组VR-劫掠者","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "Content::2755983621",
       "Source": "VR Rex",
-      "Trans": {"SC":"VR 霸王龙","JA":""},
+      "Trans": {"SC":"VR-霸王龙","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "Content::2187016679",
       "Source": "VR Shadowmane",
-      "Trans": {"SC":"VR 影鬃","JA":""},
+      "Trans": {"SC":"VR-影鬃","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "Content::694694490",
       "Source": "VR Shadowmane Pair",
-      "Trans": {"SC":"一对VR 影鬃","JA":""},
+      "Trans": {"SC":"一对VR-影鬃","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "Content::1728256933",
       "Source": "VR Shadowmane Pair Summon",
-      "Trans": {"SC":"召唤一对VR 影鬃","JA":""},
+      "Trans": {"SC":"召唤一对VR-影鬃","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "Content::821084270",
       "Source": "VR Stegosaurus",
-      "Trans": {"SC":"VR 剑龙","JA":""},
+      "Trans": {"SC":"VR-剑龙","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "Content::3741427278",
       "Source": "VR Stegosaurus Pair",
-      "Trans": {"SC":"一对VR 剑龙","JA":""},
+      "Trans": {"SC":"一对VR-剑龙","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "Content::3075890589",
       "Source": "VR Stegosaurus Pair Summon",
-      "Trans": {"SC":"召唤一对VR 剑龙","JA":""},
+      "Trans": {"SC":"召唤一对VR-剑龙","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "Content::3291494434",
       "Source": "VR Tapejara",
-      "Trans": {"SC":"VR 古神翼龙","JA":""},
+      "Trans": {"SC":"VR-古神翼龙","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "Content::4205421705",
       "Source": "VR Terror Bird",
-      "Trans": {"SC":"VR 骇鸟","JA":""},
+      "Trans": {"SC":"VR-骇鸟","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "Content::1911947217",
       "Source": "VR Triceratops",
-      "Trans": {"SC":"VR 三角龙","JA":""},
+      "Trans": {"SC":"VR-三角龙","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "Content::2048293357",
       "Source": "VR Triceratops Pair",
-      "Trans": {"SC":"一对VR 三角龙","JA":""},
+      "Trans": {"SC":"一对VR-三角龙","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "Content::450638457",
       "Source": "VR Triceratops Pair Summon",
-      "Trans": {"SC":"召唤一对VR 三角龙","JA":""},
+      "Trans": {"SC":"召唤一对VR-三角龙","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "Content::2203175153",
       "Source": "VR Velonasaur",
-      "Trans": {"SC":"VR 刺面龙","JA":""},
+      "Trans": {"SC":"VR-刺面龙","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "Content::1937479076",
       "Source": "VR Velonasaur Summon",
-      "Trans": {"SC":"召唤VR 刺面龙","JA":""},
+      "Trans": {"SC":"召唤VR-刺面龙","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -43959,7 +43929,7 @@
     {
       "NamespaceHash": "Content::3164711052",
       "Source": "W/MODS",
-      "Trans": {"SC":"带模组","JA":""},
+      "Trans": {"SC":"含模组","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -62474,7 +62444,7 @@
     {
       "NamespaceHash": "Content::2961161727",
       "Source": "VR Dilophosaur",
-      "Trans": {"SC":"VR 双嵴龙","JA":""},
+      "Trans": {"SC":"VR-双嵴龙","JA":""},
       "Config": {"Item":false,"Dino":true,"Default_Hash":""}
     },
     {
@@ -62534,7 +62504,7 @@
     {
       "NamespaceHash": "Content::3940931927",
       "Source": "VR Carnotaurus",
-      "Trans": {"SC":"VR 肉食牛龙","JA":""},
+      "Trans": {"SC":"VR-肉食牛龙","JA":""},
       "Config": {"Item":false,"Dino":true,"Default_Hash":""}
     },
     {
@@ -62582,7 +62552,7 @@
     {
       "NamespaceHash": "Content::1431728353",
       "Source": "VR Argentavis",
-      "Trans": {"SC":"VR 阿根廷鹫","JA":""},
+      "Trans": {"SC":"VR-阿根廷鹫","JA":""},
       "Config": {"Item":false,"Dino":true,"Default_Hash":""}
     },
     {
@@ -62648,7 +62618,7 @@
     {
       "NamespaceHash": "Content::911365967",
       "Source": "VR Chalicotherium",
-      "Trans": {"SC":"VR 爪兽","JA":""},
+      "Trans": {"SC":"VR-爪兽","JA":""},
       "Config": {"Item":false,"Dino":true,"Default_Hash":""}
     },
     {
@@ -62786,7 +62756,7 @@
     {
       "NamespaceHash": "Content::2804730555",
       "Source": "VR Pulmonoscorpius",
-      "Trans": {"SC":"VR 肺蝎","JA":""},
+      "Trans": {"SC":"VR-肺蝎","JA":""},
       "Config": {"Item":false,"Dino":true,"Default_Hash":""}
     },
     {
@@ -63173,19 +63143,19 @@
     {
       "NamespaceHash": "Content::1631504291",
       "Source": "VR Astrodelphis",
-      "Trans": {"SC":"VR 星辰海豚","JA":""},
+      "Trans": {"SC":"VR-星辰海豚","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "Content::2909423119",
       "Source": "VR Astrodelphis Pair Summon",
-      "Trans": {"SC":"召唤一对VR 星辰海豚","JA":""},
+      "Trans": {"SC":"召唤一对VR-星辰海豚","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "Content::257630633",
       "Source": "VR Astrodephis Pair",
-      "Trans": {"SC":"一对VR 星辰海豚","JA":""},
+      "Trans": {"SC":"一对VR-星辰海豚","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -63209,8 +63179,7 @@
     {
       "NamespaceHash": "Content::988418302",
       "Source": "VR Titanoboa",
-      "Trans": {"SC":"VR 泰坦蚺","JA":""},
-      //蟒是字库缺失的妥协
+      "Trans": {"SC":"VR-泰坦蚺","JA":""},
       "Config": {"Item":false,"Dino":true,"Default_Hash":""}
     },
     {
@@ -63246,13 +63215,13 @@
     {
       "NamespaceHash": "Content::81356559",
       "Source": "VR Karkinos",
-      "Trans": {"SC":"VR 巨蟹","JA":""},
+      "Trans": {"SC":"VR-巨蟹","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "Content::3071768287",
       "Source": "VR Karkinos Summon",
-      "Trans": {"SC":"召唤VR 巨蟹","JA":""},
+      "Trans": {"SC":"召唤VR-巨蟹","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {

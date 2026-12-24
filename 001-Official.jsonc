@@ -1,6 +1,396 @@
 {
   "Official": [
     {
+      "NamespaceHash": "327B85CA42016BAAF9B2419446ECF34F", //Game/ASA/UI/SkillTree/UI_SkillTreeMenu · DragSkillText
+      "Source": "Drag a skill to your hotbar to equip it.",
+      "Trans": {"SC":"将技能拖至快捷栏来装备","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":"1739159378"}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::3054121459",
+      "Source": "Complete Milestones to earn skill points, which can be used on the Skill Tree. Spending skill points required owning Lost Colony Expansion Pass.\r\n",
+      "Trans": {"SC":"成就任务达成后可获得技能点, 你可以使用这些技能点来逐步解锁你想要的技能。但需拥有“失落之地”才能解锁技能。","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::1739159378",
+      "Source": "Drag a skill to your hotbar to equip it.",
+      "Trans": {"SC":"将技能拖至快捷栏来装备","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Globals::3134403543",
+      "Source": "Tame the legends and sail across the skies! Guided by echoes of a lost dragonrider order, you awaken in a cloudbound paradise of floating islands. Build and customize giant airships, bond with powerful dragons and develop their skills, get creative with experimental alchemy, and confront the Stone Army's ruthless armada across a vast fantasy world in this epic new aerial saga!",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "2B9330A542A181673D27E48A9F6DD751",
+      "Source": "Charged",
+      "Trans": {"SC":"已充能","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":"2281052626"}
+    },
+    {
+      "NamespaceHash": "81E9CED34C47C30AF34744957BB5DDB3",
+      "Source": "ShutdownWarning",
+      "Trans": {"SC":"即将停歇","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":"3664634921"}
+    },
+    {
+      "NamespaceHash": "670416794DA125A01E4B1CAFCC065BF8",
+      "Source": "Shutdown",
+      "Trans": {"SC":"停歇中","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":"3941703292"}
+    },
+    {
+      "NamespaceHash": "549FC54A41E57F0A6DF24C9EF143195D",
+      "Source": "ShutdownEnding",
+      "Trans": {"SC":"即将恢复","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":"3093947797"}
+    },
+    {
+      "NamespaceHash": "Content::2187713204",
+      "Source": "Island Charged",
+      "Trans": {"SC":"岛屿已充能","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1449223788",
+      "Source": "Shutting Down",
+      "Trans": {"SC":"即将停歇","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::277751260",
+      "Source": "Charge Incoming",
+      "Trans": {"SC":"即将充能","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::2819769982",
+      "Source": "Set Surprise Text (One-Time-Only)",
+      "Trans": {"SC":"设置惊喜留言 (仅一次)","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Globals::3699668379", //没有本地化
+      "Source": "<RichColor Color=\"0.85, 0.15, 0.25, 1\">%s uploaded a %s: %s</>",
+      "Trans": {"SC":"<RichColor Color=\"0.85, 0.15, 0.25, 1\">%s 上传了一只 %s: %s</>","JA":""},
+      "Config": {"Item":false,"Dino":false,"Server":true,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Globals::2721328604", //没有本地化
+      "Source": "<RichColor Color=\"1, 0, 0, 1\">'%s' succumbed to the %s at %s!</>",
+      "Trans": {"SC":"<RichColor Color=\"1, 0, 0, 1\">'%s' 死于 %s 位于 %s!</>","JA":""},
+      "Config": {"Item":false,"Dino":false,"Server":true,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Globals::29722361", //没有本地化
+      "Source": "<RichColor Color=\"0.45, 0.85, 0.55, 1\">%s downloaded a dino: %s</>",
+      "Trans": {"SC":"<RichColor Color=\"0.45, 0.85, 0.55, 1\">%s 下载了一只: %s</>","JA":""},
+      "Config": {"Item":false,"Dino":false,"Server":true,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::835249147", //buffname
+      "Source": "Outside",
+      "Trans": {"SC":"界外","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3448029361",
+      "Source": "You're outside the active arena area!",
+      "Trans": {"SC":"你已超出竞技场的有效范围!","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Globals::1194526322", //没有本地化
+      "Source": "Cannot Upload, You cannot transfer until current Hexagons are recorded.",
+      "Trans": {"SC":"无法上传! 请等待当前六角币记录完成后再进行传送.","JA":""},
+      "Config": {"Item":false,"Dino":false,"Server":true,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Globals::3947073891", //没有本地化
+      "Source": "Cannot Upload, Too many items in inventory. You cannot transfer with more than a maximum of 300 items. You have %d items.",
+      "Trans": {"SC":"物品栏中的物品过多导致无法上传! 传送时携带的物品不得超过%d/300.","JA":""},
+      "Config": {"Item":false,"Dino":false,"Server":true,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3883397548", //dino
+      "Source": "Jolly Stone Army Airship",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::220963956",
+      "Source": "Cookie Emote",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::83907359",
+      "Source": "Consume this to permanently unlock the \"Cookie\" emote.",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3897648430",
+      "Source": "Gingerbread Shotgun",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1480258442",
+      "Source": "A pump-action shotgun baked from gingerbread, with a chocolate barrel and candy trim.",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3772341258",
+      "Source": "Peppermint Hatchet",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3196025654",
+      "Source": "You can use this to skin the appearance of a metal or stone hatchet into a peppermint hatchet.",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3288851940",
+      "Source": "Peppermint Pickaxe",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::333761752",
+      "Source": "You can use this to skin the appearance of a metal or stone pickaxe into a peppermint pickaxe.",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::302873664",
+      "Source": "Gingerbread Longneck Rifle",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3093794686",
+      "Source": "A long-barreled rifle baked from gingerbread and finished with icing and candy trim.",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::247697730",
+      "Source": "Gingerbread Sword",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::4226141746",
+      "Source": "You can use this to skin the appearance of a Sword into a sword baked from gingerbread, with a frosted blade and a candy-studded hilt.",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3936892536",
+      "Source": "Peppermint Shield",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2149570271",
+      "Source": "A round shield made like a big peppermint swirl, with a chocolate rim.",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3139699662",
+      "Source": "Gingerbread Cookie Wall Lights",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1944696972",
+      "Source": "Gingerbread Chem Bench",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2565155272",
+      "Source": "Give your Chem Bench a candy-and-gingerbread makeover—sweeten every room!",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::334165918",
+      "Source": "Gingerbread Fabricator",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3496049033",
+      "Source": "Give your Fabricator a candy-and-gingerbread makeover—sweeten every room!",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1320312866",
+      "Source": "Gingerbread Feeding Trough",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2221633848",
+      "Source": "Give your Feeding Trough a candy-and-gingerbread makeover—sweeten every room!",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3348584530",
+      "Source": "Gingerbread Fireplace",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3111056683",
+      "Source": "Give your Fireplace a candy-and-gingerbread makeover—sweeten every room!",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1324089233",
+      "Source": "Gingerbread Forge",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3547093222",
+      "Source": "Give your Forge a candy-and-gingerbread makeover—sweeten every room!",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1640236699",
+      "Source": "Gingerbread Refrigerator",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::95426750",
+      "Source": "Give your Refrigerator a candy-and-gingerbread makeover—sweeten every room!",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2567545406",
+      "Source": "Gingerbread Grill",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1944946832",
+      "Source": "Give your Grill a candy-and-gingerbread makeover—sweeten every room!",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::957135778",
+      "Source": "Gingerbread Replicator",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1405726925",
+      "Source": "Give your Tek Replicator a candy-and-gingerbread makeover—sweeten every room!",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2701134241",
+      "Source": "Gingerbread Smithy",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::139108435",
+      "Source": "Give your Smithy a candy-and-gingerbread makeover—sweeten every room!",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2385384671",
+      "Source": "Reindeer Onesie",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3102983635",
+      "Source": "This will override your shirt, pants, glove, and boot skins, acting as a full-body costume to dress you as a reindeer. \r\n\r\nShould always be set on Torso Armor.",
+      "Trans": {"SC":"","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3360489300",
+      "Source": "Red-Nosed Umbra Chibi",
+      "Trans": {"SC":"袖珍-红鼻子幽影仔","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::377746200",
+      "Source": "Chibi-Umbra",
+      "Trans": {"SC":"袖珍-幽影仔","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2472723265",
+      "Source": "Chibi-Ossidon",
+      "Trans": {"SC":"袖珍-奥西顿","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3109444462",
+      "Source": "Chibi-Burrowbuck",
+      "Trans": {"SC":"袖珍-穴角兔","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3007847206",
+      "Source": "Chibi-Holiday Cat",
+      "Trans": {"SC":"袖珍-圣诞猫","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2981490957",
+      "Source": "Chibi-Cat",
+      "Trans": {"SC":"袖珍-猫","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2407178580",
+      "Source": "Hold {AltFire}",
+      "Trans": {"SC":"按 {AltFire}","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::838965898",
+      "Source": "Drathorak Flag",
+      "Trans": {"SC":"德拉索拉克旗帜","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2945087072",
+      "Source": "This flag is proof that you have defeated Drathorak.",
+      "Trans": {"SC":"这面旗帜证明你已经打败了德拉索拉克。","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::4001997562",
+      "Source": "Drathorak Trophy",
+      "Trans": {"SC":"德拉索拉克战利品","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
       "NamespaceHash": "GraphLiteral::3386948119", //没有本地化
       "Source": "Select a destination, then confirm. Charge time: 60 seconds.",
       "Trans": {"SC":"选择目的地并确认 充能需: 60秒.","JA":""},
@@ -6646,7 +7036,7 @@
     {
       "NamespaceHash": "Content::3348207390",
       "Source": "Zuffin Egg",
-      "Trans": {"SC":"晶毒双首龙蛋","JA":""},
+      "Trans": {"SC":"棘弹龙蛋","JA":""},
       "Config": {"Item":true,"Dino":false,"Default_Hash":""}
     },
     {
@@ -10081,13 +10471,13 @@
     {
       "NamespaceHash": "GraphLiteral::694334886",
       "Source": "Complete Milestones to earn skill points, which can be used on the Skill Tree. Spending skill points required owning Dragontopia.",
-      "Trans": {"SC":"成就任务达成后可获得技能点, 你可以使用这些技能点来逐步解锁你想要的技能, 但解锁技能需要获取 “龙之国度” 扩展包","JA":""},
+      "Trans": {"SC":"成就任务达成后可获得技能点, 你可以使用这些技能点来逐步解锁你想要的技能。但需拥有“龙之国度”才能解锁技能。","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "GraphLiteral::3405705238",
       "Source": "Complete Milestones to earn skill points, which can be used on the Skill Tree. Spending skill points required owning Tides of Fortune.",
-      "Trans": {"SC":"成就任务达成后可获得技能点, 你可以使用这些技能点来逐步解锁你想要的技能, 但解锁技能需要获取 “命运之潮” 扩展包","JA":""},
+      "Trans": {"SC":"成就任务达成后可获得技能点, 你可以使用这些技能点来逐步解锁你想要的技能。但需拥有“命运之潮”才能解锁技能。","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -10547,8 +10937,8 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::2968088691",
-      "Source": "YYou must own {0} use this ability.",
+      "NamespaceHash": "Globals::2697357656",
+      "Source": "You must own {0} use this ability.",
       "Trans": {"SC":"你必须拥有 {0} 才能使用这项能力","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
@@ -16779,12 +17169,6 @@
       "Trans": {"SC":"模板规划建筑","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
-    //{
-    //  "NamespaceHash": "Globals::1782234725", //这个应该是bug捏, key值是CLUB ARK
-    //  "Source": "ASTRAEOS",
-    //  "Trans": {"SC":"星耀2","JA":""},
-    //  "Config": {"Item":false,"Dino":false,"Default_Hash":"3352939514"}
-    //},
     {
       "NamespaceHash": "GraphLiteral::3508089698",
       "Source": "Text Chat Bubbles",
@@ -16870,8 +17254,8 @@
     //  "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     //},
     {
-      "NamespaceHash": "Content::709013203",
-      "Source": "YYou must own Fantastic Tames: Season 1 use this ability.",
+      "NamespaceHash": "Content::468185738",
+      "Source": "You must own Fantastic Tames: Season 1 use this ability.",
       "Trans": {"SC":"你必须拥有 奇幻驯兽: 第一季 才能使用这项能力","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
@@ -16881,12 +17265,18 @@
     //  "Trans": {"SC":"你必须拥有 “失落之地” 才能解锁该内容, 是否需要前往商店?","JA":""},
     //  "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     //},
-    //{
-    //  "NamespaceHash": "Content::3716545345",
-    //  "Source": "ARK: Fantastic Tames - Season 1",
-    //  "Trans": {"SC":"方舟: 奇幻驯兽 - 第一季","JA":""},
-    //  "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    //},
+    {
+      "NamespaceHash": "GraphLiteral::3716545345", //2B8300174AD3F88A3D9CF686F471C438
+      "Source": "ARK: Fantastic Tames - Season 1",
+      "Trans": {"SC":"方舟: 奇幻驯兽 - 第一季","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3716545345",
+      "Source": "ARK: Fantastic Tames - Season 1",
+      "Trans": {"SC":"方舟: 奇幻驯兽 - 第一季","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
     {
       "NamespaceHash": "GraphLiteral::3882926685",
       "Source": "Recently Damaged, Auto Repair In: ",
@@ -28132,7 +28522,13 @@
       "Config": {"Item":true,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Content::260156776",
+      "NamespaceHash": "Content::3059685117",
+      "Source": "You can use this to skin the appearance of Ghillie gloves. Provides a festive look!  ",
+      "Trans": {"SC":"你可以用这个来更换吉利手套的外观皮肤。提供节日风格!","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::260156776", //old
       "Source": "You can use this to skin the appearance of Ghillie gloves. Provides a festie look!  ",
       "Trans": {"SC":"你可以用这个来更换吉利手套的外观皮肤。提供节日风格!","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
@@ -29303,7 +29699,7 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Content::2789733207",
+      "NamespaceHash": "GraphLiteral::2789733207",
       "Source": "When harvesting a Resouce node with a tool, you have a {Chance} chance to turn that node gold. Gold nodes have increased Health, and can be harvested for more Resources.",
       "Trans": {"SC":"在使用工具采集资源时, 你有 {Chance}% 的几率将该资源变为金色资源, 金色资源拥有更高的耐久, 并且能开采出更多资源。","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
@@ -39189,13 +39585,6 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":"3587122804"}
     },
     {
-      "NamespaceHash": "Globals::1739159378",
-      "Source": "Drag a skill to your hotbar to equip it.",
-      "Trans": {"SC":"将技能拖至快捷栏来装备","JA":""},
-      //标记-去掉句号这样看起来舒服一些
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "GraphLiteral::2147200166",
       "Source": "Reward:",
       "Trans": {"SC":"奖励:","JA":""},
@@ -39294,7 +39683,7 @@
     {
       "NamespaceHash": "GraphLiteral::1357654228",
       "Source": "Complete Milestones to earn skill points, which can be used on the Skill Tree. Spending skill points required owning Lost Colony Expansion Pass.",
-      "Trans": {"SC":"成就任务达成后可获得技能点, 你可以使用这些技能点来逐步解锁你想要的技能, 但解锁技能需要获取 “失落之地” 扩展包","JA":""},
+      "Trans": {"SC":"成就任务达成后可获得技能点, 你可以使用这些技能点来逐步解锁你想要的技能。但需拥有“失落之地”才能解锁技能。","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -54496,7 +54885,7 @@
     {
       "NamespaceHash": "Content::4194936079",
       "Source": "Teeny Tiny Titano",
-      "Trans": {"SC":"小型泰坦龙","JA":""},
+      "Trans": {"SC":"小型-泰坦龙","JA":""},
       "Config": {"Item":true,"Dino":false,"Default_Hash":""}
     },
     {
@@ -55853,7 +56242,7 @@
     {
       "NamespaceHash": "0A47B0D64A2F2FCD726A21A60137D398",
       "Source": "EQUIPMENT",
-      "Trans": {"SC":"装备&鞍","JA":""},
+      "Trans": {"SC":"装备&鞍具","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":"1267949645"}
       //创建
     },
@@ -60128,13 +60517,6 @@
       "Trans": {"SC":"低温舱部署限制剩余","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
-    //{
-    //  "NamespaceHash": "Globals::1804660999",
-    //  "Source": "Searching for sessions...",
-    //  //搜索服务器
-    //  "Trans": {"SC":"搜索游戏...","JA":""},
-    //  "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    //},
     {
       "NamespaceHash": "GraphLiteral::3269776780",
       "Source": "Verifying Mods...",
@@ -64777,7 +65159,7 @@
       "NamespaceHash": "GraphLiteral::1272525555",
       "Source": "Cannot Dig Into This Surface",
       "Trans": {"SC":"无法挖掘此表面","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+      "Config": {"Item":false,"Dino":false,"Server":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "Content::2110194140",
@@ -77396,7 +77778,7 @@
     {
       "NamespaceHash": "GraphLiteral::3848988023",
       "Source": "Mod Highlights",
-      "Trans": {"SC":"精彩模组","JA":""},
+      "Trans": {"SC":"精选模组","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -81944,8 +82326,14 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     }
   ],
-  //全局文本 - 2026-12-22 18:02:43
+  //全局文本 - 2026-12-24 01:36:26
   "AsaGlobalsText": [
+    {
+      "NamespaceHash": "Globals::3970734283",
+      "Source": "Activate this Watchtower to fast travel. Staying too long causes damage.",
+      "Trans": {"SC":"激活此瞭望塔即可快速旅行. 停留过久会受到伤害.","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
     {
       "NamespaceHash": "Globals::2957548618", //药剂台制作
       "Source": "Repeat",
@@ -83821,7 +84209,7 @@
     {
       "NamespaceHash": "Globals::1156551333",
       "Source": "Powered",
-      "Trans": {"SC":"已供电","JA":""},
+      "Trans": {"SC":"已供能","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -85264,12 +85652,12 @@
       "Trans": {"SC":"重生冷却时间: %s","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
-    //{
-    //  "NamespaceHash": "Globals::1782234725",
-    //  "Source": "CLUB ARK",
-    //  "Trans": {"SC":"方舟俱乐部","JA":""},
-    //  "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    //},
+    {
+      "NamespaceHash": "Globals::1782234725",
+      "Source": "CLUB ARK",
+      "Trans": {"SC":"方舟俱乐部","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
     {
       "NamespaceHash": "Globals::1786106972",
       "Source": "Extinction",
@@ -85308,9 +85696,9 @@
     },
     {
       "NamespaceHash": "Globals::1804660999",
-      "Source": "Searching for session...",
+      "Source": "Searching for sessions...",
       "Trans": {"SC":"搜索游戏...","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":"4081115225"}
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "Globals::1805828950",
@@ -87776,7 +88164,7 @@
       "NamespaceHash": "Globals::2728066940",
       "Source": "an",
       "Trans": {"SC":"一只","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+      "Config": {"Item":false,"Dino":false,"Server":true,"Default_Hash":""}
     },
     {
       "NamespaceHash": "Globals::2728433769",
@@ -87806,7 +88194,7 @@
       "NamespaceHash": "Globals::2732478330",
       "Source": "a",
       "Trans": {"SC":"一只","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+      "Config": {"Item":false,"Dino":false,"Server":true,"Default_Hash":""}
     },
     {
       "NamespaceHash": "Globals::2735418910",
@@ -87932,6 +88320,12 @@
       "NamespaceHash": "Globals::2777604063",
       "Source": " Dermis",
       "Trans": {"SC":" 标本","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2961228214",
+      "Source": "Dermis",
+      "Trans": {"SC":"标本","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -90394,7 +90788,7 @@
     {
       "NamespaceHash": "Globals::3807161692",
       "Source": "You can't transfer this item now. Check the inventory.",
-      "Trans": {"SC":"目前无法转移此物品。请检查物品栏。","JA":""},
+      "Trans": {"SC":"目前无法转移此物品. 请检查物品栏.","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":"4201758587"}
     },
     {
@@ -92347,12 +92741,6 @@
       "Trans": {"SC":" 畸变序幕\n","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
-    {
-      "NamespaceHash": "GraphLiteral::1605565083",
-      "Source": "Taming Effectiveness: %.1f %%\n(+%i Lvl)",
-      "Trans": {"SC":"驯养有效性: %.1f %%\n(+%i 等级)","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
     //{
     //  "NamespaceHash": "Globals::697251031",
     //  "Source": "Taming Effectiveness: %.1f %%\n(+%i Lvl)",
@@ -93633,7 +94021,7 @@
       "NamespaceHash": "GraphLiteral::2707310967", //Globals::StopForInstallingModsMessage
       "Source": "The game is currently installing and updating mods that are in your active mods list. \nStarting the game now could result in loss of items, structures, creatures, and progress. \nAre you sure you want to continue?",
       "Trans": {"SC":"游戏正在安装和更新已启用模组列表中的模组。\n现在开始游戏可能导致物品、建筑、生物及进度丢失。\n确定继续吗?","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":"2707310967"}
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "GraphLiteral::1663699211", //Globals::StopForInstallingModsMessage
@@ -93642,7 +94030,7 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":"1663699211"}
     },
     {
-      "NamespaceHash": "GraphLiteral::285529892", //Globals::StopForInstallingModsMessage
+      "NamespaceHash": "GraphLiteral::StopForInstallingModsMessage", //Globals::StopForInstallingModsMessage
       "Source": "WARNING: Mod Data Loss",
       "Trans": {"SC":"警告: 模组数据丢失","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":"285529892"}
@@ -105393,6 +105781,42 @@
     //  "Source": "Increases the range of the Dragon Horn 'Get Me' command. Multiplier: {GetMeDistanceMultiplier}",
     //  "Trans": {"SC":"提高龙之号角 “来接我” 指令的作用范围。倍率: {GetMeDistanceMultiplier}","JA":""},
     //  "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    //},
+    {
+      "NamespaceHash": "GraphLiteral::1749449754",
+      "Source": "Distance Increase",
+      "Trans": {"SC":"距离增加","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    //{
+    //  "NamespaceHash": "A430A0DF4E96EF99707C20A2A4308A5E", //Game/Dragontopia/SkillTree/Skills/UmbraLumina/DT_Skills_Dragontopia_UmbraLumina · DT_Skills_Dragontopia_UmbraLumina
+    //  "Source": "Distance Increase",
+    //  "Trans": {"SC":"距离增加","JA":""},
+    //  "Config": {"Item":false,"Dino":false,"Default_Hash":"1749449754"}
+    //},
+    //{
+    //  "NamespaceHash": "2AB89B7C46CD14146EA63F91A1551A6B", //Game/Dragontopia/SkillTree/Skills/Qilin/DT_Skills_Dragontopia_Qilin · DT_Skills_Dragontopia_Qilin
+    //  "Source": "Distance Increase",
+    //  "Trans": {"SC":"距离增加","JA":""},
+    //  "Config": {"Item":false,"Dino":false,"Default_Hash":"1749449754"}
+    //},
+    //{
+    //  "NamespaceHash": "CC070E25433D130791E2E4B2A7F60C0E", //Game/Dragontopia/SkillTree/Skills/Hydra/DT_Skills_Dragontopia_Hydra · DT_Skills_Dragontopia_Hydra
+    //  "Source": "Distance Increase",
+    //  "Trans": {"SC":"距离增加","JA":""},
+    //  "Config": {"Item":false,"Dino":false,"Default_Hash":"1749449754"}
+    //},
+    //{
+    //  "NamespaceHash": "DC45B8F64302A766D32EBCADB6E0262A", //Game/Dragontopia/SkillTree/Skills/Gargantar/DT_Skills_Dragontopia_Gargantar · DT_Skills_Dragontopia_Gargantar
+    //  "Source": "Distance Increase",
+    //  "Trans": {"SC":"距离增加","JA":""},
+    //  "Config": {"Item":false,"Dino":false,"Default_Hash":"1749449754"}
+    //},
+    //{
+    //  "NamespaceHash": "ABBC79094F7333084286FC916ADCA5A2", //Game/Dragontopia/SkillTree/Skills/Classic/DT_Skills_Dragontopia_Classic · DT_Skills_Dragontopia_Classic
+    //  "Source": "Distance Increase",
+    //  "Trans": {"SC":"距离增加","JA":""},
+    //  "Config": {"Item":false,"Dino":false,"Default_Hash":"1749449754"}
     //},
     {
       "NamespaceHash": "DT_Skills_Dragontopia_UmbraLumina::689286790", //NEW
