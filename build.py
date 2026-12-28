@@ -30,6 +30,10 @@ def source_crc(source):
     return zlib.crc32(data)
 
 
+def expand(text):
+    return text.replace('<#RN#>', '\r\n').replace('<#N#>', '\n').replace('<#T#>', '\t')
+
+
 def bilingual(text, source, config):
     original = source.strip()
     if not original or original in text:
@@ -57,8 +61,16 @@ def translations():
                 if not key or not isinstance(text, str):
                     raise ValueError(f'{path}:{name} invalid translation')
                 explicit = row.get('Config', {}).get('Default_Hash')
-                crc = int(explicit) if explicit not in ('', None) else source_crc(row['Source'])
-                groups[namespace][key] = (crc, bilingual(text, row['Source'], row.get('Config', {})))
+                source = expand(row['Source'])
+                # ARK's numeric text IDs carry the source CRC unless the table
+                # supplies a different one. Named/GUID entries use the original text.
+                if explicit not in ('', None):
+                    crc = int(explicit)
+                elif key.isdecimal() and int(key) <= 0xffffffff:
+                    crc = int(key)
+                else:
+                    crc = source_crc(source)
+                groups[namespace][key] = (crc, bilingual(expand(text), source, row.get('Config', {})))
     return groups
 
 
