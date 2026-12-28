@@ -1,4 +1,4 @@
-name: ASA Chinese text patch
+name: ASA Chinese patch
 on:
   push:
     branches: [main]
@@ -16,30 +16,19 @@ jobs:
         with:
           persist-credentials: false
       - run: python3 -m unittest -v
-      - run: python3 build.py
-      - name: Check patch with repak
+      - name: Build and verify complete patch
         run: |
           curl -fsSL --retry 3 https://github.com/trumank/repak/releases/download/v0.2.3/repak_cli-x86_64-unknown-linux-gnu.tar.xz -o /tmp/repak.tar.xz
           echo '933bdb8e26f34e8fd70ea50201efca39df041de58aa83b1cd6eb83da124a2046  /tmp/repak.tar.xz' | sha256sum -c
           mkdir /tmp/repak-bin
           tar -xf /tmp/repak.tar.xz -C /tmp/repak-bin
           repak=$(find /tmp/repak-bin -type f -name repak -print -quit)
-          "$repak" info ASA-zh.pak
-          "$repak" unpack ASA-zh.pak -o /tmp/verify
-          cmp /tmp/verify/ShooterGame/Content/Localization/ShooterGame/zh/ShooterGame.locres <(python3 -c 'import build,sys; sys.stdout.buffer.write(build.locres(build.translations()))')
-          python3 fonts.py /tmp/font-input
-          "$repak" pack --version V11 --path-hash-seed 0 --compression Zlib /tmp/font-input ASA-fonts.pak
-          "$repak" unpack ASA-fonts.pak -o /tmp/font-verify
-          diff -qr /tmp/font-input /tmp/font-verify
-          cp /tmp/font-input/OFL-NotoSansSC.txt .
-          sha256sum ASA-zh.pak ASA-fonts.pak
+          python3 package_patch.py "$repak" dist
       - uses: actions/upload-artifact@v4
         with:
           name: ASA-zh
-          path: |
-            ASA-zh.pak
-            ASA-fonts.pak
-            OFL-NotoSansSC.txt
+          path: dist/
+          compression-level: 0
           if-no-files-found: error
   publish:
     if: github.event_name == 'release' || (github.event_name == 'push' && startsWith(github.ref, 'refs/tags/v'))
@@ -52,13 +41,14 @@ jobs:
       - uses: actions/download-artifact@v4
         with:
           name: ASA-zh
+          path: dist
       - env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
           TAG: ${{ github.ref_name }}
         run: |
           if gh release view "$TAG" >/dev/null 2>&1; then
-            gh release upload "$TAG" ASA-zh.pak ASA-fonts.pak OFL-NotoSansSC.txt --clobber
+            gh release upload "$TAG" dist/* --clobber
           else
-            gh release create "$TAG" ASA-zh.pak ASA-fonts.pak OFL-NotoSansSC.txt --verify-tag --title "$TAG" --notes 'ASA 简体中文文本补丁（游戏和模组，物品与生物中英双语）。译文来自 IAMQHQQ/ASA-Translation 社区。可选界面字体包使用 Noto Sans SC（SIL OFL 1.1）。'
+            gh release create "$TAG" dist/* --verify-tag --title "ASA 中英双语汉化包 $TAG（客户端与服务端）" --notes '专用服务器仅下载 ShooterGame-WindowsServer_ArkFGF_P.pak，停服后放入服务端 ShooterGame/Content/Paks，使用 -culture=zh 启动。玩家客户端下载 ASA-zh.zip，解压后将同名的 .pak、.ucas 和 .utoc 一起放入 ShooterGame/Content/Paks。包含游戏和模组中文、物品与生物双语、引擎文本、界面及离线字体。译文与配套资源来自凄海千秋及 ASA-Translation 社区，运行时字体使用 Noto Sans SC（SIL OFL 1.1）。'
           fi

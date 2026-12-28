@@ -1,5 +1,4 @@
-"""Build the simplified Chinese text patch using Python 3.11+ (standard library only)."""
-import hashlib
+"""Compile the simplified Chinese localization resource using Python 3.11+ (standard library only)."""
 import json
 import re
 import struct
@@ -98,26 +97,3 @@ def locres(groups):
             entries += fstring(key) + struct.pack('<Ii', crc, index)
     header = MAGIC + struct.pack('<Bq', 1, 25 + len(entries))
     return header + entries + i32(len(pool)) + b''.join(map(fstring, pool))
-
-
-def pak(payload):
-    # One uncompressed FPakEntry, repeated in the legacy index. Pak v8B has
-    # five empty compression method slots and no path hash or encryption.
-    size = len(payload)
-    entry = struct.pack('<qqqI20sBI', 0, size, size, 0, hashlib.sha1(payload).digest(), 0, 0)
-    index = fstring('../../../') + i32(1) + fstring(TARGET) + entry
-    footer = struct.pack('<17xIIqq20s160x', 0x5A6F12E1, 8, len(entry) + size,
-                         len(index), hashlib.sha1(index).digest())
-    return entry + payload + index + footer
-
-
-if __name__ == '__main__':
-    data = translations()
-    count = sum(map(len, data.values()))
-    if count < 10000 or not data.get('Content') or not data.get('GraphLiteral'):
-        raise ValueError('Incomplete translation tree')
-    result = pak(locres(data))
-    output = ROOT / 'ASA-zh.pak'
-    output.write_bytes(result)
-    print(f'{count} translations, {len(data)} namespaces, {len(result)} bytes')
-    print(hashlib.sha256(result).hexdigest(), output.name)
