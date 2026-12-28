@@ -1,0 +1,11 @@
+# ASA 简体中文文本补丁
+
+翻译来自 [IAMQHQQ/ASA-Translation](https://github.com/IAMQHQQ/ASA-Translation)，感谢凄海千秋、Z.Nzy 和参与翻译的社区成员。[上游补丁说明](https://my.feishu.cn/wiki/ZipZwbSwZipThMkiFrHcibeCn6e)
+
+本仓库把游戏和模组 JSONC 中的非空 SC 译文编译为简体中文 ShooterGame.locres，生成只含文本的 ASA-zh.pak。字体、音频和繁体转换不在构建范围内。使用简体中文启动，先移走其他汉化补丁，保留官方资源。部分服务器生成的文字可能仍显示英文。
+
+## 更新
+
+修改词条后推送 main，Actions 会验证补丁并保留构建产物。发布一个带新标签的正式 GitHub Release 或推送 v 开头的新标签，工作流会将 ASA-zh.pak 附到对应 Release。测试版请在 GitHub 页面用非 v 前缀的新标签创建预发布。
+
+本地用 Python 3.11 或更新版本执行 `python build.py`。
