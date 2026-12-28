@@ -30,6 +30,17 @@ def source_crc(source):
     return zlib.crc32(data)
 
 
+def bilingual(text, source, config):
+    original = source.strip()
+    if not original or original in text:
+        return text
+    if config.get('Item'):
+        return f'{text}[{original}]'
+    if config.get('Dino'):
+        return f'{text}({original})'
+    return text
+
+
 def translations():
     groups = defaultdict(dict)
     for path in sorted(ROOT.rglob('*.jsonc')):
@@ -47,7 +58,7 @@ def translations():
                     raise ValueError(f'{path}:{name} invalid translation')
                 explicit = row.get('Config', {}).get('Default_Hash')
                 crc = int(explicit) if explicit not in ('', None) else source_crc(row['Source'])
-                groups[namespace][key] = (crc, text)
+                groups[namespace][key] = (crc, bilingual(text, row['Source'], row.get('Config', {})))
     return groups
 
 

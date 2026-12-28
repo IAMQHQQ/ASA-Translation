@@ -1,8 +1,8 @@
-# ASA 简体中文文本补丁
+# ASA 简体中文文本补丁（物品与生物中英双语）
 
 翻译来自 [IAMQHQQ/ASA-Translation](https://github.com/IAMQHQQ/ASA-Translation)，感谢凄海千秋、Z.Nzy 和参与翻译的社区成员。[上游补丁说明](https://my.feishu.cn/wiki/ZipZwbSwZipThMkiFrHcibeCn6e)
 
-本仓库把游戏和模组 JSONC 中的非空 SC 译文编译为简体中文 ShooterGame.locres，生成只含文本的 ASA-zh.pak。字体、音频和繁体转换不在构建范围内。使用简体中文启动，先移走其他汉化补丁，保留官方资源。部分服务器生成的文字可能仍显示英文。
+本仓库把游戏和模组 JSONC 中的非空 SC 译文编译为简体中文 ShooterGame.locres，生成只含文本的 ASA-zh.pak。标有 Config.Item 的物品显示为石头[Stone]，标有 Config.Dino 的生物显示为渡渡鸟(Dodo)，界面和描述沿用简体中文。字体、音频和繁体转换不在构建范围内。使用简体中文启动，先移走其他汉化补丁，保留官方资源。部分服务器生成的文字可能仍显示英文。
 
 ## 更新
 

@@ -15,6 +15,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
+      - run: python3 -m unittest -v
       - run: python3 build.py
       - name: Check patch with repak
         run: |
@@ -50,5 +51,5 @@ jobs:
           if gh release view "$TAG" >/dev/null 2>&1; then
             gh release upload "$TAG" ASA-zh.pak --clobber
           else
-            gh release create "$TAG" ASA-zh.pak --verify-tag --title "$TAG" --notes 'ASA 简体中文文本补丁（游戏和模组）。译文来自 IAMQHQQ/ASA-Translation 社区。'
+            gh release create "$TAG" ASA-zh.pak --verify-tag --title "$TAG" --notes 'ASA 简体中文文本补丁（游戏和模组，物品与生物中英双语）。译文来自 IAMQHQQ/ASA-Translation 社区。'
           fi
