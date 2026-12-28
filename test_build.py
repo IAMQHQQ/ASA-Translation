@@ -33,8 +33,7 @@ class PatchTest(unittest.TestCase):
         self.assertFalse(stream.read())
         for ns, key, crc, index in records:
             self.assertEqual(expected[ns][key], (crc, texts[index]))
-        for token in ('<#RN#>', '<#N#>', '<#T#>'):
-            self.assertFalse(any(token in text for text in texts))
+        self.assertFalse(any('<#' in text for text in texts))
         self.assertEqual(build.expand('<#RN#><#N#><#T#>'), '\r\n\n\t')
         self.assertIn('石头[Stone]', texts)
         self.assertIn('渡渡鸟(Dodo)', texts)
