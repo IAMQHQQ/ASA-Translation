@@ -27,10 +27,19 @@ jobs:
           "$repak" info ASA-zh.pak
           "$repak" unpack ASA-zh.pak -o /tmp/verify
           cmp /tmp/verify/ShooterGame/Content/Localization/ShooterGame/zh/ShooterGame.locres <(python3 -c 'import build,sys; sys.stdout.buffer.write(build.locres(build.translations()))')
+          python3 fonts.py /tmp/font-input
+          "$repak" pack --version V11 --path-hash-seed 0 --compression Zlib /tmp/font-input ASA-fonts.pak
+          "$repak" unpack ASA-fonts.pak -o /tmp/font-verify
+          diff -qr /tmp/font-input /tmp/font-verify
+          cp /tmp/font-input/OFL-NotoSansSC.txt .
+          sha256sum ASA-zh.pak ASA-fonts.pak
       - uses: actions/upload-artifact@v4
         with:
           name: ASA-zh
-          path: ASA-zh.pak
+          path: |
+            ASA-zh.pak
+            ASA-fonts.pak
+            OFL-NotoSansSC.txt
           if-no-files-found: error
   publish:
     if: github.event_name == 'release' || (github.event_name == 'push' && startsWith(github.ref, 'refs/tags/v'))
@@ -49,7 +58,7 @@ jobs:
           TAG: ${{ github.ref_name }}
         run: |
           if gh release view "$TAG" >/dev/null 2>&1; then
-            gh release upload "$TAG" ASA-zh.pak --clobber
+            gh release upload "$TAG" ASA-zh.pak ASA-fonts.pak OFL-NotoSansSC.txt --clobber
           else
-            gh release create "$TAG" ASA-zh.pak --verify-tag --title "$TAG" --notes 'ASA 简体中文文本补丁（游戏和模组，物品与生物中英双语）。译文来自 IAMQHQQ/ASA-Translation 社区。'
+            gh release create "$TAG" ASA-zh.pak ASA-fonts.pak OFL-NotoSansSC.txt --verify-tag --title "$TAG" --notes 'ASA 简体中文文本补丁（游戏和模组，物品与生物中英双语）。译文来自 IAMQHQQ/ASA-Translation 社区。可选界面字体包使用 Noto Sans SC（SIL OFL 1.1）。'
           fi
