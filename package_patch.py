@@ -1,5 +1,7 @@
 """Build the Windows client bundle and the text-only dedicated server PAK."""
 import hashlib
+import os
+from compression import zstd
 import shutil
 import struct
 import subprocess
@@ -83,17 +85,55 @@ def manifest(folder):
 
 
 def pack(repak, source, pak):
-    extracted = source.with_name(source.name + '-extracted')
+    extracted = source.with_name(pak.stem + '-extracted')
     subprocess.run([repak, 'pack', '--version', 'V11', '--path-hash-seed', '0',
-                    '--compression', 'Zlib', source, pak], check=True)
+                    '--compression', 'Zlib', source, pak], check=True,
+                   env={**os.environ, 'RAYON_NUM_THREADS': '1'})
     subprocess.run([repak, 'unpack', pak, '-o', extracted], check=True)
     if manifest(source) != manifest(extracted):
         raise ValueError(f'PAK round trip failed: {pak.name}')
 
 
+def compress_part(source, output, name):
+    # Bind the expanded hash and size to the Release asset name.
+    dest = output / f'ASA-{name}-{source.stat().st_size}-{sha(source)}{source.suffix}.zst'
+    param = zstd.CompressionParameter
+    options = {param.compression_level: 6, param.window_log: 27,
+               param.enable_long_distance_matching: 1, param.ldm_min_match: 64,
+               param.ldm_hash_log: 21}
+    data = source.read_bytes()
+    dest.write_bytes(zstd.compress(data, options=options))
+    if zstd.decompress(dest.read_bytes()) != data:
+        raise ValueError(f'Zstd round trip failed: {name}')
+    print(sha(dest), dest.name, dest.stat().st_size)
+
+
+def split_client(repak, source, output):
+    original = manifest(source)
+    words = source.parent / 'words'
+    for lang in LANGUAGES:
+        path = build.TARGET.replace('/zh/', f'/{lang}/')
+        dest = words / path
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        (source / path).rename(dest)
+    if manifest(words) | manifest(source) != original:
+        raise ValueError('Incomplete client resources')
+    for name, folder in [('text', words), ('fonts', source)]:
+        pak = source.parent / (name + '.pak')
+        pack(repak, folder, pak)
+        check = source.parent / (name + '-check.pak')
+        pack(repak, folder, check)
+        if sha(pak) != sha(check):
+            raise ValueError(f'Unstable PAK: {name}')
+        compress_part(pak, output, name)
+    for ext in ('ucas', 'utoc'):
+        compress_part(output / (STEM + '.' + ext), output, ext)
+
+
 def package(repak, output):
     output.mkdir(parents=True, exist_ok=False)
     verify_resources(output / (STEM + '.ucas'))
+    shutil.copyfile(RESOURCES / 'Fonts.utoc', output / (STEM + '.utoc'))
     with tempfile.TemporaryDirectory() as tmp:
         payload = translations()
         server = Path(tmp) / 'server'
@@ -108,8 +148,8 @@ def package(repak, output):
             raise ValueError('Missing client fonts')
         pack(repak, source, output / (STEM + '.pak'))
         shutil.copyfile(source / 'OFL-NotoSansSC.txt', output / 'OFL-NotoSansSC.txt')
-    shutil.copyfile(RESOURCES / 'Fonts.utoc', output / (STEM + '.utoc'))
-    files = sorted(p for p in output.iterdir() if p.name != SERVER)
+        split_client(repak, source, output)
+    files = sorted(p for p in output.iterdir() if p.name != SERVER and p.suffix != '.zst')
     archive = output / 'ASA-zh.zip'
     with ZipFile(archive, 'w') as z:
         for path in files:

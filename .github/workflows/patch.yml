@@ -12,9 +12,12 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.14'
       - run: python3 -m unittest -v
       - name: Build and verify complete patch
         run: |
@@ -24,7 +27,7 @@ jobs:
           tar -xf /tmp/repak.tar.xz -C /tmp/repak-bin
           repak=$(find /tmp/repak-bin -type f -name repak -print -quit)
           python3 package_patch.py "$repak" dist
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: ASA-zh
           path: dist/
@@ -38,7 +41,7 @@ jobs:
       contents: write
     concurrency: asa-patch-${{ github.ref_name }}
     steps:
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v7
         with:
           name: ASA-zh
           path: dist
@@ -50,5 +53,5 @@ jobs:
           if gh release view "$TAG" >/dev/null 2>&1; then
             gh release upload "$TAG" dist/* --clobber
           else
-            gh release create "$TAG" dist/* --verify-tag --title "ASA 中英双语汉化包 $TAG（客户端与服务端）" --notes '专用服务器仅下载 ShooterGame-WindowsServer_ArkFGF_P.pak，停服后放入服务端 ShooterGame/Content/Paks，使用 -culture=zh 启动。玩家客户端下载 ASA-zh.zip，解压后将同名的 .pak、.ucas 和 .utoc 一起放入 ShooterGame/Content/Paks。包含游戏和模组中文、物品与生物双语、引擎文本、界面及离线字体。译文与配套资源来自凄海千秋及 ASA-Translation 社区，运行时字体使用 Noto Sans SC（SIL OFL 1.1）。'
+            gh release create "$TAG" dist/* --verify-tag --title "ASA 中英双语汉化包 $TAG（客户端与服务端）" --notes '专用服务器仅下载 ShooterGame-WindowsServer_ArkFGF_P.pak，停服后放入服务端 ShooterGame/Content/Paks，使用 -culture=zh 启动。玩家客户端下载 ASA-zh.zip，解压后将同名的 .pak、.ucas 和 .utoc 一起放入 ShooterGame/Content/Paks。另提供四个 Zstd 分包供增量更新，手动安装只需 ZIP。包含游戏和模组中文、物品与生物双语、引擎文本、界面及离线字体。译文与配套资源来自凄海千秋及 ASA-Translation 社区，运行时字体使用 Noto Sans SC（SIL OFL 1.1）。'
           fi
