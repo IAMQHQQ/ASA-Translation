@@ -1,0 +1,197 @@
+{
+  "[T.A.C] Bastion Beetle": [
+    {
+      "NamespaceHash": "Content::65341360",
+      "Source": "Bastion Beetle",
+      "Trans": {"SC":"堡垒甲虫","JA":"堡壘甲虫"},
+      "Config": {"Item":false,"Dino":true,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1005264523",
+      "Source": "Beetle Larvae",
+      "Trans": {"SC":"甲虫幼虫","JA":""},
+      "Config": {"Item":false,"Dino":true,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::4141167500",
+      "Source": "Scorched Bastion Beetle",
+      "Trans": {"SC":"焦土堡垒甲虫","JA":"焦土堡壘甲虫"},
+      "Config": {"Item":false,"Dino":true,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::621512458",
+      "Source": "Aberrant Bastion Beetle",
+      "Trans": {"SC":"畸变堡垒甲虫","JA":"畸變堡壘甲虫"},
+      "Config": {"Item":false,"Dino":true,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::409191648",
+      "Source": "Rogue Bastion Beetle",
+      "Trans": {"SC":"游荡堡垒甲虫","JA":"游蕩堡壘甲虫"},
+      "Config": {"Item":false,"Dino":true,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1612823841",
+      "Source": "Arkology Bastion Beetle",
+      "Trans": {"SC":"方舟学堡垒甲虫","JA":"方舟学堡壘甲虫"},
+      "Config": {"Item":false,"Dino":true,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2962894673",
+      "Source": "Female Scorched Bastion Beetle Amber",
+      "Trans": {"SC":"雌性焦土堡垒甲虫琥珀","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1551330365",
+      "Source": "Female Bastion Beetle Amber",
+      "Trans": {"SC":"雌性堡垒甲虫琥珀","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1298010411",
+      "Source": "Male Bastion Beetle Amber",
+      "Trans": {"SC":"雄性堡垒甲虫琥珀","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1584986862",
+      "Source": "Male Scorched Bastion Beetle Amber",
+      "Trans": {"SC":"雄性焦土堡垒甲虫琥珀","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1188992519",
+      "Source": "Male Arkology Bastion Beetle Amber",
+      "Trans": {"SC":"雄性方舟学堡垒甲虫琥珀","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3136114791",
+      "Source": "Male Aberrant Bastion Beetle Amber",
+      "Trans": {"SC":"雄性畸变堡垒甲虫琥珀","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::952883703",
+      "Source": "Feed this to a Beetle Larvae to transform it into a Male Bastion Beetle",
+      "Trans": {"SC":"将此喂给甲虫幼虫，使其转变为雄性堡垒甲虫","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2822521784",
+      "Source": "Female Arkology Bastion Beetle Amber",
+      "Trans": {"SC":"雌性方舟学堡垒甲虫琥珀","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1410303448",
+      "Source": "Female Aberrant Bastion Beetle Amber",
+      "Trans": {"SC":"雌性畸变堡垒甲虫琥珀","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::114634772",
+      "Source": "Feed this to a Beetle Larvae to transform it into a Female Bastion Beetle",
+      "Trans": {"SC":"将此喂给甲虫幼虫，使其转变为雌性堡垒甲虫","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1477325318",
+      "Source": "120mm Bullet",
+      "Trans": {"SC":"120毫米子弹","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2858507640",
+      "Source": "A small but powerful explosive used in the Bastion Breaker Cannon",
+      "Trans": {"SC":"一种用于堡垒破坏者火炮的小型但威力强大的爆炸物","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1709387306",
+      "Source": "Bastion Breaker Cannon",
+      "Trans": {"SC":"堡垒破坏者火炮","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1221027285",
+      "Source": "Equip a Female Bastion Beetle to unlock Bastion Breaker Mode!",
+      "Trans": {"SC":"装备雌性堡垒甲虫以解锁堡垒破坏者模式！","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3201896581",
+      "Source": "Equip a Female Bastion Beetle to unlock Bastion Breaker Mode!<#RN#>Uses 120mm rounds!",
+      "Trans": {"SC":"装备雌性堡垒甲虫以解锁堡垒破坏者模式！<#RN#>使用120毫米炮弹！","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2149930208",
+      "Source": "Bastion Machine Guns",
+      "Trans": {"SC":"堡垒机枪","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::447887688",
+      "Source": "Fertilized Bastion Beetle Egg",
+      "Trans": {"SC":"受精的堡垒甲虫卵","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3102781616",
+      "Source": "Female Bastion Beetle Saddle",
+      "Trans": {"SC":"雌性堡垒甲虫鞍","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3210607849",
+      "Source": "Male Bastion Beetle Saddle",
+      "Trans": {"SC":"雄性堡垒甲虫鞍","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::4084800260",
+      "Source": "Bastion Gunner Mode",
+      "Trans": {"SC":"堡垒炮手模式","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2858873582",
+      "Source": "Hunker",
+      "Trans": {"SC":"蹲伏","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::230730469",
+      "Source": "UpperCut",
+      "Trans": {"SC":"上勾拳","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::719319348",
+      "Source": "Bash",
+      "Trans": {"SC":"猛击","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::4056160619",
+      "Source": "Rifle Bullets",
+      //无效
+      "Trans": {"SC":"步枪子弹","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::255049809",
+      "Source": "Equip a Male Bastion Beetle with this to unlock the Bastion Gunner Mode!<#RN#>Uses Advanced Rifle Bullets!",
+      "Trans": {"SC":"给雄性堡垒甲虫装备此物品以解锁堡垒炮手模式！<#RN#>使用高级步枪子弹！","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2178506998",
+      "Source": "[T.A.C] Bastion Beetle",
+      "Trans": {"SC":"[T.A.C] 堡垒甲虫","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    }
+  ]
+}

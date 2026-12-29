@@ -811,7 +811,7 @@
     {
       "NamespaceHash": "Content::1739906590",
       "Source": "Fertilized Paleo Megaraptor Egg",
-      "Trans": {"SC":"受精的大盗龙蛋","JA":""},
+      "Trans": {"SC":"受精的远古大盗龙蛋","JA":""},
       "Config": {"Item":true,"Dino":false,"Default_Hash":""}
     },
     {

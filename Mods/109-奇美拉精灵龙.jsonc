@@ -1,0 +1,52 @@
+{
+  "Chimatic Drakeling": [
+    {
+      "NamespaceHash": "Content::773252506",
+      "Source": "Chimatic Drakeling",
+      "Trans": {"SC":"奇美拉精灵龙","JA":""},
+      "Config": {"Item":false,"Dino":true,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::4134438682",
+      "Source": "Drakeling Terminal",
+      "Trans": {"SC":"精灵龙终端","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::4085683798",
+      "Source": "Requires electricity to run and element to activate. Used to create a chimera from 4 Drakelings.",
+      "Trans": {"SC":"需要电力才能运行，并需要能量元素来激活。用于使用 4 只精灵龙创造一只奇美拉。","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::1312183774",
+      "Source": "Drakeling Cryopod",
+      "Trans": {"SC":"精灵龙低温舱","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2568572455",
+      "Source": "Chimatic Drakeling Weapon",
+      "Trans": {"SC":"奇美拉精灵龙武器","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::623133996",
+      "Source": "Used to put the Merged Drakeling onto your wrist. Can use its breath attack, grant its buff, and transfer stored experience.",
+      "Trans": {"SC":"用于将融合精灵龙置于你的手腕上。可以使用其吐息攻击，提供其增益效果，并转移已储存的经验值。","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::856003468",
+      "Source": "Merge Drakelings together into an unholy result",
+      "Trans": {"SC":"将幼龙们合并成一个邪恶的产物","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::270471897",
+      "Source": "Abomination",
+      "Trans": {"SC":"憎恶之物","JA":""},
+      "Config": {"Item":false,"Dino":true,"Default_Hash":""}
+    }
+  ]
+}

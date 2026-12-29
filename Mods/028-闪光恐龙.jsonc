@@ -815,6 +815,24 @@
       "Source": "Danger!",
       "Trans": {"SC":"危险！","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":"112799251"}
+    },
+    {
+      "NamespaceHash": "Content::2439262238",
+      "Source": "Shiny Guide",
+      "Trans": {"SC":"闪光指南","JA":""},
+      "Config": {"Item":true,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::2424722478",
+      "Source": "All about Shiny Dinos, their abilities and peculiarities",
+      "Trans": {"SC":"关于闪光恐龙、它们的能力与特性的全部内容","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "Content::3096714249",
+      "Source": "Convert the target dino into a fancy shiny dino!<#RN#><#RN#>Reload to change mode. Right-click to instant-tame.",
+      "Trans": {"SC":"将目标恐龙转化为华丽闪亮的恐龙！<#RN#><#RN#>重新装填以切换模式。右键立即驯服。","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     }
   ]
 }
