@@ -1,12 +1,6 @@
 {
   "Official": [
     {
-      "NamespaceHash": "327B85CA42016BAAF9B2419446ECF34F", //Game/ASA/UI/SkillTree/UI_SkillTreeMenu · DragSkillText
-      "Source": "Drag a skill to your hotbar to equip it.",
-      "Trans": {"SC":"将技能拖至快捷栏来装备","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":"1739159378"}
-    },
-    {
       "NamespaceHash": "GraphLiteral::3054121459",
       "Source": "Complete Milestones to earn skill points, which can be used on the Skill Tree. Spending skill points required owning Lost Colony Expansion Pass.\r\n",
       "Trans": {"SC":"成就任务达成后可获得技能点, 你可以使用这些技能点来逐步解锁你想要的技能。但需拥有“失落之地”才能解锁技能。","JA":""},
@@ -16508,7 +16502,7 @@
     {
       "NamespaceHash": "Content::3432742335",
       "Source": "A decorative Structure for showing off your best catches. Transfer Creatures into it via Fishing Basket, and display them in a beautiful aquatic habitat.",
-      "Trans": {"SC":"用于展示你最佳渔获的装饰性建筑。通过鱼篮将生物转入其中, 并在美丽的水生栖境中展示它们。","JA":""},
+      "Trans": {"SC":"用于展示你最佳渔获的装饰性建筑。通过鱼筐将生物转入其中, 并在美丽的水生栖境中展示它们。","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -33482,344 +33476,6 @@
       "Config": {"Item":true,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "GraphLiteral::1428408713",
-      "Source": "I'm sorry, Meeka...",
-      "Trans": {"SC":"抱歉, 米卡...","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "GraphLiteral::1344610185",
-      "Source": "I hear your voice first thing in the morning, and you sing me to sleep at night.",
-      "Trans": {"SC":"清晨我第一个听到的就是你的声音, 夜晚你唱着歌哄我入睡。","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "GraphLiteral::681040047",
-      "Source": "Are you -- are you my mom?",
-      "Trans": {"SC":"你是 -- 你是我的妈妈么?","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "GraphLiteral::2839535600",
-      "Source": "I'm sorry, Meeka. I'm not.",
-      "Trans": {"SC":"很遗憾, 米卡。我不是。","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "GraphLiteral::3309117000",
-      "Source": "But I did know your mom -- a long, long time ago...",
-      "Trans": {"SC":"但我的确认识你妈妈 -- 在很久很久之前...","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "GraphLiteral::979693699",
-      "Source": "Diana Altaras was so brave, and fierce.",
-      "Trans": {"SC":"戴安娜·阿尔塔拉斯是如此的勇敢和坚毅。","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "GraphLiteral::2300358818",
-      "Source": "But... you’ve been with me for as long as I can remember. Guiding me...",
-      "Trans": {"SC":"但是...从我记事起你就一直陪伴着我。引导着我...","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "GraphLiteral::3116527111",
-      "Source": "In a way, you are like a daughter to me... We share memories, thoughts and feelings.",
-      "Trans": {"SC":"某种程度来说, 你就像是我的女儿...我们共享着记忆、思想和情感。","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "GraphLiteral::968256328",
-      "Source": "You and I are connected to the technology of the ARKs in such a special way.",
-      "Trans": {"SC":"你与我跟方舟技术之间有着如此特别的连接。","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "GraphLiteral::3026084071",
-      "Source": "Wait... You’re Helena Walker -- one of those heroes Dad told me about, from back on Earth!",
-      "Trans": {"SC":"等等...你是海莲娜·沃克 -- 爸爸告诉我的那些英雄之一, 从地球来的!","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "GraphLiteral::4015195739",
-      "Source": "I don’t know that I was a hero. I just did what needed to be done.",
-      "Trans": {"SC":"我不清楚自己算不算英雄。我只是做了该做的事。","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "GraphLiteral::3809034772",
-      "Source": "Sounds exactly like what a hero would say. You saved the world.",
-      "Trans": {"SC":"这听起来完全就是英雄会说的话。你拯救了世界。","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "GraphLiteral::858903325",
-      "Source": "And it took... everything. But I know you have that same strength within you, Meeka.",
-      "Trans": {"SC":"而这牺牲的是...一切。但我知道你内心也拥有同样的力量, 米卡。","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "GraphLiteral::458544711",
-      "Source": "That strength... So, if you're in my head, do you know how I feel?",
-      "Trans": {"SC":"那种力量...既然你在我的脑海里, 你就明白我的感受对吧?","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "GraphLiteral::3081507943",
-      "Source": "Do you know what it’s like... to want someone back with you, more than anything?",
-      "Trans": {"SC":"你知道那种感觉吧...无比地希望某人能够回到你身边对吧?","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "GraphLiteral::3348931041",
-      "Source": "I do. I loved someone once, very much...",
-      "Trans": {"SC":"我知道。我曾深爱过一个人...","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "GraphLiteral::4096250763",
-      "Source": "What was her name?",
-      "Trans": {"SC":"她叫什么名字?","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "GraphLiteral::2032774561",
-      "Source": "See? You do know more than you think.",
-      "Trans": {"SC":"对吧? 你了解的比你想象的要多得多。","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "GraphLiteral::4287164681",
-      "Source": "To her friends, she was Meiyin. But to those who feared her, she was called --",
-      "Trans": {"SC":"朋友们叫她美盈。但那些怕她的人, 则称她为 --","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "GraphLiteral::816914082",
-      "Source": "The Beast Queen! My dad said she was one of the toughest survivors he ever knew.",
-      "Trans": {"SC":"兽林女王! 我爸爸说她是他见过的最顽强的生存者之一。","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "GraphLiteral::3549096883",
-      "Source": "What happened to her?",
-      "Trans": {"SC":"她后来怎么样了?","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "GraphLiteral::672732724",
-      "Source": "I had to... leave her behind.",
-      "Trans": {"SC":"我不得不...把她留在了那里。","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "GraphLiteral::160717614",
-      "Source": "But Meiyin’s story continued, to the far side of the Earth, into frozen wastes shrouded in endless night...",
-      "Trans": {"SC":"但美盈的故事远未结束, 她去了地球的另一端, 进入了被无尽黑夜笼罩的冰冻荒原...","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    //修补————————————————————————————————————————————————————————————————————————————————————————
-    {
-      "NamespaceHash": "GraphLiteral::3073461297",
-      "Source": "Where a small pocket of humanity managed to survive the long Cataclysm,",
-      "Trans": {"SC":"在那里, 一小群人类在漫长的浩劫中幸存了下来,","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "GraphLiteral::4144946798",
-      "Source": "Where a small pocket of humanity managed to survive the long Cataclysm --",
-      "Trans": {"SC":"在那里, 一小群人类在漫长的浩劫中幸存了下来 --","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "GraphLiteral::2181408125",
-      "Source": "Where a small pocket of humanity managed to survive the long Cataclysm...",
-      "Trans": {"SC":"在那里, 一小群人类在漫长的浩劫中幸存了下来...","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    //修补————————————————————————————————————————————————————————————————————————————————————————
-    {
-      "NamespaceHash": "GraphLiteral::3260546511",
-      "Source": "Where a small pocket of humanity managed to survive the long Cataclysm, in a place called Arat Prime.",
-      "Trans": {"SC":"在那里, 一小群人类在漫长的浩劫中幸存了下来,\r\n在一个叫做阿拉特·源域的地方","JA":""}, //标记-中文重复了修复一下游戏的问题
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "GraphLiteral::2981082591",
-      "Source": "In a place called Arat Prime.",
-      "Trans": {"SC":"在一个叫做阿拉特·源域的地方。","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "GraphLiteral::3975828668",
-      "Source": "Arat... Prime? Where the ARKs came from?",
-      "Trans": {"SC":"阿拉特...源域? 方舟就是来自那里吗?","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "GraphLiteral::361874547",
-      "Source": "That’s right. Meiyin traveled there looking for a way back to me, and your mother Diana.",
-      "Trans": {"SC":"说的没错。美盈去那里寻找某种方法想与我重逢, 也包括你母亲戴安娜。","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "GraphLiteral::3827439500",
-      "Source": "But what she found instead --",
-      "Trans": {"SC":"但她找到的却是 --","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "GraphLiteral::4210676391",
-      "Source": "What? What was it? Tell me!",
-      "Trans": {"SC":"什么? 是什么啊? 告诉我!","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "GraphLiteral::3610291215",
-      "Source": "There she found... the stuff of nightmares.",
-      "Trans": {"SC":"在那里她发现了...噩梦般的东西。","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "GraphLiteral::138777939",
-      "Source": "Cloning process complete.",
-      "Trans": {"SC":"克隆完成","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "GraphLiteral::1799787908",
-      "Source": "Survivor, hear my words and awaken.",
-      "Trans": {"SC":"生存者, 聆听我的话语并苏醒吧。","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "GraphLiteral::3271973721",
-      "Source": "It’s been over a thousand years since we last spoke, and I’m communicating with you now from a distant planet...",
-      "Trans": {"SC":"距我们上次交谈已经过了一千多年, 我现在正在一个遥远的星球与你沟通...","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "GraphLiteral::4125887679",
-      "Source": "Because I need your help once more. Yes, you were the one I waited so long for.",
-      "Trans": {"SC":"因为我需要你的再一次帮助。没错, 你就是我等了那么久的人。","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "GraphLiteral::4248247301",
-      "Source": "You completed what I had started.",
-      "Trans": {"SC":"你完成了我未竟的事业。","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "GraphLiteral::2651568661",
-      "Source": "And together, we restored life to an extinct world.",
-      "Trans": {"SC":"我们共同让一个已经寂灭的世界重获生机。","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "GraphLiteral::2568967247",
-      "Source": "But there’s still one place left on Earth where a form of Element still lingers...",
-      "Trans": {"SC":"但地球上还有一个地方, 某种形态的元素仍然残留着...","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "GraphLiteral::1424082842",
-      "Source": "...rendering it impenetrable to the cleansing energies of the Reseed Protocol.",
-      "Trans": {"SC":"...导致“生态重建计划”的净化能量无法浸染其中。","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "GraphLiteral::2519701532",
-      "Source": "This forlorn outpost, where you are now, was once a research colony called Arat Prime...",
-      "Trans": {"SC":"你现在所在的这个荒凉哨站, 曾经是叫做阿拉特·源域的科研基地...","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "GraphLiteral::2968872345",
-      "Source": "...sister facility of Sanctuary, where the technology to store and transmit human consciousness was perfected.",
-      "Trans": {"SC":"...是庇护所的姐妹设施, 在那里存储和传输人类意识的技术臻于完善。","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "GraphLiteral::2663598795",
-      "Source": "There is stored the only remaining archive of humanity's collective minds and bodies.",
-      "Trans": {"SC":"那里储存着人类所共有的, 意识与身躯的唯一备份。","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "GraphLiteral::2766994664",
-      "Source": "The Engram Codex.",
-      "Trans": {"SC":"印痕元码","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "GraphLiteral::2112829062",
-      "Source": "I need you to recover and transmit the Codex -- our shared heritage -- so I can use it to restore balance to my new world.",
-      "Trans": {"SC":"我需要你去取回并传送元码 -- 我们共同的遗产 -- 这样我才能用它来恢复我所处新世界的平衡。","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "GraphLiteral::3714672905",
-      "Source": "You should know that it won’t be easy, because in the thousand years After Reseeding, Arat Prime has become home to --",
-      "Trans": {"SC":"你要清楚这并不容易, 因为在重新播种后的千年里, 阿拉特·源域已经成了 --","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "GraphLiteral::3786062269",
-      "Source": "Quick, he’s here. Brace yourself!",
-      "Trans": {"SC":"快, 他来了。准备迎敌!","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "GraphLiteral::4102744826",
-      "Source": "The Codex provides a feast fit for a king and his family. And I can’t deny myself a taste.",
-      "Trans": {"SC":"元码提供的是一场只有国王和他的家族才配享用的盛宴。而我怎能拒绝品尝这样的诱惑。","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "GraphLiteral::2275109833",
-      "Source": "Very sweet... You are truly a marvelous creation. ",
-      "Trans": {"SC":"真不错啊...你真是个了不起的造物。","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "GraphLiteral::2360543317",
-      "Source": "I wonder... You may yet better serve the family by joining us, rather than feeding us. Yes...",
-      "Trans": {"SC":"我在想...或许你能以加入的方式更好地为家族效力, 而非成为我们的食物。没错...","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "GraphLiteral::471858041",
-      "Source": "You will become one of our kind.",
-      "Trans": {"SC":"你马上就要融入我们了。","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "GraphLiteral::2987836441",
-      "Source": "Drink, and you will know nothing of death or pain ever again --",
-      "Trans": {"SC":"喝下去, 你将从此远离死亡与痛苦 --","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "GraphLiteral::1318501020",
-      "Source": "Argh! What power is this...? Who else is in there with you?",
-      "Trans": {"SC":"呃啊! 这是什么力量...? 你那边还有谁?","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "GraphLiteral::620743368",
-      "Source": "I could only stun him for a moment.",
-      "Trans": {"SC":"我只能让他晕眩一会儿。","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "GraphLiteral::1679189301",
-      "Source": "What are you waiting for, Survivor? Get the hell out of there!",
-      "Trans": {"SC":"还愣着干什么, 生存者? 赶紧逃出这个魔窟!","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
       "NamespaceHash": "5969D7294935805598FA8EAFEAC13A7C",
       "Source": "Ears",
       "Trans": {"SC":"耳朵","JA":""},
@@ -40442,7 +40098,7 @@
     {
       "NamespaceHash": "Content::946198382",
       "Source": "Create Backup Save",
-      "Trans": {"SC":"新建备份保存","JA":""},
+      "Trans": {"SC":"创建备份存档","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -61725,8 +61381,8 @@
     {
       "NamespaceHash": "GraphLiteral::2934202059",
       "Source": "Imprint Refresh!",
-      "Trans": {"SC":"刷新留痕!","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+      "Trans": {"SC":"留痕已刷新!","JA":""},
+      "Config": {"Item":false,"Dino":false,"Server":true,"Default_Hash":""}
     },
     {
       "NamespaceHash": "GraphLiteral::3520853281",
@@ -97346,8 +97002,349 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     }
   ],
-  "LostColonyVoice": [],
-  //失落之地任务 - 2026-07-09 00:51:53
+  //失落之地语音 - 2026-12-30 07:35:38
+  "LostColonyVoice": [
+    //序幕——————————————————————————————————————————————————————————————————————————————————————————
+    {
+      "NamespaceHash": "GraphLiteral::1428408713",
+      "Source": "I'm sorry, Meeka...",
+      "Trans": {"SC":"对不起，米卡...","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::1344610185",
+      "Source": "I hear your voice first thing in the morning, and you sing me to sleep at night.",
+      "Trans": {"SC":"清晨我最先听到的就是你的声音，夜晚你唱着歌哄我入睡","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::681040047",
+      "Source": "Are you -- are you my mom?",
+      "Trans": {"SC":"你是...你是我的妈妈吗?","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::2839535600",
+      "Source": "I'm sorry, Meeka. I'm not.",
+      "Trans": {"SC":"很遗憾，米卡，我不是","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::3309117000",
+      "Source": "But I did know your mom -- a long, long time ago...",
+      "Trans": {"SC":"不过我确实认识你妈妈...很久很久以前...","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::979693699",
+      "Source": "Diana Altaras was so brave, and fierce.",
+      "Trans": {"SC":"戴安娜·阿尔塔拉斯，她是那么勇敢，那么坚毅","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::2300358818",
+      "Source": "But... you’ve been with me for as long as I can remember. Guiding me...",
+      "Trans": {"SC":"但是...从我记事起你就一直陪伴着我，引导着我...","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::3116527111",
+      "Source": "In a way, you are like a daughter to me... We share memories, thoughts and feelings.",
+      "Trans": {"SC":"从某种意义上来说，你就像是我的女儿...我们共享着记忆、思想和情感","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::968256328",
+      "Source": "You and I are connected to the technology of the ARKs in such a special way.",
+      "Trans": {"SC":"你和我都与方舟技术有着非同寻常的联系","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::3026084071",
+      "Source": "Wait... You’re Helena Walker -- one of those heroes Dad told me about, from back on Earth!",
+      "Trans": {"SC":"等等...你是海莲娜·沃克 -- 爸爸跟我提过的英雄之一，你们来自地球!","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::4015195739",
+      "Source": "I don’t know that I was a hero. I just did what needed to be done.",
+      "Trans": {"SC":"我不知道自己算不算英雄，我只是做了我该做的事","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::3809034772",
+      "Source": "Sounds exactly like what a hero would say. You saved the world.",
+      "Trans": {"SC":"这分明就是英雄才会说的话，你可是拯救了世界","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::858903325",
+      "Source": "And it took... everything. But I know you have that same strength within you, Meeka.",
+      "Trans": {"SC":"而为此付出的代价是...一切，但我知道你的内心也有着同样的力量，米卡","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::458544711",
+      "Source": "That strength... So, if you're in my head, do you know how I feel?",
+      "Trans": {"SC":"那种力量...既然你在我的脑海里，那你也能明白我的感受吧?","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::3081507943",
+      "Source": "Do you know what it’s like... to want someone back with you, more than anything?",
+      "Trans": {"SC":"你知道那种感觉吧...无比渴望某个人能回到自己身边?","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::3348931041",
+      "Source": "I do. I loved someone once, very much...",
+      "Trans": {"SC":"我懂，我曾爱过一个人...刻骨铭心...","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::4096250763",
+      "Source": "What was her name?",
+      "Trans": {"SC":"那「她」叫什么名字?","JA":""}, //这里我想强调一下她，是想让玩家更容易看懂为什么下一句。
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::2032774561",
+      "Source": "See? You do know more than you think.",
+      "Trans": {"SC":"你看，有些事你其实早就知道了，只是自己还没意识到","JA":""}, //这里海莲娜还没说深爱的人是谁，米卡就知道了她而不是他。
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::4287164681",
+      "Source": "To her friends, she was Meiyin. But to those who feared her, she was called --",
+      "Trans": {"SC":"朋友们都叫她美盈，而那些畏惧她的人则称她为 --","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::816914082",
+      "Source": "The Beast Queen! My dad said she was one of the toughest survivors he ever knew.",
+      "Trans": {"SC":"是兽林女王! 爸爸说她是他这辈子见过的最强悍的生存者之一","JA":""}, //叮! 就没关过
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::3549096883",
+      "Source": "What happened to her?",
+      "Trans": {"SC":"那她后来怎么样了?","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::672732724",
+      "Source": "I had to... leave her behind.",
+      "Trans": {"SC":"我不得不...离她而去","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::160717614",
+      "Source": "But Meiyin’s story continued, to the far side of the Earth, into frozen wastes shrouded in endless night...",
+      "Trans": {"SC":"但美盈的故事并未就此结束，她去了地球的另一端，来到那片被无尽黑夜笼罩的冰封荒原...","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    //修补————————————————————————————————————————————————————————————————————————————————————————
+    {
+      "NamespaceHash": "GraphLiteral::3073461297",
+      "Source": "Where a small pocket of humanity managed to survive the long Cataclysm,",
+      "Trans": {"SC":"在那里，一小群人类在漫长的浩劫中幸存了下来","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::4144946798",
+      "Source": "Where a small pocket of humanity managed to survive the long Cataclysm --",
+      "Trans": {"SC":"在那里，一小群人类在漫长的浩劫中幸存了下来","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::2181408125",
+      "Source": "Where a small pocket of humanity managed to survive the long Cataclysm...",
+      "Trans": {"SC":"在那里，一小群人类在漫长的浩劫中幸存了下来","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    //修补————————————————————————————————————————————————————————————————————————————————————————
+    {
+      "NamespaceHash": "GraphLiteral::3260546511",
+      "Source": "Where a small pocket of humanity managed to survive the long Cataclysm, in a place called Arat Prime.",
+      "Trans": {"SC":"在那里，一小群人类在漫长的浩劫中幸存了下来","JA":""}, //标记-中文重复了修复一下游戏的问题
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::2981082591",
+      "Source": "In a place called Arat Prime.",
+      "Trans": {"SC":"那个地方叫作阿拉特·源域","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::3975828668",
+      "Source": "Arat... Prime? Where the ARKs came from?",
+      "Trans": {"SC":"阿拉特...源域? 方舟就是从那里来的吗?","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::361874547",
+      "Source": "That’s right. Meiyin traveled there looking for a way back to me, and your mother Diana.",
+      "Trans": {"SC":"没错，美盈去那里是为了寻找与我重逢的方法...还有你的母亲戴安娜","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::3827439500",
+      "Source": "But what she found instead --",
+      "Trans": {"SC":"但她找到的却是 --","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::4210676391",
+      "Source": "What? What was it? Tell me!",
+      "Trans": {"SC":"什么? 是什么啊? 告诉我!","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::3610291215",
+      "Source": "There she found... the stuff of nightmares.",
+      "Trans": {"SC":"在那里她发现了...噩梦般的东西","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::138777939",
+      "Source": "Cloning process complete.",
+      "Trans": {"SC":"克隆完成","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::1799787908",
+      "Source": "Survivor, hear my words and awaken.",
+      "Trans": {"SC":"生存者，听到我的呼唤就醒来吧","JA":""}, //稍微调整我感觉不影响
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::3271973721",
+      "Source": "It’s been over a thousand years since we last spoke, and I’m communicating with you now from a distant planet...",
+      "Trans": {"SC":"距我们上次交谈已经过去了一千多年，此刻我正从一颗遥远的星球与你对话...","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::4125887679",
+      "Source": "Because I need your help once more. Yes, you were the one I waited so long for.",
+      "Trans": {"SC":"因为我再次需要你的帮助，没错，你就是我等了这么久的人","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::4248247301",
+      "Source": "You completed what I had started.",
+      "Trans": {"SC":"你完成了我未能完成的使命","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::2651568661",
+      "Source": "And together, we restored life to an extinct world.",
+      "Trans": {"SC":"而我们一起，让一个早已失去生机的世界重获了新生","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::2568967247",
+      "Source": "But there’s still one place left on Earth where a form of Element still lingers...",
+      "Trans": {"SC":"但地球上还有一个地方，至今仍残存着某种形态的元素...","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::1424082842",
+      "Source": "...rendering it impenetrable to the cleansing energies of the Reseed Protocol.",
+      "Trans": {"SC":"导致“生态重建计划”的净化能量无法渗入其中","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::2519701532",
+      "Source": "This forlorn outpost, where you are now, was once a research colony called Arat Prime...",
+      "Trans": {"SC":"你现在所在的这处荒废据点，曾是一座名为阿拉特·源域的科研基地...","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::2968872345",
+      "Source": "...sister facility of Sanctuary, where the technology to store and transmit human consciousness was perfected.",
+      "Trans": {"SC":"是庇护所的姊妹基地，存储与传输人类意识的技术正是在这里得以完善","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::2663598795",
+      "Source": "There is stored the only remaining archive of humanity's collective minds and bodies.",
+      "Trans": {"SC":"那里储存着人类所共有的，意识与身躯的唯一备份","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::2766994664",
+      "Source": "The Engram Codex.",
+      "Trans": {"SC":"印痕元码","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::2112829062",
+      "Source": "I need you to recover and transmit the Codex -- our shared heritage -- so I can use it to restore balance to my new world.",
+      "Trans": {"SC":"我需要你取回并传输元码，我们共同的遗产，这样我才能借助它让这个新世界重归平衡","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::3714672905",
+      "Source": "You should know that it won’t be easy, because in the thousand years After Reseeding, Arat Prime has become home to --",
+      "Trans": {"SC":"你要知道，这并不容易，因为在生态重建后的千年里，阿拉特·源域已经成为 --","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::3786062269",
+      "Source": "Quick, he’s here. Brace yourself!",
+      "Trans": {"SC":"快，他来了，做好准备!","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::4102744826",
+      "Source": "The Codex provides a feast fit for a king and his family. And I can’t deny myself a taste.",
+      "Trans": {"SC":"元码为王室献上了一场丰盛的盛宴，我自然也要品尝一番","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::2275109833",
+      "Source": "Very sweet... You are truly a marvelous creation. ",
+      "Trans": {"SC":"真是美味...你真是个了不起的造物","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::2360543317",
+      "Source": "I wonder... You may yet better serve the family by joining us, rather than feeding us. Yes...",
+      "Trans": {"SC":"我在想...或许你加入我们，比成为我们的食物更能为家族效力，没错...","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::471858041",
+      "Source": "You will become one of our kind.",
+      "Trans": {"SC":"你将成为我们的同类","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::2987836441",
+      "Source": "Drink, and you will know nothing of death or pain ever again --",
+      "Trans": {"SC":"喝下去，你将从此远离死亡与痛苦","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::1318501020",
+      "Source": "Argh! What power is this...? Who else is in there with you?",
+      "Trans": {"SC":"呃啊! 这是什么力量...? 你体内还有谁?","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::620743368",
+      "Source": "I could only stun him for a moment.",
+      "Trans": {"SC":"我只能让他晕眩一会儿","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::1679189301",
+      "Source": "What are you waiting for, Survivor? Get the hell out of there!",
+      "Trans": {"SC":"还愣着干什么，生存者? 快逃出这个鬼地方!","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    }
+  ],
+  //DataTable成就任务 - 2026-07-09 00:51:53
   "DT_Milestones_LC": [
     {
       "NamespaceHash": "GraphLiteral::1168616698",
@@ -99041,13 +99038,13 @@
     {
       "NamespaceHash": "DT_Milestones_ToF::138010236",
       "Source": "Craft 10 Fish Baskets",
-      "Trans": {"SC":"制作 10 个鱼篮","JA":""},
+      "Trans": {"SC":"制作 10 个鱼筐","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
       "NamespaceHash": "DT_Milestones_ToF::3263484338",
       "Source": "Catch 10 X-Sabertooth Salmon with Fish Baskets",
-      "Trans": {"SC":"使用鱼篮捕获 10 只X-剑齿鲑鱼","JA":""},
+      "Trans": {"SC":"使用鱼筐捕获 10 只X-剑齿鲑鱼","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -99167,7 +99164,7 @@
     {
       "NamespaceHash": "DT_Milestones_ToF::3892123431",
       "Source": "Craft 25 Fish Baskets",
-      "Trans": {"SC":"制作 25 个鱼篮","JA":""},
+      "Trans": {"SC":"制作 25 个鱼筐","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {

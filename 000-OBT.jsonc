@@ -30585,7 +30585,7 @@
     {
       "NamespaceHash": "Content::2579747760",
       "Source": "SAVE GAME",
-      "Trans": {"SC":"存档游戏","JA":""},
+      "Trans": {"SC":"保存进度","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
