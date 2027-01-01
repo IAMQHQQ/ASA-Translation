@@ -1,6 +1,12 @@
 {
   "Official": [
     {
+      "NamespaceHash": "Content::2568759245", //PrimalGameDataARKNX
+      "Source": "Ascension",
+      "Trans": {"SC":"飞升","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
       "NamespaceHash": "GraphLiteral::3054121459",
       "Source": "Complete Milestones to earn skill points, which can be used on the Skill Tree. Spending skill points required owning Lost Colony Expansion Pass.\r\n",
       "Trans": {"SC":"成就任务达成后可获得技能点, 你可以使用这些技能点来逐步解锁你想要的技能。但需拥有“失落之地”才能解锁技能。","JA":""},
@@ -13,9 +19,9 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Globals::3134403543",
+      "NamespaceHash": "GraphLiteral::3134403543",
       "Source": "Tame the legends and sail across the skies! Guided by echoes of a lost dragonrider order, you awaken in a cloudbound paradise of floating islands. Build and customize giant airships, bond with powerful dragons and develop their skills, get creative with experimental alchemy, and confront the Stone Army's ruthless armada across a vast fantasy world in this epic new aerial saga!",
-      "Trans": {"SC":"","JA":""},
+      "Trans": {"SC":"驯服传说中的龙族, 扬帆驶向天际! 循着失落的龙骑士团留下的回响, 你在浮岛遍布的云端仙境中醒来。亲手打造并自由改装巨型飞空船, 与强大的龙缔结契约, 发掘它们的潜能并磨炼技能, 在炼金实验中尽情发挥创意! 驰骋于这片广袤的奇幻世界, 迎战岩石军团冷酷无情的庞大舰队, 在苍穹之上谱写全新的史诗!","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {
@@ -109,10 +115,10 @@
       "Config": {"Item":false,"Dino":false,"Server":true,"Default_Hash":""}
     },
     {
-      "NamespaceHash": "Content::3883397548", //dino
+      "NamespaceHash": "Content::3883397548",
       "Source": "Jolly Stone Army Airship",
       "Trans": {"SC":"","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""} //dino
     },
     {
       "NamespaceHash": "Content::220963956",
@@ -32993,98 +32999,6 @@
       "Trans": {"SC":"我早就警告过的! 现在我的子民们会来教你什么叫做服从。除非你能去对抗那些怨灵以证明自己还有价值...","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
-    //————————————————————————————————————————————————————————————————————————————————————————————————————————————————
-    {
-      "NamespaceHash": "GraphLiteral::1393440878",
-      "Source": "Don't worry Survivor, you've been infected by Red Element.",
-      "Trans": {"SC":"生存者, 你被腥红能量元素感染了, 不过别担心。","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "GraphLiteral::3448471304",
-      "Source": "But I kept you from being turned by firing an Engram pulse through the ARK Transmission Network.",
-      "Trans": {"SC":"在你被转化之前, 我通过方舟传送系统释放了印痕脉冲, 把你救了下来。","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "GraphLiteral::679778298",
-      "Source": "I'm using that same network to communicate with you from a planet far away... ",
-      "Trans": {"SC":"我也正在通过这套系统和你通信, 即使我身处一颗很遥远的星球。","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "GraphLiteral::1062011006",
-      "Source": "...at least until the so-called Lost King figures out how I've accessed it.",
-      "Trans": {"SC":"...至少在那个叫失落之王的家伙弄明白我如何访问这个系统之前, 我们都还能这样通信。","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "GraphLiteral::1445710556",
-      "Source": "My friends and I need your help, Survivor.",
-      "Trans": {"SC":"我的朋友还有我, 都需要你的帮助, 生存者。","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "GraphLiteral::2645721538",
-      "Source": "And together, we can help you reach safety here with us.",
-      "Trans": {"SC":"齐心协力, 我们一定可以帮助你抵达我们所在的安全之地。","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "GraphLiteral::643997543",
-      "Source": "Find a way in and locate the Codex, so you can transmit it across the galaxy to me here on Arat,",
-      "Trans": {"SC":"找到并定位元码的位置, 然后把它跨越银河传输到我在阿拉特这里,","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "GraphLiteral::2998448617",
-      "Source": "...along with your own consciousness.",
-      "Trans": {"SC":"...连同你自己的意识一起。","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "GraphLiteral::2813019614",
-      "Source": "You can do this, Survivor.",
-      "Trans": {"SC":"你一定能做到的, 生存者!","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "GraphLiteral::3859104531",
-      "Source": "Hear me, my Thrall.",
-      "Trans": {"SC":"我的奴仆, 给我听好了。","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "GraphLiteral::242954087",
-      "Source": "You may have fled blindly into the wastes, but we will find you and bring you back.",
-      "Trans": {"SC":"你也许盲目逃入了野外, 但我们早晚会找到你, 再把你给带回来。","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "GraphLiteral::2796084277",
-      "Source": "Do not fear, you are no longer sustenance to us.",
-      "Trans": {"SC":"不过别怕, 你不再是我们的养料了。","JA":""}, //sustenance
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "GraphLiteral::1473886749",
-      "Source": "You have tasted of our lifeforce and begun your journey to become one of us.",
-      "Trans": {"SC":"而你也已经尝到了我们强大的生命力量, 也将开启成为我们一部分的旅程。","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "GraphLiteral::1006672204",
-      "Source": "One of The Lost.",
-      "Trans": {"SC":"成为失落大军的一员。","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    {
-      "NamespaceHash": "GraphLiteral::922706219",
-      "Source": "And so, it is only a matter of time before we are reunited.",
-      "Trans": {"SC":"所以, 我们相聚只是时间问题了。","JA":""},
-      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
-    },
-    //————————————————————————————————————————————————————————————————————————————————————————————————————————————————
     {
       "NamespaceHash": "Content::1634925388",
       "Source": "Watcher Suppression", //buffname
@@ -97002,8 +96916,100 @@
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     }
   ],
-  //失落之地语音 - 2026-12-30 07:35:38
+  //失落之地语音 - 2027-01-01 20:41:51
   "LostColonyVoice": [
+    //————————————————————————————————————————————————————————————————————————————————————————————————————————————————
+    {
+      "NamespaceHash": "GraphLiteral::1393440878", //s_vo_helena_spawnintro
+      "Source": "Don't worry Survivor, you've been infected by Red Element.",
+      "Trans": {"SC":"别担心，生存者，你受到了腥红元素的感染","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::3448471304", //s_vo_helena_spawnintro
+      "Source": "But I kept you from being turned by firing an Engram pulse through the ARK Transmission Network.",
+      "Trans": {"SC":"但我通过方舟传输网络发射了一道印痕脉冲，避免了你被同化","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::679778298", //s_vo_helena_spawnintro
+      "Source": "I'm using that same network to communicate with you from a planet far away... ",
+      "Trans": {"SC":"我现在也是通过这个网络，从一颗遥远的星球与你对话...","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::1062011006", //s_vo_helena_spawnintro
+      "Source": "...at least until the so-called Lost King figures out how I've accessed it.",
+      "Trans": {"SC":"至少在那个所谓的失落之王弄清我是怎么接入网络之前，我们还能保持联系","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::1445710556", //s_vo_helena_spawnintro
+      "Source": "My friends and I need your help, Survivor.",
+      "Trans": {"SC":"我和朋友们都需要你的帮助，生存者","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::2645721538", //s_vo_helena_spawnintro
+      "Source": "And together, we can help you reach safety here with us.",
+      "Trans": {"SC":"我们一起努力，就能让你平安来到我们这里","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::643997543", //s_vo_helena_spawnintro
+      "Source": "Find a way in and locate the Codex, so you can transmit it across the galaxy to me here on Arat,",
+      "Trans": {"SC":"想办法进去并找到元码，然后将它跨越银河传输到我所在的阿拉特...","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::2998448617", //s_vo_helena_spawnintro
+      "Source": "...along with your own consciousness.",
+      "Trans": {"SC":"连同你自己的意识一起","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::2813019614", //s_vo_helena_spawnintro
+      "Source": "You can do this, Survivor.",
+      "Trans": {"SC":"你一定能做到的，生存者!","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::3859104531", //s_vo_lostking_spawnintro
+      "Source": "Hear me, my Thrall.",
+      "Trans": {"SC":"听好了，我的奴仆","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::242954087", //s_vo_lostking_spawnintro
+      "Source": "You may have fled blindly into the wastes, but we will find you and bring you back.",
+      "Trans": {"SC":"你就算已经仓皇逃入了荒原，我们也迟早会找到你，将你带回来","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::2796084277", //s_vo_lostking_spawnintro
+      "Source": "Do not fear, you are no longer sustenance to us.",
+      "Trans": {"SC":"不必害怕，你已不再是我们的食物","JA":""}, //sustenance
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::1473886749", //s_vo_lostking_spawnintro
+      "Source": "You have tasted of our lifeforce and begun your journey to become one of us.",
+      "Trans": {"SC":"你的体内已流淌着我们的生命之力，而你也正一步步成为我们的一员","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::1006672204", //s_vo_lostking_spawnintro
+      "Source": "One of The Lost.",
+      "Trans": {"SC":"成为失落大军的一员","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    {
+      "NamespaceHash": "GraphLiteral::922706219", //s_vo_lostking_spawnintro
+      "Source": "And so, it is only a matter of time before we are reunited.",
+      "Trans": {"SC":"所以，我们再次相聚只是时间问题","JA":""},
+      "Config": {"Item":false,"Dino":false,"Default_Hash":""}
+    },
+    //————————————————————————————————————————————————————————————————————————————————————————————————————————————————
     //序幕——————————————————————————————————————————————————————————————————————————————————————————
     {
       "NamespaceHash": "GraphLiteral::1428408713",
