@@ -1401,7 +1401,7 @@
     {
       "NamespaceHash": "Content::3181109158",
       "Source": "Makes Inostrancevia 25% faster overall, but reduces attack and defence by 15% each. <#N#><#N#>CANNOT BE USED WITH OTHER MINDSET ABILITIES.",
-      "Trans": {"SC":"狼蜥兽全速度提升 25%，但攻击力与防御力各降低 15%。<#N#><#N#该心态无法与其他心态技能叠加。","JA":""},
+      "Trans": {"SC":"狼蜥兽全速度提升 25%，但攻击力与防御力各降低 15%。<#N#><#N#>该心态无法与其他心态技能叠加。","JA":""},
       "Config": {"Item":false,"Dino":false,"Default_Hash":""}
     },
     {

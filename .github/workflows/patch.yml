@@ -1,0 +1,57 @@
+name: ASA Chinese patch
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  release:
+    types: [published]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.14'
+      - run: python3 -m unittest -v
+      - name: Build and verify complete patch
+        run: |
+          curl -fsSL --retry 3 https://github.com/trumank/repak/releases/download/v0.2.3/repak_cli-x86_64-unknown-linux-gnu.tar.xz -o /tmp/repak.tar.xz
+          echo '933bdb8e26f34e8fd70ea50201efca39df041de58aa83b1cd6eb83da124a2046  /tmp/repak.tar.xz' | sha256sum -c
+          mkdir /tmp/repak-bin
+          tar -xf /tmp/repak.tar.xz -C /tmp/repak-bin
+          repak=$(find /tmp/repak-bin -type f -name repak -print -quit)
+          python3 package_patch.py "$repak" dist
+      - uses: actions/upload-artifact@v6
+        with:
+          name: ASA-zh
+          path: dist/
+          compression-level: 0
+          if-no-files-found: error
+  publish:
+    if: github.event_name == 'release' || (github.event_name == 'push' && startsWith(github.ref, 'refs/tags/v'))
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    concurrency: asa-patch-${{ github.ref_name }}
+    steps:
+      - uses: actions/download-artifact@v7
+        with:
+          name: ASA-zh
+          path: dist
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" dist/* --clobber
+          else
+            gh release create "$TAG" dist/* --verify-tag --title "ASA 中英双语汉化包 $TAG（客户端与服务端）" --notes '专用服务器仅下载 ShooterGame-WindowsServer_ArkFGF_P.pak，停服后放入服务端 ShooterGame/Content/Paks，使用 -culture=zh 启动。玩家客户端下载 ASA-zh.zip，解压后将同名的 .pak、.ucas 和 .utoc 一起放入 ShooterGame/Content/Paks。另提供四个 Zstd 分包供增量更新，手动安装只需 ZIP。包含游戏和模组中文、物品与生物双语、引擎文本、界面及离线字体。译文与配套资源来自凄海千秋及 ASA-Translation 社区，运行时字体使用 Noto Sans SC（SIL OFL 1.1）。'
+          fi
